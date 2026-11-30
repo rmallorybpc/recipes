@@ -1675,3 +1675,30 @@ body.reels-open .pickerPanel {
     display: none;
   }
 }
+
+/* ---------- Filter chips ---------- */
+
+.chipRow {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filterChip {
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #e0cfbf;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.filterChip[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
