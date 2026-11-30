@@ -1,0 +1,494 @@
+{
+  "generated_at": "2026-11-30T15:24:00.420Z",
+  "counts": {
+    "sandwich": 33,
+    "slow-cooker": 7,
+    "make-ahead": 43,
+    "air-fryer": 5,
+    "grilling": 26,
+    "one-pot": 30,
+    "sheet-pan": 25,
+    "instant-pot": 7
+  },
+  "unmatched_files": 0,
+  "tags": {
+    "breakfast-handheld-suggested-breakfast-burritos": [
+      "sandwich"
+    ],
+    "breakfast-meat-greek-pitas-with-chicken": [
+      "sandwich"
+    ],
+    "breakfast-meat-greek-pitas-with-turkey-meat": [
+      "sandwich"
+    ],
+    "breakfast-meat-white-chicken-chili": [
+      "slow-cooker",
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-battenberg-cake": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-christmas-pudding-flapjack": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-classic-christmas-pudding": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-crema-catalana": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-dziriat-algerian-almond-tarts": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-suggested-eggplant-parmesan": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-flan": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-gevulde-speculaas": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-pancakes": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-postre-chaj": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-raspberry-mousse": [
+      "make-ahead"
+    ],
+    "dinner-baked-casserole-mealdb-strawberry-rhubarb-pie": [
+      "make-ahead"
+    ],
+    "dinner-bowls-mealdb-air-fryer-egg-rolls": [
+      "air-fryer"
+    ],
+    "dinner-bowls-mealdb-baba-ghanoush": [
+      "grilling"
+    ],
+    "dinner-bowls-suggested-chicken-tikka-masala": [
+      "make-ahead"
+    ],
+    "dinner-bowls-chipotle-bowls": [
+      "make-ahead"
+    ],
+    "dinner-bowls-mealdb-duck-confit": [
+      "make-ahead"
+    ],
+    "dinner-bowls-mealdb-griddled-flatbreads": [
+      "grilling"
+    ],
+    "dinner-bowls-mealdb-osso-buco-alla-milanese": [
+      "one-pot"
+    ],
+    "dinner-bowls-suggested-roasted-vegetable-grain-bowls": [
+      "sheet-pan",
+      "make-ahead"
+    ],
+    "dinner-bowls-salmon-veggie-bowls": [
+      "make-ahead"
+    ],
+    "dinner-bowls-mealdb-shawarma-bread": [
+      "sandwich"
+    ],
+    "dinner-bowls-suggested-teriyaki-salmon-bowls": [
+      "make-ahead"
+    ],
+    "dinner-bowls-mealdb-three-cheese-souffles": [
+      "make-ahead"
+    ],
+    "dinner-bowls-suggested-vegetable-curry": [
+      "make-ahead"
+    ],
+    "dinner-bowls-mealdb-yorkshire-puddings": [
+      "make-ahead"
+    ],
+    "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw": [
+      "sandwich",
+      "make-ahead"
+    ],
+    "dinner-handheld-lettuce-wraps": [
+      "sandwich"
+    ],
+    "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw": [
+      "sandwich",
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-15-minute-chicken-halloumi-burgers": [
+      "air-fryer",
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-adana-kebab": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-asado": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-aussie-burgers": [
+      "grilling",
+      "sandwich",
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-ayam-percik": [
+      "sheet-pan",
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-barbecue-pork-buns": [
+      "grilling",
+      "make-ahead"
+    ],
+    "dinner-meat-bbq-in-crockpot": [
+      "slow-cooker",
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-bbq-pork-sloppy-joes": [
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-beef-banh-mi-bowls-with-sriracha-mayo-carrot-pickled-cucumber": [
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-beef-bourguignon": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-beef-brisket-pot-roast": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-beef-caldereta": [
+      "instant-pot"
+    ],
+    "dinner-meat-mealdb-beef-mandi": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-bigos-hunters-stew": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-bigos-polish-hunter-s-stew": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-bistek": [
+      "one-pot",
+      "make-ahead"
+    ],
+    "dinner-meat-braised-short-ribs": [
+      "one-pot"
+    ],
+    "dinner-meat-suggested-butter-chicken": [
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-carbonada-criolla": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-cevapi-sausages": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-chick-fil-a-sandwich": [
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-chicken-alfredo-primavera": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-chicken-handi": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-chicken-mandi": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-chicken-shawarma-with-homemade-garlic-herb-yoghurt-sauce": [
+      "air-fryer",
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-chicken-with-saffron-raisins-pine-nuts": [
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-chilli-ginger-lamb-chops": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-chivito-sandwich": [
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-chorizo-potato-cheese-omelette": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-corned-beef-and-cabbage": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-crock-pot-chicken-baked-tacos": [
+      "slow-cooker",
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-cumberland-pie": [
+      "make-ahead"
+    ],
+    "dinner-meat-deconstructed-steak-sandwiches-with-cheese": [
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-egyptian-fatteh": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-french-onion-chicken-with-roasted-carrots-mashed-potatoes": [
+      "sheet-pan"
+    ],
+    "dinner-meat-grilled-chicken-with-potato-salad": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-honey-balsamic-chicken-with-crispy-broccoli-potatoes": [
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-hot-cumin-lamb-wrap-with-crunchy-slaw-spicy-mayo": [
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-imam-bayildi-with-bbq-lamb-tzatziki": [
+      "sheet-pan",
+      "grilling"
+    ],
+    "dinner-meat-mealdb-jamaican-curry-chicken-recipe": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-jamaican-curry-goat": [
+      "instant-pot"
+    ],
+    "dinner-meat-mealdb-jamon-wild-garlic-croquetas": [
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-jerk-chicken-with-rice-peas": [
+      "sheet-pan",
+      "grilling",
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-kenyan-beef-curry": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-kofta-burgers": [
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-lamb-and-lemon-souvlaki": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-lamb-biryani": [
+      "instant-pot"
+    ],
+    "dinner-meat-mealdb-lamb-tzatziki-burgers": [
+      "grilling",
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-mulukhiyah": [
+      "instant-pot"
+    ],
+    "dinner-meat-mealdb-oxtail-with-broad-beans": [
+      "instant-pot"
+    ],
+    "dinner-meat-mealdb-piri-piri-chicken-and-slaw": [
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-portuguese-barbecued-pork-febras-assadas": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-raspeballer-norwegian-potato-dumplings": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-roasted-chicken-with-creamy-walnut-sauce": [
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-rosol-polish-chicken-soup": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-shawarma": [
+      "grilling",
+      "sandwich",
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-shawarma-chuck-roast-wrap": [
+      "one-pot",
+      "slow-cooker",
+      "sandwich"
+    ],
+    "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables": [
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-slow-roast-lamb-with-cinnamon-fennel-citrus": [
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-slow-roasted-ham-with-lemon-garlic-sage": [
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-soy-glazed-meatloaves-with-wasabi-mashed-potatoes-roasted-car": [
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-spanish-style-slow-cooked-lamb-shoulder-beans": [
+      "slow-cooker",
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-spiced-smoky-barbecued-chicken": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-sticky-chicken": [
+      "sheet-pan"
+    ],
+    "dinner-meat-tacos": [
+      "sandwich"
+    ],
+    "dinner-meat-mealdb-thai-drumsticks": [
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-thai-green-chicken-soup": [
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-toad-in-the-hole": [
+      "sheet-pan"
+    ],
+    "dinner-meat-mealdb-vegetable-shepherds-pie": [
+      "sheet-pan",
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-venezuelan-coconut-chicken": [
+      "one-pot"
+    ],
+    "dinner-meat-mealdb-venezuelan-shredded-beef": [
+      "instant-pot"
+    ],
+    "dinner-meat-mealdb-vietnamese-grilled-pork-bun-thit-nuong": [
+      "grilling"
+    ],
+    "dinner-meat-mealdb-vietnamese-pork-salad": [
+      "make-ahead"
+    ],
+    "dinner-meat-mealdb-warm-roast-asparagus-salad": [
+      "sheet-pan"
+    ],
+    "dinner-rice-or-pasta-mealdb-grilled-mac-and-cheese-sandwich": [
+      "sandwich"
+    ],
+    "dinner-rice-or-pasta-mealdb-lasagna-sandwiches": [
+      "sandwich"
+    ],
+    "dinner-rice-or-pasta-suggested-mushroom-risotto": [
+      "one-pot"
+    ],
+    "dinner-rice-or-pasta-suggested-one-pot-chicken-and-rice": [
+      "one-pot"
+    ],
+    "dinner-rice-or-pasta-tortellini-with-sausage-spinach-mushrooms-lemon": [
+      "one-pot"
+    ],
+    "dinner-rice-or-pasta-zucchini-and-squash-lasagne": [
+      "make-ahead"
+    ],
+    "dinner-seafood-suggested-baked-salmon-with-asparagus": [
+      "sheet-pan"
+    ],
+    "dinner-seafood-mealdb-barramundi-with-moroccan-spices": [
+      "sheet-pan",
+      "grilling"
+    ],
+    "dinner-seafood-mealdb-grilled-portuguese-sardines": [
+      "grilling"
+    ],
+    "dinner-seafood-suggested-mediterranean-baked-cod": [
+      "make-ahead"
+    ],
+    "dinner-seafood-mealdb-quick-salt-pepper-squid": [
+      "grilling"
+    ],
+    "dinner-seafood-mealdb-salmon-noodle-wraps": [
+      "sandwich"
+    ],
+    "dinner-seafood-mealdb-singapore-noodles-with-shrimp": [
+      "one-pot"
+    ],
+    "dinner-seafood-mealdb-spanish-rice-prawn-one-pot": [
+      "one-pot"
+    ],
+    "dinner-seafood-mealdb-squid-chickpea-chorizo-salad": [
+      "grilling"
+    ],
+    "dinner-seafood-mealdb-tuna-nicoise": [
+      "sheet-pan"
+    ],
+    "dinner-soup-or-stew-chicken-tortilla-soup-in-crock-pot": [
+      "slow-cooker"
+    ],
+    "dinner-soup-or-stew-suggested-vietnamese-pho": [
+      "slow-cooker"
+    ],
+    "dinner-vegetarian-mealdb-air-fryer-patatas-bravas": [
+      "air-fryer"
+    ],
+    "dinner-vegetarian-mealdb-baingan-bharta": [
+      "grilling"
+    ],
+    "dinner-vegetarian-mealdb-cabbage-soup-shchi": [
+      "one-pot"
+    ],
+    "dinner-vegetarian-mealdb-chickpea-fajitas": [
+      "sheet-pan"
+    ],
+    "dinner-vegetarian-mealdb-eggplant-adobo": [
+      "one-pot"
+    ],
+    "dinner-vegetarian-mealdb-falafel-pita-sandwich-with-tahini-sauce": [
+      "sandwich"
+    ],
+    "dinner-vegetarian-mealdb-griddled-aubergines-with-sesame-dressing": [
+      "grilling"
+    ],
+    "dinner-vegetarian-mealdb-grilled-eggplant-with-coconut-milk": [
+      "grilling"
+    ],
+    "dinner-vegetarian-mealdb-hodge-podge": [
+      "one-pot"
+    ],
+    "dinner-vegetarian-mealdb-jamaican-instant-pot-rice-and-beans": [
+      "instant-pot"
+    ],
+    "dinner-vegetarian-mealdb-jamaican-rice-and-peas": [
+      "one-pot"
+    ],
+    "dinner-vegetarian-mealdb-kafteji": [
+      "one-pot"
+    ],
+    "dinner-vegetarian-mealdb-molasses-baked-beans": [
+      "one-pot"
+    ],
+    "dinner-vegetarian-mealdb-padron-peppers": [
+      "air-fryer"
+    ],
+    "dinner-vegetarian-mealdb-patatas-bravas": [
+      "sheet-pan"
+    ],
+    "dinner-vegetarian-mealdb-roast-aubergine-with-goat-s-cheese-toasted-flatbread": [
+      "sheet-pan"
+    ],
+    "dinner-vegetarian-mealdb-roasted-eggplant-with-tahini-pine-nuts-and-lentils": [
+      "sheet-pan"
+    ],
+    "dinner-vegetarian-mealdb-tangy-cabbage-slaw": [
+      "make-ahead"
+    ],
+    "dinner-vegetarian-mealdb-vegan-banh-mi": [
+      "sandwich"
+    ],
+    "lunch-handheld-suggested-black-bean-tacos": [
+      "sandwich"
+    ],
+    "lunch-handheld-suggested-blt-sandwich": [
+      "sandwich"
+    ],
+    "lunch-handheld-suggested-egg-salad-sandwich": [
+      "sandwich"
+    ],
+    "lunch-handheld-suggested-quesadillas": [
+      "sandwich"
+    ],
+    "lunch-handheld-suggested-tuna-salad-sandwich": [
+      "sandwich"
+    ],
+    "lunch-handheld-suggested-turkey-and-avocado-wrap": [
+      "sandwich",
+      "make-ahead"
+    ],
+    "lunch-soup-or-stew-suggested-lentil-soup": [
+      "make-ahead"
+    ]
+  }
+}
