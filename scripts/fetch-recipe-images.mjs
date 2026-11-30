@@ -50,7 +50,8 @@ async function lookupMeal(mealId) {
         if (name) ingredients.push(name);
       }
       const video = String(meal.strYoutube || "").match(/[?&]v=([\w-]{11})/);
-      return { thumb, ingredients, video: video ? video[1] : null };
+      const category = typeof meal.strCategory === "string" ? meal.strCategory.trim() : "";
+      return { thumb, ingredients, video: video ? video[1] : null, category };
     } catch (error) {
       if (attempt === 3) {
         console.warn(`  lookup failed for ${mealId}: ${error.message}`);
@@ -87,7 +88,7 @@ async function main() {
 
     const mealId = match[1];
     const known = existing[recipe.id];
-    if (known && known.mealdb_id === mealId && Array.isArray(known.ingredients)) {
+    if (known && known.mealdb_id === mealId && Array.isArray(known.ingredients) && "category" in known) {
       images[recipe.id] = known;
       reused += 1;
       continue;
@@ -101,7 +102,8 @@ async function main() {
         mealdb_id: mealId,
         source: "themealdb",
         ingredients: meal.ingredients,
-        video: meal.video
+        video: meal.video,
+        category: meal.category
       };
       found += 1;
     }
