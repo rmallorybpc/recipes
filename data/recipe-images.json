@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T09:28:10.251Z",
+  "generated_at": "2026-11-30T19:11:38.354Z",
   "stats": {
     "total_recipes": 697,
-    "with_image": 598,
-    "looked_up": 0,
-    "found_new": 0,
-    "reused": 598,
-    "no_mealdb_id": 99
+    "with_image": 596,
+    "looked_up": 596,
+    "found_new": 596,
+    "reused": 0,
+    "no_mealdb_id": 101
   },
   "images": {
     "dinner-baked-casserole-mealdb-bleskiver": {
@@ -25,7 +25,8 @@
         "Powdered Sugar",
         "Raspberry Jam"
       ],
-      "video": null
+      "video": null,
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-alfajores": {
       "image": "https://www.themealdb.com/images/media/meals/a4kgf21763075288.jpg",
@@ -41,7 +42,8 @@
         "Dulce de leche",
         "Desiccated Coconut"
       ],
-      "video": "9WR40GHpsyo"
+      "video": "9WR40GHpsyo",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-anzac-biscuits": {
       "image": "https://www.themealdb.com/images/media/meals/q47rkb1762324620.jpg",
@@ -56,7 +58,8 @@
         "Golden Syrup",
         "Bicarbonate Of Soda"
       ],
-      "video": "1nAVbfQVWRQ"
+      "video": "1nAVbfQVWRQ",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-apam-balik": {
       "image": "https://www.themealdb.com/images/media/meals/adxcbq1619787919.jpg",
@@ -73,7 +76,8 @@
         "Sugar",
         "Peanut Butter"
       ],
-      "video": "6R8ffRRJcrg"
+      "video": "6R8ffRRJcrg",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-apple-blackberry-crumble": {
       "image": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg",
@@ -90,7 +94,8 @@
         "Cinnamon",
         "Ice Cream"
       ],
-      "video": "4vhcOwVBDO4"
+      "video": "4vhcOwVBDO4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-apple-cake": {
       "image": "https://www.themealdb.com/images/media/meals/c0gmo31766594751.jpg",
@@ -107,7 +112,8 @@
         "Salt",
         "Ground Sugar"
       ],
-      "video": "vZy-7UyPdjM"
+      "video": "vZy-7UyPdjM",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-apple-frangipan-tart": {
       "image": "https://www.themealdb.com/images/media/meals/wxywrq1468235067.jpg",
@@ -124,7 +130,8 @@
         "almond extract",
         "flaked almonds"
       ],
-      "video": "rp8Slv4INLk"
+      "video": "rp8Slv4INLk",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-apricot-turkish-delight-mess": {
       "image": "https://www.themealdb.com/images/media/meals/p277uc1764109195.jpg",
@@ -141,7 +148,8 @@
         "Almonds",
         "Mint"
       ],
-      "video": null
+      "video": null,
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-authentic-norwegian-kransekake": {
       "image": "https://www.themealdb.com/images/media/meals/yk78uc1763075719.jpg",
@@ -155,7 +163,8 @@
         "Egg White",
         "Lemon Juice"
       ],
-      "video": "fE85ioKQ7ew"
+      "video": "fE85ioKQ7ew",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-bakewell-tart": {
       "image": "https://www.themealdb.com/images/media/meals/wyrqqq1468233628.jpg",
@@ -173,7 +182,8 @@
         "almond extract",
         "flaked almonds"
       ],
-      "video": "1ahpSTf_Pvk"
+      "video": "1ahpSTf_Pvk",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-baklava-with-spiced-nuts-ricotta-chocolate": {
       "image": "https://www.themealdb.com/images/media/meals/ytme8t1764111401.jpg",
@@ -195,7 +205,8 @@
         "Filo Pastry",
         "Ground Pistachios"
       ],
-      "video": "yK_sSFDvsT0"
+      "video": "yK_sSFDvsT0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-banana-pancakes": {
       "image": "https://www.themealdb.com/images/media/meals/sywswr1511383814.jpg",
@@ -210,7 +221,8 @@
         "Pecan Nuts",
         "Raspberries"
       ],
-      "video": "kSKtb2Sv-_U"
+      "video": "kSKtb2Sv-_U",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-battenberg-cake": {
       "image": "https://www.themealdb.com/images/media/meals/ywwrsp1511720277.jpg",
@@ -238,7 +250,8 @@
         "Marzipan",
         "Icing Sugar"
       ],
-      "video": "aB41Q7kDZQ0"
+      "video": "aB41Q7kDZQ0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-beavertails": {
       "image": "https://www.themealdb.com/images/media/meals/ryppsv1511815505.jpg",
@@ -258,7 +271,8 @@
         "Sugar",
         "Cinnamon"
       ],
-      "video": "2G07UOqU2e8"
+      "video": "2G07UOqU2e8",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-beetroot-pancakes": {
       "image": "https://www.themealdb.com/images/media/meals/xlqqhw1764369924.jpg",
@@ -277,7 +291,8 @@
         "Blackcurrant Jam",
         "Greek Yogurt"
       ],
-      "video": "HzQT0rHKCWM"
+      "video": "HzQT0rHKCWM",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-blackberry-fool": {
       "image": "https://www.themealdb.com/images/media/meals/rpvptu1511641092.jpg",
@@ -298,7 +313,8 @@
         "Yogurt",
         "Mint"
       ],
-      "video": "kniRGjDLFrQ"
+      "video": "kniRGjDLFrQ",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-blueberry-lemon-friands": {
       "image": "https://www.themealdb.com/images/media/meals/e756bf1761848342.jpg",
@@ -313,7 +329,8 @@
         "Unwaxed Lemon",
         "Blackberries"
       ],
-      "video": "7tq5JvO88E0"
+      "video": "7tq5JvO88E0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-bread-and-butter-pudding": {
       "image": "https://www.themealdb.com/images/media/meals/xqwwpy1483908697.jpg",
@@ -330,7 +347,8 @@
         "sugar",
         "nutmeg"
       ],
-      "video": "Vz5W1-BmOE4"
+      "video": "Vz5W1-BmOE4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-bread-omelette": {
       "image": "https://www.themealdb.com/images/media/meals/hqaejl1695738653.jpg",
@@ -341,7 +359,8 @@
         "Egg",
         "Salt"
       ],
-      "video": null
+      "video": null,
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-breakfast-potatoes": {
       "image": "https://www.themealdb.com/images/media/meals/1550441882.jpg",
@@ -358,7 +377,8 @@
         "Pepper",
         "Allspice"
       ],
-      "video": "BoD0TIO9nE4"
+      "video": "BoD0TIO9nE4",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-budino-di-ricotta": {
       "image": "https://www.themealdb.com/images/media/meals/1549542877.jpg",
@@ -374,7 +394,8 @@
         "Dark Rum",
         "Icing Sugar"
       ],
-      "video": "6dzd6Ra6sb4"
+      "video": "6dzd6Ra6sb4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-canadian-butter-tarts": {
       "image": "https://www.themealdb.com/images/media/meals/wpputp1511812960.jpg",
@@ -390,7 +411,8 @@
         "Single Cream",
         "Walnuts"
       ],
-      "video": "WUpaOGghOdo"
+      "video": "WUpaOGghOdo",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-caribbean-tamarind-balls": {
       "image": "https://www.themealdb.com/images/media/meals/z1hz7z1765316430.jpg",
@@ -400,7 +422,8 @@
         "Tamarind Pulp",
         "Sugar"
       ],
-      "video": "adRA-90CHUE"
+      "video": "adRA-90CHUE",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-carrot-cake": {
       "image": "https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg",
@@ -420,7 +443,8 @@
         "Caster Sugar",
         "Butter"
       ],
-      "video": "asjZ7iTrGKA"
+      "video": "asjZ7iTrGKA",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-cashew-ghoriba-biscuits": {
       "image": "https://www.themealdb.com/images/media/meals/t3r3ka1560461972.jpg",
@@ -434,7 +458,8 @@
         "Icing Sugar",
         "Almonds"
       ],
-      "video": "IqXEZUk4hWI"
+      "video": "IqXEZUk4hWI",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chelsea-buns": {
       "image": "https://www.themealdb.com/images/media/meals/vqpwrv1511723001.jpg",
@@ -455,7 +480,8 @@
         "Milk",
         "Caster Sugar"
       ],
-      "video": "i_zemP3yBKw"
+      "video": "i_zemP3yBKw",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chinon-apple-tarts": {
       "image": "https://www.themealdb.com/images/media/meals/qtqwwu1511792650.jpg",
@@ -470,7 +496,8 @@
         "Icing Sugar",
         "Cardamom"
       ],
-      "video": "5dAW9HQgtCk"
+      "video": "5dAW9HQgtCk",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-choc-chip-pecan-pie": {
       "image": "https://www.themealdb.com/images/media/meals/rqvwxt1511384809.jpg",
@@ -490,7 +517,8 @@
         "Pecan Nuts",
         "Dark Chocolate Chips"
       ],
-      "video": "fDpoT0jvg4Y"
+      "video": "fDpoT0jvg4Y",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chocolate-alfajores": {
       "image": "https://www.themealdb.com/images/media/meals/k9o0xr1764373018.jpg",
@@ -511,7 +539,8 @@
         "Butter",
         "Orange"
       ],
-      "video": "ucBoYab5tXY"
+      "video": "ucBoYab5tXY",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chocolate-avocado-mousse": {
       "image": "https://www.themealdb.com/images/media/meals/uttuxy1511382180.jpg",
@@ -527,7 +556,8 @@
         "Water",
         "Sea Salt"
       ],
-      "video": "wuZffe60q4M"
+      "video": "wuZffe60q4M",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chocolate-caramel-crispy": {
       "image": "https://www.themealdb.com/images/media/meals/1550442508.jpg",
@@ -539,7 +569,8 @@
         "Rice Krispies",
         "Milk Chocolate"
       ],
-      "video": "qsk_At_gjv0"
+      "video": "qsk_At_gjv0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chocolate-churros-with-chocolate-salted-caramel-sa": {
       "image": "https://www.themealdb.com/images/media/meals/erzs951763296201.jpg",
@@ -560,7 +591,8 @@
         "Vanilla Extract",
         "Melted Butter"
       ],
-      "video": "J45Y5olZCuo"
+      "video": "J45Y5olZCuo",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chocolate-coconut-squares": {
       "image": "https://www.themealdb.com/images/media/meals/8oupz51761848432.jpg",
@@ -579,7 +611,8 @@
         "Icing Sugar",
         "Desiccated Coconut"
       ],
-      "video": "8TzqUo8PCLg"
+      "video": "8TzqUo8PCLg",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chocolate-empanadas": {
       "image": "https://www.themealdb.com/images/media/meals/u9ezi21764375474.jpg",
@@ -597,7 +630,8 @@
         "Sugar",
         "Cinnamon"
       ],
-      "video": "Cdo14aXSHrA"
+      "video": "Cdo14aXSHrA",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chocolate-gateau": {
       "image": "https://www.themealdb.com/images/media/meals/tqtywx1468317395.jpg",
@@ -611,7 +645,8 @@
         "Granulated Sugar",
         "Flour"
       ],
-      "video": "dsJtgmAhFF4"
+      "video": "dsJtgmAhFF4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chocolate-raspberry-brownies": {
       "image": "https://www.themealdb.com/images/media/meals/yypvst1511386427.jpg",
@@ -627,7 +662,8 @@
         "Cocoa",
         "Raspberries"
       ],
-      "video": "Pi89PqsAaAg"
+      "video": "Pi89PqsAaAg",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-chocolate-souffle": {
       "image": "https://www.themealdb.com/images/media/meals/twspvx1511784937.jpg",
@@ -647,7 +683,8 @@
         "Double Cream",
         "Icing Sugar"
       ],
-      "video": "FWqfkUEWOTg"
+      "video": "FWqfkUEWOTg",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-christmas-cake": {
       "image": "https://www.themealdb.com/images/media/meals/ldnrm91576791881.jpg",
@@ -671,7 +708,8 @@
         "Vanilla Extract",
         "Baking Powder"
       ],
-      "video": "34yeL8TstO0"
+      "video": "34yeL8TstO0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-christmas-pudding-flapjack": {
       "image": "https://www.themealdb.com/images/media/meals/vvusxs1483907034.jpg",
@@ -685,7 +723,8 @@
         "rolled oats",
         "Christmas pudding"
       ],
-      "video": "OaqvGvEiwzU"
+      "video": "OaqvGvEiwzU",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-christmas-pudding-trifle": {
       "image": "https://www.themealdb.com/images/media/meals/r33cud1576791081.jpg",
@@ -702,7 +741,8 @@
         "Flaked Almonds",
         "Dark Chocolate"
       ],
-      "video": "jRfyNQs5qhU"
+      "video": "jRfyNQs5qhU",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-churros": {
       "image": "https://www.themealdb.com/images/media/meals/nxnny61763250596.jpg",
@@ -723,7 +763,8 @@
         "Caster Sugar",
         "Cinnamon"
       ],
-      "video": "453mpKHVaBs"
+      "video": "453mpKHVaBs",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-cinnamon-buns": {
       "image": "https://www.themealdb.com/images/media/meals/as88dq1762772486.jpg",
@@ -745,7 +786,8 @@
         "Cinnamon",
         "Egg"
       ],
-      "video": "wNiyp89pTi0"
+      "video": "wNiyp89pTi0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-classic-christmas-pudding": {
       "image": "https://www.themealdb.com/images/media/meals/1d85821576790598.jpg",
@@ -764,7 +806,8 @@
         "Brandy",
         "Butter"
       ],
-      "video": "Pb_lJxL1vtk"
+      "video": "Pb_lJxL1vtk",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-cornes-de-gazelle-gazelle-horns": {
       "image": "https://www.themealdb.com/images/media/meals/0h1b7m1764120235.jpg",
@@ -785,7 +828,8 @@
         "Orange Blossom Water",
         "Pistachio"
       ],
-      "video": "KVnfEBh-rUk"
+      "video": "KVnfEBh-rUk",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-crema-catalana": {
       "image": "https://www.themealdb.com/images/media/meals/x73ll91763247842.jpg",
@@ -802,7 +846,8 @@
         "Caster Sugar",
         "Corn Flour"
       ],
-      "video": "5aw5Ba0PCa0"
+      "video": "5aw5Ba0PCa0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-date-squares": {
       "image": "https://www.themealdb.com/images/media/meals/u4scbo1764446514.jpg",
@@ -819,7 +864,8 @@
         "Salt",
         "Unsalted Butter"
       ],
-      "video": "E0bOy1FWkXA"
+      "video": "E0bOy1FWkXA",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-dulce-de-leche": {
       "image": "https://www.themealdb.com/images/media/meals/jyjlhj1763075323.jpg",
@@ -831,7 +877,8 @@
         "Baking Powder",
         "Vanilla Extract"
       ],
-      "video": "2J0ICGYsBL4"
+      "video": "2J0ICGYsBL4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-dundee-cake": {
       "image": "https://www.themealdb.com/images/media/meals/wxyvqq1511723401.jpg",
@@ -853,7 +900,8 @@
         "Milk",
         "Caster Sugar"
       ],
-      "video": "4hEXsfpeMQE"
+      "video": "4hEXsfpeMQE",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-dutch-poffertjes-mini-pancakes": {
       "image": "https://www.themealdb.com/images/media/meals/oaqz9f1766593912.jpg",
@@ -870,7 +918,8 @@
         "Butter",
         "Icing Sugar"
       ],
-      "video": "gK1b5gymAUY"
+      "video": "gK1b5gymAUY",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-dutch-stroopwafel": {
       "image": "https://www.themealdb.com/images/media/meals/8cvkcz1766596315.jpg",
@@ -889,7 +938,8 @@
         "Unsalted Butter",
         "Cinnamon"
       ],
-      "video": "3zCrERE0kbc"
+      "video": "3zCrERE0kbc",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-dziriat-algerian-almond-tarts": {
       "image": "https://www.themealdb.com/images/media/meals/ne5wzp1764115568.jpg",
@@ -916,7 +966,8 @@
         "Cornstarch",
         "Pine Nuts"
       ],
-      "video": "koPyA-HO8Q4"
+      "video": "koPyA-HO8Q4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-eccles-cakes": {
       "image": "https://www.themealdb.com/images/media/meals/wtqrqw1511639627.jpg",
@@ -937,7 +988,8 @@
         "Eggs",
         "Sugar"
       ],
-      "video": "xV0QCJ0GD5w"
+      "video": "xV0QCJ0GD5w",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-english-breakfast": {
       "image": "https://www.themealdb.com/images/media/meals/utxryw1511721587.jpg",
@@ -952,7 +1004,8 @@
         "Eggs",
         "Bread"
       ],
-      "video": "FXjYU2Ensck"
+      "video": "FXjYU2Ensck",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-ensaimada": {
       "image": "https://www.themealdb.com/images/media/meals/1ugsho1763248007.jpg",
@@ -966,7 +1019,8 @@
         "Vegetable Oil",
         "Lard"
       ],
-      "video": "_Quo9Tgxih4"
+      "video": "_Quo9Tgxih4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-eton-mess": {
       "image": "https://www.themealdb.com/images/media/meals/uuxwvq1483907861.jpg",
@@ -979,7 +1033,8 @@
         "ginger cordial",
         "Mint"
       ],
-      "video": "43WgiNq54L8"
+      "video": "43WgiNq54L8",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-figgy-duff": {
       "image": "https://www.themealdb.com/images/media/meals/kzi6p51764787198.jpg",
@@ -997,7 +1052,8 @@
         "Molasses",
         "Water"
       ],
-      "video": "b2bF5gZyYDA"
+      "video": "b2bF5gZyYDA",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-flan": {
       "image": "https://www.themealdb.com/images/media/meals/0s80wo1764374393.jpg",
@@ -1012,7 +1068,8 @@
         "Egg",
         "Dulce de leche"
       ],
-      "video": "rpv_PXIoysE"
+      "video": "rpv_PXIoysE",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-flapper-pie": {
       "image": "https://www.themealdb.com/images/media/meals/6ht8141764786479.jpg",
@@ -1033,7 +1090,8 @@
         "Sugar",
         "Cream Of Tartar"
       ],
-      "video": "ALTeJItoxHg"
+      "video": "ALTeJItoxHg",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-fruit-and-cream-cheese-breakfast-pastries": {
       "image": "https://www.themealdb.com/images/media/meals/1543774956.jpg",
@@ -1049,7 +1107,8 @@
         "Raspberries",
         "Blackberries"
       ],
-      "video": null
+      "video": null,
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-full-english-breakfast": {
       "image": "https://www.themealdb.com/images/media/meals/sqrtwu1511721265.jpg",
@@ -1065,7 +1124,8 @@
         "Bread",
         "Baked Beans"
       ],
-      "video": "FXjYU2Ensck"
+      "video": "FXjYU2Ensck",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-fyrstekake-norwegian-prince-cake": {
       "image": "https://www.themealdb.com/images/media/meals/9zqrod1763075574.jpg",
@@ -1086,7 +1146,8 @@
         "Almond Extract",
         "Egg"
       ],
-      "video": "MBh7sQcdzwo"
+      "video": "MBh7sQcdzwo",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-gevulde-speculaas": {
       "image": "https://www.themealdb.com/images/media/meals/rw64di1766595573.jpg",
@@ -1104,7 +1165,8 @@
         "Milk",
         "Almonds"
       ],
-      "video": "1BYSZIkLOHc"
+      "video": "1BYSZIkLOHc",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-grape-nut-ice-cream": {
       "image": "https://www.themealdb.com/images/media/meals/1xscby1764790242.jpg",
@@ -1116,7 +1178,8 @@
         "Vanilla Extract",
         "Grape Nut Cereal"
       ],
-      "video": "ZxKA2bGkIa8"
+      "video": "ZxKA2bGkIa8",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-home-made-mandazi": {
       "image": "https://www.themealdb.com/images/media/meals/thazgm1555350962.jpg",
@@ -1128,7 +1191,8 @@
         "Eggs",
         "Milk"
       ],
-      "video": null
+      "video": null,
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-honey-yogurt-cheesecake": {
       "image": "https://www.themealdb.com/images/media/meals/y2irzl1585563479.jpg",
@@ -1146,7 +1210,8 @@
         "Honey",
         "Fruit Mix"
       ],
-      "video": "JE8crtueXs8"
+      "video": "JE8crtueXs8",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-hot-chocolate-fudge": {
       "image": "https://www.themealdb.com/images/media/meals/xrysxr1483568462.jpg",
@@ -1160,7 +1225,8 @@
         "White Chocolate Chips",
         "Miniature Marshmallows"
       ],
-      "video": "oJvbsVSblfk"
+      "video": "oJvbsVSblfk",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-jam-jam-cookies": {
       "image": "https://www.themealdb.com/images/media/meals/sktequ1764447186.jpg",
@@ -1180,7 +1246,8 @@
         "Flour",
         "Jam"
       ],
-      "video": "8dh7HmkBLCI"
+      "video": "8dh7HmkBLCI",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-jam-roly-poly": {
       "image": "https://www.themealdb.com/images/media/meals/ysqupp1511640538.jpg",
@@ -1195,7 +1262,8 @@
         "Raspberry Jam",
         "Custard"
       ],
-      "video": "5ZYWVQ8imVA"
+      "video": "5ZYWVQ8imVA",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-jamaican-banana-fritters": {
       "image": "https://www.themealdb.com/images/media/meals/ul2uy31764794321.jpg",
@@ -1211,7 +1279,8 @@
         "All purpose flour",
         "Oil"
       ],
-      "video": null
+      "video": null,
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-jamaican-cornmeal-porridge": {
       "image": "https://www.themealdb.com/images/media/meals/sng9bm1765320170.jpg",
@@ -1227,7 +1296,8 @@
         "Ground Allspice",
         "Sweetened Condensed Milk"
       ],
-      "video": "NACm9tDACRc"
+      "video": "NACm9tDACRc",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-jamaican-spice-bun-recipe": {
       "image": "https://www.themealdb.com/images/media/meals/08c5f41764791918.jpg",
@@ -1251,7 +1321,8 @@
         "Raisins",
         "Dried Cherries"
       ],
-      "video": null
+      "video": null,
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-jamaican-sweet-potato-pudding": {
       "image": "https://www.themealdb.com/images/media/meals/xj9sa81764788866.jpg",
@@ -1274,7 +1345,8 @@
         "Ground Cinnamon",
         "Ground Nutmeg"
       ],
-      "video": "8W8hZeGuiOc"
+      "video": "8W8hZeGuiOc",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-key-lime-pie": {
       "image": "https://www.themealdb.com/images/media/meals/qpqtuu1511386216.jpg",
@@ -1290,7 +1362,8 @@
         "Icing Sugar",
         "Lime"
       ],
-      "video": "q4Rz7tUkX9A"
+      "video": "q4Rz7tUkX9A",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-knafeh": {
       "image": "https://www.themealdb.com/images/media/meals/76nffj1763593933.jpg",
@@ -1310,7 +1383,8 @@
         "Rose water",
         "Lemon Juice"
       ],
-      "video": "3EF_R7__xu4"
+      "video": "3EF_R7__xu4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-krispy-kreme-donut": {
       "image": "https://www.themealdb.com/images/media/meals/4i5cnx1587672171.jpg",
@@ -1332,7 +1406,8 @@
         "Boiling Water",
         "Butter"
       ],
-      "video": "SamYg6IUGOI"
+      "video": "SamYg6IUGOI",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-kv-fjord-cake-verdens-beste-world-s-best-cake": {
       "image": "https://www.themealdb.com/images/media/meals/gdn1ot1763075684.jpg",
@@ -1356,7 +1431,8 @@
         "Almonds",
         "Whipping Cream"
       ],
-      "video": "FjQRhFS3aZU"
+      "video": "FjQRhFS3aZU",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-lamingtons": {
       "image": "https://www.themealdb.com/images/media/meals/j2n7vg1761848636.jpg",
@@ -1378,7 +1454,8 @@
         "Cocoa Powder",
         "Icing Sugar"
       ],
-      "video": "CbHWqzw4Qxg"
+      "video": "CbHWqzw4Qxg",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-madeira-cake": {
       "image": "https://www.themealdb.com/images/media/meals/urtqut1511723591.jpg",
@@ -1393,7 +1470,8 @@
         "Lemon",
         "Mixed Peel"
       ],
-      "video": "-YDh4WEmK_E"
+      "video": "-YDh4WEmK_E",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-mamoul-eid-biscuits": {
       "image": "https://www.themealdb.com/images/media/meals/35kejr1763599712.jpg",
@@ -1407,7 +1485,8 @@
         "Milk",
         "Icing Sugar"
       ],
-      "video": "RqBeOaXvqGM"
+      "video": "RqBeOaXvqGM",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-mazariner-scandinavian-almond-tartlets": {
       "image": "https://www.themealdb.com/images/media/meals/uh1n5u1763075545.jpg",
@@ -1429,7 +1508,8 @@
         "Heavy Cream",
         "Almond Extract"
       ],
-      "video": "ZpZ_8mcmNLI"
+      "video": "ZpZ_8mcmNLI",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-mince-pies": {
       "image": "https://www.themealdb.com/images/media/meals/qe8pf51576795532.jpg",
@@ -1443,7 +1523,8 @@
         "Egg",
         "Icing Sugar"
       ],
-      "video": "PnXft7lQNJE"
+      "video": "PnXft7lQNJE",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-mini-bundt-cakes": {
       "image": "https://www.themealdb.com/images/media/meals/tzt3it1764363293.jpg",
@@ -1459,7 +1540,8 @@
         "Milk",
         "Icing Sugar"
       ],
-      "video": "4agkoGMcL2w"
+      "video": "4agkoGMcL2w",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-nanaimo-bars": {
       "image": "https://www.themealdb.com/images/media/meals/vwuprt1511813703.jpg",
@@ -1480,7 +1562,8 @@
         "Dark Chocolate",
         "Butter"
       ],
-      "video": "MMrE4I1ZtWo"
+      "video": "MMrE4I1ZtWo",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-new-york-cheesecake": {
       "image": "https://www.themealdb.com/images/media/meals/swttys1511385853.jpg",
@@ -1500,7 +1583,8 @@
         "Caster Sugar",
         "Lemon Juice"
       ],
-      "video": "tspdJ6hxqnc"
+      "video": "tspdJ6hxqnc",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-no-churn-rum-raisin-ice-cream": {
       "image": "https://www.themealdb.com/images/media/meals/s9qyzd1764790772.jpg",
@@ -1517,7 +1601,8 @@
         "Heavy Cream",
         "Salt"
       ],
-      "video": "6WpzVZrOwIs"
+      "video": "6WpzVZrOwIs",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-norwegian-krumkake": {
       "image": "https://www.themealdb.com/images/media/meals/z9g8011763075640.jpg",
@@ -1533,7 +1618,8 @@
         "Flour",
         "Water"
       ],
-      "video": "7JXuI2V2MLg"
+      "video": "7JXuI2V2MLg",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-oatmeal-pancakes": {
       "image": "https://www.themealdb.com/images/media/meals/c400ok1764439058.jpg",
@@ -1551,7 +1637,8 @@
         "Sugar Syrup",
         "Strawberries"
       ],
-      "video": "kkrRFWN4LG4"
+      "video": "kkrRFWN4LG4",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-pancakes": {
       "image": "https://www.themealdb.com/images/media/meals/rwuyqx1511383174.jpg",
@@ -1566,7 +1653,8 @@
         "Raspberries",
         "Blueberries"
       ],
-      "video": "LWuuCndtJr0"
+      "video": "LWuuCndtJr0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-parkin-cake": {
       "image": "https://www.themealdb.com/images/media/meals/qxuqtt1511724269.jpg",
@@ -1583,7 +1671,8 @@
         "Self-raising Flour",
         "Ground Ginger"
       ],
-      "video": "k1lG4vk2MQA"
+      "video": "k1lG4vk2MQA",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-passion-fruit-mousse": {
       "image": "https://www.themealdb.com/images/media/meals/gkcdpl1764441325.jpg",
@@ -1597,7 +1686,8 @@
         "Egg White",
         "Mint"
       ],
-      "video": "x5SRhOq3vfs"
+      "video": "x5SRhOq3vfs",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-peach-blueberry-grunt": {
       "image": "https://www.themealdb.com/images/media/meals/ssxvup1511387476.jpg",
@@ -1616,7 +1706,8 @@
         "Cinnamon",
         "Milk"
       ],
-      "video": "SNeO28BCpsc"
+      "video": "SNeO28BCpsc",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-peanut-butter-cheesecake": {
       "image": "https://www.themealdb.com/images/media/meals/qtuuys1511387068.jpg",
@@ -1634,7 +1725,8 @@
         "Light Brown Soft Sugar",
         "Peanut Brittle"
       ],
-      "video": "QSTsturcyL0"
+      "video": "QSTsturcyL0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-peanut-butter-cookies": {
       "image": "https://www.themealdb.com/images/media/meals/1544384070.jpg",
@@ -1645,7 +1737,8 @@
         "Sugar",
         "Egg"
       ],
-      "video": null
+      "video": null,
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-pear-tarte-tatin": {
       "image": "https://www.themealdb.com/images/media/meals/rxvxrr1511797671.jpg",
@@ -1661,7 +1754,8 @@
         "Brandy",
         "Puff Pastry"
       ],
-      "video": "8U1tKWKDeWA"
+      "video": "8U1tKWKDeWA",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-piernik-polish-gingerbread": {
       "image": "https://www.themealdb.com/images/media/meals/kwmdk41764120884.jpg",
@@ -1683,7 +1777,8 @@
         "Dark Chocolate",
         "Clear Honey"
       ],
-      "video": "SGkMAlrTu6g"
+      "video": "SGkMAlrTu6g",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-pistachio-cake": {
       "image": "https://www.themealdb.com/images/media/meals/xvgpng1764121726.jpg",
@@ -1704,7 +1799,8 @@
         "Raspberries",
         "Unwaxed Lime"
       ],
-      "video": "ACpikfieDP0"
+      "video": "ACpikfieDP0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-pistachio-kunafa-chocolate-cake-and-cupcakes": {
       "image": "https://www.themealdb.com/images/media/meals/yh3sg71763741307.jpg",
@@ -1725,7 +1821,8 @@
         "Dark Chocolate",
         "Malai"
       ],
-      "video": "vINcKAS7Ig8"
+      "video": "vINcKAS7Ig8",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-polish-chocolate-walnut-cake": {
       "image": "https://www.themealdb.com/images/media/meals/e8ihjp1764123021.jpg",
@@ -1744,7 +1841,8 @@
         "Double Cream",
         "Chocolate Chips"
       ],
-      "video": null
+      "video": null,
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-polish-doughnuts-p-czki": {
       "image": "https://www.themealdb.com/images/media/meals/x6jqog1764359857.jpg",
@@ -1770,7 +1868,8 @@
         "Almond Essence",
         "Almonds"
       ],
-      "video": "17jL5nZrgPw"
+      "video": "17jL5nZrgPw",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-polskie-nalesniki-polish-pancakes": {
       "image": "https://www.themealdb.com/images/media/meals/58bkyo1593350017.jpg",
@@ -1785,7 +1884,8 @@
         "Sugar",
         "Butter"
       ],
-      "video": "EZS4ev2crHc"
+      "video": "EZS4ev2crHc",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-portuguese-custard-tarts": {
       "image": "https://www.themealdb.com/images/media/meals/vmz7gl1614350221.jpg",
@@ -1805,7 +1905,8 @@
         "Vanilla",
         "Cinnamon"
       ],
-      "video": "lWLCxui1Mw8"
+      "video": "lWLCxui1Mw8",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-postre-chaj": {
       "image": "https://www.themealdb.com/images/media/meals/wii0591764375062.jpg",
@@ -1827,7 +1928,8 @@
         "Peach Juice",
         "Cornstarch"
       ],
-      "video": "-O6MsNm39Yw"
+      "video": "-O6MsNm39Yw",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-pouding-chomeur": {
       "image": "https://www.themealdb.com/images/media/meals/yqqqwu1511816912.jpg",
@@ -1846,7 +1948,8 @@
         "Single Cream",
         "Butter"
       ],
-      "video": "WFvj71RZYPc"
+      "video": "WFvj71RZYPc",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-pumpkin-pie": {
       "image": "https://www.themealdb.com/images/media/meals/usuqtp1511385394.jpg",
@@ -1865,7 +1968,8 @@
         "Milk",
         "Icing Sugar"
       ],
-      "video": "hpapqEeb36k"
+      "video": "hpapqEeb36k",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-raspberry-mousse": {
       "image": "https://www.themealdb.com/images/media/meals/v5jrnn1764362830.jpg",
@@ -1878,7 +1982,8 @@
         "Lemon",
         "Whipping Cream"
       ],
-      "video": "YbFsvvwcSCw"
+      "video": "YbFsvvwcSCw",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-rock-cakes": {
       "image": "https://www.themealdb.com/images/media/meals/tqrrsq1511723764.jpg",
@@ -1894,7 +1999,8 @@
         "Milk",
         "Vanilla Extract"
       ],
-      "video": "tY3taZO3Aro"
+      "video": "tY3taZO3Aro",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-rocky-road-fudge": {
       "image": "https://www.themealdb.com/images/media/meals/vtxyxv1483567157.jpg",
@@ -1907,7 +2013,8 @@
         "Vanilla Extract",
         "Peanuts"
       ],
-      "video": "N1aJ3nEYXyg"
+      "video": "N1aJ3nEYXyg",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-rogaliki-polish-croissant-cookies": {
       "image": "https://www.themealdb.com/images/media/meals/7mxnzz1593350801.jpg",
@@ -1921,7 +2028,8 @@
         "Flour",
         "Jam"
       ],
-      "video": "VAR10T9mfhU"
+      "video": "VAR10T9mfhU",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-r-mmegr-t-norwegian-sour-cream-porridge": {
       "image": "https://www.themealdb.com/images/media/meals/hyk47c1762772689.jpg",
@@ -1936,7 +2044,8 @@
         "Cinnamon",
         "Butter"
       ],
-      "video": "v4rIJOWXM3w"
+      "video": "v4rIJOWXM3w",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-salmon-eggs-eggs-benedict": {
       "image": "https://www.themealdb.com/images/media/meals/1550440197.jpg",
@@ -1953,7 +2062,8 @@
         "Egg",
         "Unsalted Butter"
       ],
-      "video": "Woiiet4vQ58"
+      "video": "Woiiet4vQ58",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-salted-caramel-cheescake": {
       "image": "https://www.themealdb.com/images/media/meals/xqrwyr1511133646.jpg",
@@ -1973,7 +2083,8 @@
         "Toffee Popcorn",
         "Pretzels"
       ],
-      "video": "q5dQp3qpmI4"
+      "video": "q5dQp3qpmI4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-saskatoon-pie": {
       "image": "https://www.themealdb.com/images/media/meals/5xdrkw1764444472.jpg",
@@ -1995,7 +2106,8 @@
         "Egg",
         "Water"
       ],
-      "video": "wla0ijWVLCs"
+      "video": "wla0ijWVLCs",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-seri-muka-kuih": {
       "image": "https://www.themealdb.com/images/media/meals/6ut2og1619790195.jpg",
@@ -2012,7 +2124,8 @@
         "Coconut Cream",
         "Sugar"
       ],
-      "video": "_NJtCfqgaBo"
+      "video": "_NJtCfqgaBo",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-smoked-haddock-kedgeree": {
       "image": "https://www.themealdb.com/images/media/meals/1550441275.jpg",
@@ -2032,7 +2145,8 @@
         "Parsley",
         "Lemon"
       ],
-      "video": "QqdzDCWS4gQ"
+      "video": "QqdzDCWS4gQ",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-spanish-fig-almond-balls": {
       "image": "https://www.themealdb.com/images/media/meals/si2rty1763282314.jpg",
@@ -2048,7 +2162,8 @@
         "Cloves",
         "Sesame Seed"
       ],
-      "video": null
+      "video": null,
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-spotted-dick": {
       "image": "https://www.themealdb.com/images/media/meals/xqvyqr1511638875.jpg",
@@ -2065,7 +2180,8 @@
         "Milk",
         "Custard"
       ],
-      "video": "fu15XOF-ros"
+      "video": "fu15XOF-ros",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-sticky-toffee-pudding": {
       "image": "https://www.themealdb.com/images/media/meals/xqqqtu1511637379.jpg",
@@ -2087,7 +2203,8 @@
         "Double Cream",
         "Vanilla Extract"
       ],
-      "video": "Wytv3bjqJII"
+      "video": "Wytv3bjqJII",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-sticky-toffee-pudding-ultimate": {
       "image": "https://www.themealdb.com/images/media/meals/xrptpq1483909204.jpg",
@@ -2110,7 +2227,8 @@
         "double cream",
         "black treacle"
       ],
-      "video": "hKq6RbxJHBo"
+      "video": "hKq6RbxJHBo",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-strawberries-romanoff": {
       "image": "https://www.themealdb.com/images/media/meals/oe8rg51699014028.jpg",
@@ -2123,7 +2241,8 @@
         "Cream",
         "Sour Cream"
       ],
-      "video": "ybWHc4Vi-xU"
+      "video": "ybWHc4Vi-xU",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-strawberry-rhubarb-pie": {
       "image": "https://www.themealdb.com/images/media/meals/178z5o1585514569.jpg",
@@ -2145,7 +2264,8 @@
         "Milk",
         "Sugar"
       ],
-      "video": "tGw5Pwm4YA0"
+      "video": "tGw5Pwm4YA0",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-sugar-pie": {
       "image": "https://www.themealdb.com/images/media/meals/yrstur1511816601.jpg",
@@ -2160,7 +2280,8 @@
         "Plain Flour",
         "Milk"
       ],
-      "video": "uVQ66jiL-Dc"
+      "video": "uVQ66jiL-Dc",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-suksessterte-norwegian-almond-success-cake": {
       "image": "https://www.themealdb.com/images/media/meals/de83k51763075604.jpg",
@@ -2178,7 +2299,8 @@
         "Vanilla Extract",
         "Butter"
       ],
-      "video": "LgIQXxkOrMM"
+      "video": "LgIQXxkOrMM",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-lance-s-makom": {
       "image": "https://www.themealdb.com/images/media/meals/d6o4nu1763362422.jpg",
@@ -2193,7 +2315,8 @@
         "Powdered Sugar",
         "Butter"
       ],
-      "video": null
+      "video": null,
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-summer-pudding": {
       "image": "https://www.themealdb.com/images/media/meals/rsqwus1511640214.jpg",
@@ -2207,7 +2330,8 @@
         "Caster Sugar",
         "Bread"
       ],
-      "video": "akJIO6UhXtA"
+      "video": "akJIO6UhXtA",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-tall-skoleboller": {
       "image": "https://www.themealdb.com/images/media/meals/xihiu41762773169.jpg",
@@ -2230,7 +2354,8 @@
         "Water",
         "Shredded Coconut"
       ],
-      "video": "3LvxDuZuPkU"
+      "video": "3LvxDuZuPkU",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-tarte-tatin": {
       "image": "https://www.themealdb.com/images/media/meals/ryspuw1511786688.jpg",
@@ -2244,7 +2369,8 @@
         "Butter",
         "Creme Fraiche"
       ],
-      "video": "8xDM8U6h9Pw"
+      "video": "8xDM8U6h9Pw",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-timbits": {
       "image": "https://www.themealdb.com/images/media/meals/txsupu1511815755.jpg",
@@ -2261,7 +2387,8 @@
         "Oil",
         "Icing Sugar"
       ],
-      "video": "fFLn1h80AGQ"
+      "video": "fFLn1h80AGQ",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-torrijas-with-sherry": {
       "image": "https://www.themealdb.com/images/media/meals/f3ee3y1763309332.jpg",
@@ -2278,7 +2405,8 @@
         "Icing Sugar",
         "Creme Fraiche"
       ],
-      "video": "RGUp1N5KAGY"
+      "video": "RGUp1N5KAGY",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-treacle-tart": {
       "image": "https://www.themealdb.com/images/media/meals/wprvrw1511641295.jpg",
@@ -2292,7 +2420,8 @@
         "Lemons",
         "Eggs"
       ],
-      "video": "YMmgKCNcqwI"
+      "video": "YMmgKCNcqwI",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-tunisian-orange-cake": {
       "image": "https://www.themealdb.com/images/media/meals/y4jpgq1560459207.jpg",
@@ -2307,7 +2436,8 @@
         "Eggs",
         "Vanilla Extract"
       ],
-      "video": "rCUxg866Ea4"
+      "video": "rCUxg866Ea4",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-ugali-kenyan-cornmeal": {
       "image": "https://www.themealdb.com/images/media/meals/smoa3h1762341142.jpg",
@@ -2317,7 +2447,8 @@
         "Water",
         "White Cornmeal"
       ],
-      "video": "yjue2KTETdE"
+      "video": "yjue2KTETdE",
+      "category": "Breakfast"
     },
     "dinner-baked-casserole-mealdb-vanilla-alfajores": {
       "image": "https://www.themealdb.com/images/media/meals/3wnyvh1764373818.jpg",
@@ -2337,7 +2468,8 @@
         "Dulce de leche",
         "Coconut Flakes"
       ],
-      "video": "9MncGG2cH_g"
+      "video": "9MncGG2cH_g",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-walnut-roll-gu-vara": {
       "image": "https://www.themealdb.com/images/media/meals/u9l7k81628771647.jpg",
@@ -2358,7 +2490,8 @@
         "Milk",
         "Icing Sugar"
       ],
-      "video": "Q_akngSJVrQ"
+      "video": "Q_akngSJVrQ",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-walnut-date-honey-cake": {
       "image": "https://www.themealdb.com/images/media/meals/towo9c1763814590.jpg",
@@ -2375,7 +2508,8 @@
         "Stoned Dates",
         "Walnuts"
       ],
-      "video": "ivR-YRcQk08"
+      "video": "ivR-YRcQk08",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-white-chocolate-creme-brulee": {
       "image": "https://www.themealdb.com/images/media/meals/uryqru1511798039.jpg",
@@ -2389,7 +2523,8 @@
         "Caster Sugar",
         "Caster Sugar"
       ],
-      "video": "LmJ0lsPLHDc"
+      "video": "LmJ0lsPLHDc",
+      "category": "Dessert"
     },
     "dinner-baked-casserole-mealdb-yemeni-lahsa-elite-shakshuka": {
       "image": "https://www.themealdb.com/images/media/meals/30s7vf1763741844.jpg",
@@ -2404,7 +2539,8 @@
         "Black Pepper",
         "Liquid Cheese"
       ],
-      "video": null
+      "video": null,
+      "category": "Breakfast"
     },
     "dinner-bowls-mealdb-air-fryer-egg-rolls": {
       "image": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg",
@@ -2426,7 +2562,8 @@
         "Plum Sauce",
         "Soy Sauce"
       ],
-      "video": "XnA-wcVb4l0"
+      "video": "XnA-wcVb4l0",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-algerian-bouzgene-berber-bread-with-roasted-pepper-sauce": {
       "image": "https://www.themealdb.com/images/media/meals/se5vhk1764114880.jpg",
@@ -2445,7 +2582,8 @@
         "Olive Oil",
         "Olive Oil"
       ],
-      "video": null
+      "video": null,
+      "category": "Side"
     },
     "dinner-bowls-mealdb-algerian-carrots": {
       "image": "https://www.themealdb.com/images/media/meals/o2cd4r1764113576.jpg",
@@ -2464,7 +2602,8 @@
         "Bay Leaf",
         "Lemon Juice"
       ],
-      "video": "mF2ND56szUQ"
+      "video": "mF2ND56szUQ",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-baba-ghanoush": {
       "image": "https://www.themealdb.com/images/media/meals/dlmh401760524897.jpg",
@@ -2482,7 +2621,8 @@
         "Mint",
         "Parsley"
       ],
-      "video": null
+      "video": null,
+      "category": "Side"
     },
     "dinner-bowls-mealdb-bean-sausage-hotpot": {
       "image": "https://www.themealdb.com/images/media/meals/vxuyrx1511302687.jpg",
@@ -2495,7 +2635,8 @@
         "Black Treacle",
         "English Mustard"
       ],
-      "video": "B0YX0yPX4Wo"
+      "video": "B0YX0yPX4Wo",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-blini-pancakes": {
       "image": "https://www.themealdb.com/images/media/meals/0206h11699013358.jpg",
@@ -2510,7 +2651,8 @@
         "Butter",
         "Egg"
       ],
-      "video": "GsB8ZI5vREA"
+      "video": "GsB8ZI5vREA",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-boulang-re-potatoes": {
       "image": "https://www.themealdb.com/images/media/meals/qywups1511796761.jpg",
@@ -2523,7 +2665,8 @@
         "Potatoes",
         "Vegetable Stock"
       ],
-      "video": "gcXPruv1Mjg"
+      "video": "gcXPruv1Mjg",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-brie-wrapped-in-prosciutto-brioche": {
       "image": "https://www.themealdb.com/images/media/meals/qqpwsy1511796276.jpg",
@@ -2540,7 +2683,8 @@
         "Brie",
         "Prosciutto"
       ],
-      "video": "FzNPPD8lbWg"
+      "video": "FzNPPD8lbWg",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-burek": {
       "image": "https://www.themealdb.com/images/media/meals/tkxquw1628771028.jpg",
@@ -2554,7 +2698,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "YsJXZwE5pdY"
+      "video": "YsJXZwE5pdY",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-cacik": {
       "image": "https://www.themealdb.com/images/media/meals/16zbeu1763789342.jpg",
@@ -2568,7 +2713,8 @@
         "Cucumber",
         "Garlic"
       ],
-      "video": "eIDgcvpAvf8"
+      "video": "eIDgcvpAvf8",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-callaloo-and-saltfish": {
       "image": "https://www.themealdb.com/images/media/meals/73o3vq1765317873.jpg",
@@ -2586,7 +2732,8 @@
         "Thyme",
         "Black Pepper"
       ],
-      "video": "n1fRCk-zTRM"
+      "video": "n1fRCk-zTRM",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-callaloo-jamaican-style": {
       "image": "https://www.themealdb.com/images/media/meals/ussyxw1515364536.jpg",
@@ -2604,7 +2751,8 @@
         "Banana",
         "Vegetable Oil"
       ],
-      "video": "bCr3GasJWwE"
+      "video": "bCr3GasJWwE",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-chakchouka": {
       "image": "https://www.themealdb.com/images/media/meals/gpz67p1560458984.jpg",
@@ -2623,7 +2771,8 @@
         "Chili Powder",
         "Eggs"
       ],
-      "video": "EHKNu93MSx4"
+      "video": "EHKNu93MSx4",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-challah": {
       "image": "https://www.themealdb.com/images/media/meals/fm01ky1764366365.jpg",
@@ -2637,7 +2786,8 @@
         "Sunflower Oil",
         "Poppy Seeds"
       ],
-      "video": "RAYv3n4q-Wc"
+      "video": "RAYv3n4q-Wc",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-cheese-borek": {
       "image": "https://www.themealdb.com/images/media/meals/oal8x31764119345.jpg",
@@ -2653,7 +2803,8 @@
         "Phyllo Dough",
         "Unsalted Butter"
       ],
-      "video": "UphcO5hC9rU"
+      "video": "UphcO5hC9rU",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-corba": {
       "image": "https://www.themealdb.com/images/media/meals/58oia61564916529.jpg",
@@ -2674,7 +2825,8 @@
         "Water",
         "Sea Salt"
       ],
-      "video": "VVnZd8A84z4"
+      "video": "VVnZd8A84z4",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-duck-confit": {
       "image": "https://www.themealdb.com/images/media/meals/wvpvsu1511786158.jpg",
@@ -2688,7 +2840,8 @@
         "Duck Legs",
         "White Wine"
       ],
-      "video": "MHhLJqghY-o"
+      "video": "MHhLJqghY-o",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-fain": {
       "image": "https://www.themealdb.com/images/media/meals/849jd81763075251.jpg",
@@ -2701,7 +2854,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": null
+      "video": null,
+      "category": "Side"
     },
     "dinner-bowls-mealdb-fennel-dauphinoise": {
       "image": "https://www.themealdb.com/images/media/meals/ytttsv1511798734.jpg",
@@ -2716,7 +2870,8 @@
         "Butter",
         "Parmesan Cheese"
       ],
-      "video": "tXBzZm2kkh8"
+      "video": "tXBzZm2kkh8",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-feteer-meshaltet": {
       "image": "https://www.themealdb.com/images/media/meals/9f4z6v1598734293.jpg",
@@ -2729,7 +2884,8 @@
         "Unsalted Butter",
         "Olive Oil"
       ],
-      "video": "-mW1unsVhFU"
+      "video": "-mW1unsVhFU",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-french-lentils-with-garlic-and-thyme": {
       "image": "https://www.themealdb.com/images/media/meals/vwwspt1487394060.jpg",
@@ -2746,7 +2902,8 @@
         "Salt",
         "Celery"
       ],
-      "video": "CrlTS1mJQMA"
+      "video": "CrlTS1mJQMA",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-french-omelette": {
       "image": "https://www.themealdb.com/images/media/meals/yvpuuy1511797244.jpg",
@@ -2761,7 +2918,8 @@
         "Chives",
         "Gruyère"
       ],
-      "video": "qXPhVYpQLPA"
+      "video": "qXPhVYpQLPA",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-french-onion-soup": {
       "image": "https://www.themealdb.com/images/media/meals/xvrrux1511783685.jpg",
@@ -2779,7 +2937,8 @@
         "Bread",
         "Gruyère"
       ],
-      "video": "-DLDMQucqDI"
+      "video": "-DLDMQucqDI",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-fresh-sardines": {
       "image": "https://www.themealdb.com/images/media/meals/nv5lf31628771380.jpg",
@@ -2791,7 +2950,8 @@
         "Flour",
         "Salt"
       ],
-      "video": "DDaZoXP1Mdc"
+      "video": "DDaZoXP1Mdc",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-griddled-flatbreads": {
       "image": "https://www.themealdb.com/images/media/meals/8825lo1763815264.jpg",
@@ -2804,7 +2964,8 @@
         "Sugar",
         "Olive Oil"
       ],
-      "video": "s_ilia2LZ4U"
+      "video": "s_ilia2LZ4U",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-hummus": {
       "image": "https://www.themealdb.com/images/media/meals/gpon5u1763801180.jpg",
@@ -2817,7 +2978,8 @@
         "Greek Yogurt",
         "Lemon"
       ],
-      "video": "EsZFJEjANiA"
+      "video": "EsZFJEjANiA",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-jamaican-boiled-dumplings": {
       "image": "https://www.themealdb.com/images/media/meals/tsdbcq1764795636.jpg",
@@ -2830,7 +2992,8 @@
         "Salt",
         "Water"
       ],
-      "video": "RhUxdkYIHPY"
+      "video": "RhUxdkYIHPY",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-jamaican-festival-sweet-dumpling": {
       "image": "https://www.themealdb.com/images/media/meals/g6xb8m1764875029.jpg",
@@ -2846,7 +3009,8 @@
         "Milk",
         "Oil"
       ],
-      "video": "N270k22MPWk"
+      "video": "N270k22MPWk",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-jamaican-fried-dumplings": {
       "image": "https://www.themealdb.com/images/media/meals/dd7t4d1764877271.jpg",
@@ -2859,7 +3023,8 @@
         "Milk",
         "Oil"
       ],
-      "video": "W5AJhsW-X44"
+      "video": "W5AJhsW-X44",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-jamaican-steamed-cabbage": {
       "image": "https://www.themealdb.com/images/media/meals/paejva1765321314.jpg",
@@ -2880,7 +3045,8 @@
         "Kosher Salt",
         "Black Pepper"
       ],
-      "video": "amEkrC9rzgM"
+      "video": "amEkrC9rzgM",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-japanese-gohan-rice": {
       "image": "https://www.themealdb.com/images/media/meals/kw92t41604181871.jpg",
@@ -2892,7 +3058,8 @@
         "Pickle Juice",
         "Spring Onions"
       ],
-      "video": "rZO86_-MIp0"
+      "video": "rZO86_-MIp0",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-khobz-el-dar-algerian-semolina-bread": {
       "image": "https://www.themealdb.com/images/media/meals/5u37fy1764116774.jpg",
@@ -2913,7 +3080,8 @@
         "All purpose flour",
         "Water"
       ],
-      "video": "-BzhiwgfAOQ"
+      "video": "-BzhiwgfAOQ",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-kumpir": {
       "image": "https://www.themealdb.com/images/media/meals/mlchx21564916997.jpg",
@@ -2927,7 +3095,8 @@
         "Red Pepper",
         "Red Chilli Flakes"
       ],
-      "video": "IEDEtZ4UVtI"
+      "video": "IEDEtZ4UVtI",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-locro": {
       "image": "https://www.themealdb.com/images/media/meals/5sgsob1763196284.jpg",
@@ -2946,7 +3115,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "vX0KYKAkBTU"
+      "video": "vX0KYKAkBTU",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-migas": {
       "image": "https://www.themealdb.com/images/media/meals/xd9aj21740432378.jpg",
@@ -2958,7 +3128,8 @@
         "Garlic",
         "Pork"
       ],
-      "video": "GSvFVBpqMKI"
+      "video": "GSvFVBpqMKI",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-mushroom-soup-with-buckwheat": {
       "image": "https://www.themealdb.com/images/media/meals/1ngcbf1628770793.jpg",
@@ -2976,7 +3147,8 @@
         "White Wine Vinegar",
         "Parsley"
       ],
-      "video": "M1ok7mG9-Qc"
+      "video": "M1ok7mG9-Qc",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-mustard-champ": {
       "image": "https://www.themealdb.com/images/media/meals/o7p9581608589317.jpg",
@@ -2990,7 +3162,8 @@
         "Spring Onions",
         "Spring Onions"
       ],
-      "video": "_iKllHSC978"
+      "video": "_iKllHSC978",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-mutabbaq": {
       "image": "https://www.themealdb.com/images/media/meals/i5o2b61763739053.jpg",
@@ -3013,7 +3186,8 @@
         "Black Pepper",
         "Sugar"
       ],
-      "video": "xzu8XswXqcs"
+      "video": "xzu8XswXqcs",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-norwegian-potato-lefse": {
       "image": "https://www.themealdb.com/images/media/meals/hxcuj01762772827.jpg",
@@ -3031,7 +3205,8 @@
         "Granulated Sugar",
         "Heavy Cream"
       ],
-      "video": null
+      "video": null,
+      "category": "Side"
     },
     "dinner-bowls-mealdb-osso-buco-alla-milanese": {
       "image": "https://www.themealdb.com/images/media/meals/wwuqvt1487345467.jpg",
@@ -3057,7 +3232,8 @@
         "Garlic",
         "Lemon Zest"
       ],
-      "video": "9GUTC2Qwrf0"
+      "video": "9GUTC2Qwrf0",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-pierogi-polish-dumplings": {
       "image": "https://www.themealdb.com/images/media/meals/45xxr21593348847.jpg",
@@ -3076,7 +3252,8 @@
         "Salt",
         "Baking Powder"
       ],
-      "video": "lyqDmUroZrI"
+      "video": "lyqDmUroZrI",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-pizza-express-margherita": {
       "image": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg",
@@ -3095,7 +3272,8 @@
         "Basil",
         "Black Pepper"
       ],
-      "video": "Mt5lgUZRoUg"
+      "video": "Mt5lgUZRoUg",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-polish-patties-kotlety": {
       "image": "https://www.themealdb.com/images/media/meals/vvn5f71764360273.jpg",
@@ -3112,7 +3290,8 @@
         "Marjoram",
         "Breadcrumbs"
       ],
-      "video": null
+      "video": null,
+      "category": "Side"
     },
     "dinner-bowls-mealdb-poutine": {
       "image": "https://www.themealdb.com/images/media/meals/uuyrrx1487327597.jpg",
@@ -3124,7 +3303,8 @@
         "Potatoes",
         "Cheese Curds"
       ],
-      "video": "UVAMAoA2_WU"
+      "video": "UVAMAoA2_WU",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-prawn-fennel-bisque": {
       "image": "https://www.themealdb.com/images/media/meals/rtwwvv1511799504.jpg",
@@ -3144,7 +3324,8 @@
         "Double Cream",
         "Prawns"
       ],
-      "video": "4thpMbDakgM"
+      "video": "4thpMbDakgM",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-purple-sprouting-broccoli-tempura-with-nuoc-cham": {
       "image": "https://www.themealdb.com/images/media/meals/xnv4wf1763756529.jpg",
@@ -3162,7 +3343,8 @@
         "Birds-eye Chillies",
         "Sugar"
       ],
-      "video": null
+      "video": null,
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-ramen-noodles-with-boiled-egg": {
       "image": "https://www.themealdb.com/images/media/meals/ip5xtp1769779958.jpg",
@@ -3178,7 +3360,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "AbJNVnkndS4"
+      "video": "AbJNVnkndS4",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-rye-bread": {
       "image": "https://www.themealdb.com/images/media/meals/lmc6r51764365554.jpg",
@@ -3192,7 +3375,8 @@
         "Honey",
         "Caraway Seed"
       ],
-      "video": "bP7m7xx0GpM"
+      "video": "bP7m7xx0GpM",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-sesame-cucumber-salad": {
       "image": "https://www.themealdb.com/images/media/meals/93iok31766436070.jpg",
@@ -3207,7 +3391,8 @@
         "Red Chilli Flakes",
         "Sesame Seed"
       ],
-      "video": "q37qn81lg5c"
+      "video": "q37qn81lg5c",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-shakshouka": {
       "image": "https://www.themealdb.com/images/media/meals/crd1jz1763592990.jpg",
@@ -3221,7 +3406,8 @@
         "Black Pepper",
         "Salt"
       ],
-      "video": "618QsMaVXp8"
+      "video": "618QsMaVXp8",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-shakshuka-feta-cheese": {
       "image": "https://www.themealdb.com/images/media/meals/wpkfin1763597958.jpg",
@@ -3241,7 +3427,8 @@
         "Salt",
         "Black Pepper"
       ],
-      "video": "xaBo3BxKzp8"
+      "video": "xaBo3BxKzp8",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-shawarma-bread": {
       "image": "https://www.themealdb.com/images/media/meals/i8l2fu1763742525.jpg",
@@ -3255,7 +3442,8 @@
         "Oil",
         "Water"
       ],
-      "video": "ndkTbgsTCeI"
+      "video": "ndkTbgsTCeI",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-smoked-aubergine-pur-e": {
       "image": "https://www.themealdb.com/images/media/meals/8c8m4q1763791156.jpg",
@@ -3268,7 +3456,8 @@
         "Yogurt",
         "Dill"
       ],
-      "video": "JOXBWo37wWU"
+      "video": "JOXBWo37wWU",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-snert-dutch-split-pea-soup": {
       "image": "https://www.themealdb.com/images/media/meals/9ptx0a1565090843.jpg",
@@ -3287,7 +3476,8 @@
         "Celeriac",
         "Sausages"
       ],
-      "video": "5YV0sJLtLt8"
+      "video": "5YV0sJLtLt8",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-spanish-meatballs-with-clams-chorizo-squid": {
       "image": "https://www.themealdb.com/images/media/meals/2wt8721763334199.jpg",
@@ -3312,7 +3502,8 @@
         "Parsley",
         "Extra Virgin Olive Oil"
       ],
-      "video": null
+      "video": null,
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-split-pea-soup": {
       "image": "https://www.themealdb.com/images/media/meals/xxtsvx1511814083.jpg",
@@ -3328,7 +3519,8 @@
         "Frozen Peas",
         "Bread"
       ],
-      "video": "qdhWz7qAaCU"
+      "video": "qdhWz7qAaCU",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-syrian-bread": {
       "image": "https://www.themealdb.com/images/media/meals/54xzk31760524666.jpg",
@@ -3342,7 +3534,8 @@
         "Flour",
         "Yeast"
       ],
-      "video": "Pjzj0dws0Yk"
+      "video": "Pjzj0dws0Yk",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-syrian-rice-with-meat": {
       "image": "https://www.themealdb.com/images/media/meals/zg2b9l1760524940.jpg",
@@ -3360,7 +3553,8 @@
         "Butter",
         "Pine Nuts"
       ],
-      "video": null
+      "video": null,
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-three-cheese-souffles": {
       "image": "https://www.themealdb.com/images/media/meals/sxwquu1511793428.jpg",
@@ -3380,7 +3574,8 @@
         "Double Cream",
         "Spinach"
       ],
-      "video": "mS_gbQpBvZo"
+      "video": "mS_gbQpBvZo",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-turkey-b-nh-m": {
       "image": "https://www.themealdb.com/images/media/meals/1wj8w31763781990.jpg",
@@ -3400,7 +3595,8 @@
         "Rice Vinegar",
         "Golden Caster Sugar"
       ],
-      "video": "L-ItzFfVgos"
+      "video": "L-ItzFfVgos",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-turkey-meatloaf": {
       "image": "https://www.themealdb.com/images/media/meals/ypuxtw1511297463.jpg",
@@ -3419,7 +3615,8 @@
         "Cannellini Beans",
         "Parsley"
       ],
-      "video": "mTvlmY4vCug"
+      "video": "mTvlmY4vCug",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-turkish-rice-vermicelli-rice": {
       "image": "https://www.themealdb.com/images/media/meals/xw1ruy1763786501.jpg",
@@ -3432,7 +3629,8 @@
         "Unsalted Butter",
         "Chicken Stock"
       ],
-      "video": "gY6PZzjO53M"
+      "video": "gY6PZzjO53M",
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-venezuelan-arepas": {
       "image": "https://www.themealdb.com/images/media/meals/3hcy191764376285.jpg",
@@ -3444,7 +3642,8 @@
         "Salt",
         "Vegetable Oil"
       ],
-      "video": "kbvh5XaBpJk"
+      "video": "kbvh5XaBpJk",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-venezuelan-turnovers": {
       "image": "https://www.themealdb.com/images/media/meals/zjtfp31764440795.jpg",
@@ -3465,7 +3664,8 @@
         "Yellow Masarepa",
         "Vegetable Oil"
       ],
-      "video": "OfuQf6sCycU"
+      "video": "OfuQf6sCycU",
+      "category": "Side"
     },
     "dinner-bowls-mealdb-yorkshire-puddings": {
       "image": "https://www.themealdb.com/images/media/meals/x5qz5k1761595900.jpg",
@@ -3477,7 +3677,8 @@
         "Milk",
         "Sunflower Oil"
       ],
-      "video": null
+      "video": null,
+      "category": "Miscellaneous"
     },
     "dinner-bowls-mealdb-zemiakov-placky": {
       "image": "https://www.themealdb.com/images/media/meals/0umm891763364625.jpg",
@@ -3494,7 +3695,8 @@
         "Black Pepper",
         "Oil"
       ],
-      "video": "WfpE70EIw2w"
+      "video": "WfpE70EIw2w",
+      "category": "Side"
     },
     "dinner-handheld-mealdb-ajo-blanco": {
       "image": "https://www.themealdb.com/images/media/meals/5jdtie1763289302.jpg",
@@ -3507,7 +3709,8 @@
         "Garlic Clove",
         "Red Wine Vinegar"
       ],
-      "video": "AS2mSRtWyW0"
+      "video": "AS2mSRtWyW0",
+      "category": "Starter"
     },
     "dinner-handheld-mealdb-broccoli-stilton-soup": {
       "image": "https://www.themealdb.com/images/media/meals/tvvxpv1511191952.jpg",
@@ -3524,7 +3727,8 @@
         "Broccoli",
         "Stilton Cheese"
       ],
-      "video": "_HgVLpmNxTY"
+      "video": "_HgVLpmNxTY",
+      "category": "Starter"
     },
     "dinner-handheld-mealdb-clam-chowder": {
       "image": "https://www.themealdb.com/images/media/meals/rvtvuw1511190488.jpg",
@@ -3543,7 +3747,8 @@
         "Potatoes",
         "Parsley"
       ],
-      "video": "fEN_fm6kX6k"
+      "video": "fEN_fm6kX6k",
+      "category": "Starter"
     },
     "dinner-handheld-mealdb-cream-cheese-tart": {
       "image": "https://www.themealdb.com/images/media/meals/wurrux1468416624.jpg",
@@ -3563,7 +3768,8 @@
         "Honey",
         "Basil"
       ],
-      "video": "UhQPwO4uymo"
+      "video": "UhQPwO4uymo",
+      "category": "Starter"
     },
     "dinner-handheld-mealdb-creamy-tomato-soup": {
       "image": "https://www.themealdb.com/images/media/meals/stpuws1511191310.jpg",
@@ -3584,7 +3790,8 @@
         "Vegetable Stock Cube",
         "Whole Milk"
       ],
-      "video": "lBhwjjUiFk4"
+      "video": "lBhwjjUiFk4",
+      "category": "Starter"
     },
     "dinner-handheld-mealdb-quick-gazpacho": {
       "image": "https://www.themealdb.com/images/media/meals/h5qmn31763304965.jpg",
@@ -3598,7 +3805,8 @@
         "Sherry vinegar",
         "Lime"
       ],
-      "video": "sJzHIxlDTHc"
+      "video": "sJzHIxlDTHc",
+      "category": "Starter"
     },
     "dinner-meat-mealdb-15-minute-chicken-halloumi-burgers": {
       "image": "https://www.themealdb.com/images/media/meals/vdwloy1713225718.jpg",
@@ -3617,7 +3825,8 @@
         "Lettuce",
         "Red Pepper"
       ],
-      "video": "k9Ez0bUbXKc"
+      "video": "k9Ez0bUbXKc",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-adana-kebab": {
       "image": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg",
@@ -3630,7 +3839,8 @@
         "Pul Biber",
         "Sunflower Oil"
       ],
-      "video": "Wj7sXu9B_ME"
+      "video": "Wj7sXu9B_ME",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-algerian-kefta-meatballs": {
       "image": "https://www.themealdb.com/images/media/meals/8rfd4q1764112993.jpg",
@@ -3646,7 +3856,8 @@
         "Parsley",
         "Water"
       ],
-      "video": "IRadJQNLvPs"
+      "video": "IRadJQNLvPs",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-arepa-pabell-n": {
       "image": "https://www.themealdb.com/images/media/meals/13fg4j1764441982.jpg",
@@ -3662,7 +3873,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": null
+      "video": null,
+      "category": "Beef"
     },
     "dinner-meat-mealdb-arepa-pelua": {
       "image": "https://www.themealdb.com/images/media/meals/jgl9qq1764437635.jpg",
@@ -3682,7 +3894,8 @@
         "Cheese",
         "Extra Virgin Olive Oil"
       ],
-      "video": "bSWoRyWI6Fo"
+      "video": "bSWoRyWI6Fo",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-arroz-al-horno-baked-rice": {
       "image": "https://www.themealdb.com/images/media/meals/qt4i0n1763256454.jpg",
@@ -3705,7 +3918,8 @@
         "Paella Rice",
         "Lemon Juice"
       ],
-      "video": "f-waAIrn2iA"
+      "video": "f-waAIrn2iA",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-asado": {
       "image": "https://www.themealdb.com/images/media/meals/kgfh3q1763075438.jpg",
@@ -3717,7 +3931,8 @@
         "Morcilla",
         "Salt"
       ],
-      "video": "q5f6Z6i1hQ8"
+      "video": "q5f6Z6i1hQ8",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-aussie-burgers": {
       "image": "https://www.themealdb.com/images/media/meals/44bzep1761848278.jpg",
@@ -3730,7 +3945,8 @@
         "Rocket",
         "Soured cream and chive dip"
       ],
-      "video": "pSupybydA_U"
+      "video": "pSupybydA_U",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-ayam-percik": {
       "image": "https://www.themealdb.com/images/media/meals/020z181619788503.jpg",
@@ -3751,7 +3967,8 @@
         "Sugar",
         "Water"
       ],
-      "video": "9ytR28QK6I8"
+      "video": "9ytR28QK6I8",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-barbecue-pork-buns": {
       "image": "https://www.themealdb.com/images/media/meals/tzsy461763769901.jpg",
@@ -3769,7 +3986,8 @@
         "Tomato Puree",
         "Egg"
       ],
-      "video": "T3mBULRIcY8"
+      "video": "T3mBULRIcY8",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-bbq-pork-sloppy-joes": {
       "image": "https://www.themealdb.com/images/media/meals/atd5sh1583188467.jpg",
@@ -3790,7 +4008,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": null
+      "video": null,
+      "category": "Pork"
     },
     "dinner-meat-mealdb-beef-and-broccoli-stir-fry": {
       "image": "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg",
@@ -3812,7 +4031,8 @@
         "Cornstarch",
         "Water"
       ],
-      "video": "BBABeZjlRM8"
+      "video": "BBABeZjlRM8",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-and-mustard-pie": {
       "image": "https://www.themealdb.com/images/media/meals/sytuqu1511553755.jpg",
@@ -3835,7 +4055,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "nMyBC9staMU"
+      "video": "nMyBC9staMU",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-and-oyster-pie": {
       "image": "https://www.themealdb.com/images/media/meals/wrssvt1511556563.jpg",
@@ -3858,7 +4079,8 @@
         "Butter",
         "Eggs"
       ],
-      "video": "ONX74yP6JnI"
+      "video": "ONX74yP6JnI",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-asado": {
       "image": "https://www.themealdb.com/images/media/meals/pkopc31683207947.jpg",
@@ -3880,7 +4102,8 @@
         "Onion",
         "Garlic"
       ],
-      "video": "lNlK8DVhXXA"
+      "video": "lNlK8DVhXXA",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-banh-mi-bowls-with-sriracha-mayo-carrot-pickled-cucumber": {
       "image": "https://www.themealdb.com/images/media/meals/z0ageb1583189517.jpg",
@@ -3896,7 +4119,8 @@
         "Ground Beef",
         "Soy Sauce"
       ],
-      "video": null
+      "video": null,
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-bourguignon": {
       "image": "https://www.themealdb.com/images/media/meals/vtqxtu1511784197.jpg",
@@ -3919,7 +4143,8 @@
         "Bay Leaf",
         "Cardamom"
       ],
-      "video": "SQnr4Z-7rok"
+      "video": "SQnr4Z-7rok",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-brisket-pot-roast": {
       "image": "https://www.themealdb.com/images/media/meals/ursuup1487348423.jpg",
@@ -3938,7 +4163,8 @@
         "Mustard",
         "Potatoes"
       ],
-      "video": "gh48wM6bPWQ"
+      "video": "gh48wM6bPWQ",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-caldereta": {
       "image": "https://www.themealdb.com/images/media/meals/41cxjh1683207682.jpg",
@@ -3960,7 +4186,8 @@
         "Garlic",
         "Olive Oil"
       ],
-      "video": "yI7hTz0ft5k"
+      "video": "yI7hTz0ft5k",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-dumpling-stew": {
       "image": "https://www.themealdb.com/images/media/meals/uyqrrv1511553350.jpg",
@@ -3987,7 +4214,8 @@
         "Suet",
         "Water"
       ],
-      "video": "6NgheY-r5t0"
+      "video": "6NgheY-r5t0",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-empanadas": {
       "image": "https://www.themealdb.com/images/media/meals/dxpc7j1764370714.jpg",
@@ -4013,7 +4241,8 @@
         "Egg Wash",
         "Chimichurri sauce"
       ],
-      "video": "RRNVLC6IAv4"
+      "video": "RRNVLC6IAv4",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-lo-mein": {
       "image": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
@@ -4038,7 +4267,8 @@
         "Sugar",
         "Soy Sauce"
       ],
-      "video": "ZT9LSsNXXe0"
+      "video": "ZT9LSsNXXe0",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-mandi": {
       "image": "https://www.themealdb.com/images/media/meals/1nalo51765188375.jpg",
@@ -4058,7 +4288,8 @@
         "Cloves",
         "Bay Leaf"
       ],
-      "video": null
+      "video": null,
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-mechado": {
       "image": "https://www.themealdb.com/images/media/meals/cgl60b1683206581.jpg",
@@ -4078,7 +4309,8 @@
         "Bay Leaves",
         "Salt"
       ],
-      "video": "jxW3Lj8VjyE"
+      "video": "jxW3Lj8VjyE",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-pho": {
       "image": "https://www.themealdb.com/images/media/meals/pbzcrx1763765096.jpg",
@@ -4103,7 +4335,8 @@
         "Coriander",
         "Lime"
       ],
-      "video": "WlosNFMCnE4"
+      "video": "WlosNFMCnE4",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-rendang": {
       "image": "https://www.themealdb.com/images/media/meals/bc8v651619789840.jpg",
@@ -4123,7 +4356,8 @@
         "Sugar",
         "Challots"
       ],
-      "video": "Ot-dmfBaZrA"
+      "video": "Ot-dmfBaZrA",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-stroganoff": {
       "image": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
@@ -4142,7 +4376,8 @@
         "Beef Stock",
         "Parsley"
       ],
-      "video": "PQHgQX1Ss74"
+      "video": "PQHgQX1Ss74",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-sunday-roast": {
       "image": "https://www.themealdb.com/images/media/meals/ssrrrs1503664277.jpg",
@@ -4158,7 +4393,8 @@
         "milk",
         "sunflower oil"
       ],
-      "video": "2l3-dBdNehY"
+      "video": "2l3-dBdNehY",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-beef-wellington": {
       "image": "https://www.themealdb.com/images/media/meals/vvpprx1487325699.jpg",
@@ -4174,7 +4410,8 @@
         "Flour",
         "Egg Yolks"
       ],
-      "video": "FS8u1RBdf6I"
+      "video": "FS8u1RBdf6I",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-big-mac": {
       "image": "https://www.themealdb.com/images/media/meals/urzj1d1587670726.jpg",
@@ -4196,7 +4433,8 @@
         "Garlic Powder",
         "Paprika"
       ],
-      "video": "C5J39YnnPsg"
+      "video": "C5J39YnnPsg",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-bigos-hunters-stew": {
       "image": "https://www.themealdb.com/images/media/meals/md8w601593348504.jpg",
@@ -4224,7 +4462,8 @@
         "Diced Tomatoes",
         "Worcestershire Sauce"
       ],
-      "video": "Oqg_cO4s8ik"
+      "video": "Oqg_cO4s8ik",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-bigos-polish-hunter-s-stew": {
       "image": "https://www.themealdb.com/images/media/meals/fl4brj1764361323.jpg",
@@ -4248,7 +4487,8 @@
         "Red Wine",
         "Tomato Puree"
       ],
-      "video": "Oqg_cO4s8ik"
+      "video": "Oqg_cO4s8ik",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-bistek": {
       "image": "https://www.themealdb.com/images/media/meals/4pqimk1683207418.jpg",
@@ -4264,7 +4504,8 @@
         "Water",
         "Salt"
       ],
-      "video": "xOQON5_S7as"
+      "video": "xOQON5_S7as",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-bitterballen-dutch-meatballs": {
       "image": "https://www.themealdb.com/images/media/meals/lhqev81565090111.jpg",
@@ -4284,7 +4525,8 @@
         "Eggs",
         "Breadcrumbs"
       ],
-      "video": "q8AKfYUtDuM"
+      "video": "q8AKfYUtDuM",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-borsch": {
       "image": "https://www.themealdb.com/images/media/meals/804v1j1764367088.jpg",
@@ -4308,7 +4550,8 @@
         "Dill",
         "Crusty Bread"
       ],
-      "video": "6CXgPVw_-0g"
+      "video": "6CXgPVw_-0g",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-boxty-breakfast": {
       "image": "https://www.themealdb.com/images/media/meals/naqyel1608588563.jpg",
@@ -4327,7 +4570,8 @@
         "Bacon",
         "Egg"
       ],
-      "video": "80W0mCFDIP0"
+      "video": "80W0mCFDIP0",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-braised-beef-chilli": {
       "image": "https://www.themealdb.com/images/media/meals/uuqvwu1504629254.jpg",
@@ -4352,7 +4596,8 @@
         "Dark Brown Sugar",
         "Borlotti Beans"
       ],
-      "video": "z4kSoJgsu6Y"
+      "video": "z4kSoJgsu6Y",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-brown-stew-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg",
@@ -4373,7 +4618,8 @@
         "Coconut Milk",
         "Vegetable Oil"
       ],
-      "video": "_gFB1fkNhXs"
+      "video": "_gFB1fkNhXs",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-brun-lapskaus-norwegian-beef-vegetable-stew": {
       "image": "https://www.themealdb.com/images/media/meals/6vi2cv1763075785.jpg",
@@ -4392,7 +4638,8 @@
         "Leek",
         "Parsley"
       ],
-      "video": "VuLnP0Yu84o"
+      "video": "VuLnP0Yu84o",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-bryndzov-halu-ky": {
       "image": "https://www.themealdb.com/images/media/meals/g33c901763365484.jpg",
@@ -4407,7 +4654,8 @@
         "Bacon",
         "Chives"
       ],
-      "video": null
+      "video": null,
+      "category": "Pork"
     },
     "dinner-meat-mealdb-bubble-squeak": {
       "image": "https://www.themealdb.com/images/media/meals/xusqvw1511638311.jpg",
@@ -4421,7 +4669,8 @@
         "Brussels Sprouts",
         "Potatoes"
       ],
-      "video": "etbJ9ssgsWY"
+      "video": "etbJ9ssgsWY",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-carbonada-criolla": {
       "image": "https://www.themealdb.com/images/media/meals/8b2msz1763074897.jpg",
@@ -4438,7 +4687,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "MSyvKDBXuKQ"
+      "video": "MSyvKDBXuKQ",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-cassava-pizza": {
       "image": "https://www.themealdb.com/images/media/meals/lrfdwz1764438393.jpg",
@@ -4454,7 +4704,8 @@
         "Paprika",
         "Mozzarella"
       ],
-      "video": "3fK4zsa2AYM"
+      "video": "3fK4zsa2AYM",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-cevapi-sausages": {
       "image": "https://www.themealdb.com/images/media/meals/vc08jn1628769553.jpg",
@@ -4474,7 +4725,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "_MpSxSgS7f8"
+      "video": "_MpSxSgS7f8",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-chick-fil-a-sandwich": {
       "image": "https://www.themealdb.com/images/media/meals/sbx7n71587673021.jpg",
@@ -4496,7 +4748,8 @@
         "Olive Oil",
         "Sesame Seed Burger Buns"
       ],
-      "video": "1WDesu7bUDM"
+      "video": "1WDesu7bUDM",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-chorizo-rice-pot": {
       "image": "https://www.themealdb.com/images/media/meals/fk80jp1763280767.jpg",
@@ -4516,7 +4769,8 @@
         "Rice",
         "Parsley"
       ],
-      "video": "CiY6ZOYRMI4"
+      "video": "CiY6ZOYRMI4",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-mushroom-hotpot": {
       "image": "https://www.themealdb.com/images/media/meals/uuuspp1511297945.jpg",
@@ -4535,7 +4789,8 @@
         "Potatoes",
         "Butter"
       ],
-      "video": "bXKWu4GojNI"
+      "video": "bXKWu4GojNI",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-alfredo-primavera": {
       "image": "https://www.themealdb.com/images/media/meals/syqypv1486981727.jpg",
@@ -4562,7 +4817,8 @@
         "Pepper",
         "Parsley"
       ],
-      "video": "qCIbq8HywpQ"
+      "video": "qCIbq8HywpQ",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-basquaise": {
       "image": "https://www.themealdb.com/images/media/meals/wruvqv1511880994.jpg",
@@ -4589,7 +4845,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "emfm6TwsVhg"
+      "video": "emfm6TwsVhg",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-congee": {
       "image": "https://www.themealdb.com/images/media/meals/1529446352.jpg",
@@ -4606,7 +4863,8 @@
         "Water",
         "Coriander"
       ],
-      "video": "kqEfk801E94"
+      "video": "kqEfk801E94",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-couscous": {
       "image": "https://www.themealdb.com/images/media/meals/qxytrx1511304021.jpg",
@@ -4624,7 +4882,8 @@
         "Chicken Stock",
         "Coriander"
       ],
-      "video": "GZQGy9oscVk"
+      "video": "GZQGy9oscVk",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-enchilada-casserole": {
       "image": "https://www.themealdb.com/images/media/meals/qtuwxu1468233098.jpg",
@@ -4636,7 +4895,8 @@
         "corn tortillas",
         "chicken breasts"
       ],
-      "video": "EtVkwVKLc_M"
+      "video": "EtVkwVKLc_M",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-fajita-mac-and-cheese": {
       "image": "https://www.themealdb.com/images/media/meals/qrqywr1503066605.jpg",
@@ -4656,7 +4916,8 @@
         "cheddar cheese",
         "parsley"
       ],
-      "video": "bwTSmLTZKNg"
+      "video": "bwTSmLTZKNg",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-fried-rice": {
       "image": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
@@ -4678,7 +4939,8 @@
         "Soy Sauce",
         "Sesame Seed Oil"
       ],
-      "video": "mUr-7wjhHuU"
+      "video": "mUr-7wjhHuU",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-ham-and-leek-pie": {
       "image": "https://www.themealdb.com/images/media/meals/xrrtss1511555269.jpg",
@@ -4703,7 +4965,8 @@
         "Cold Water",
         "Free-range Egg, Beaten"
       ],
-      "video": "xr-CpPE_lNk"
+      "video": "xr-CpPE_lNk",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-handi": {
       "image": "https://www.themealdb.com/images/media/meals/wyxwsp1486979827.jpg",
@@ -4727,7 +4990,8 @@
         "Garam masala",
         "Salt"
       ],
-      "video": "IO0issT0Rmc"
+      "video": "IO0issT0Rmc",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-karaage": {
       "image": "https://www.themealdb.com/images/media/meals/tyywsw1505930373.jpg",
@@ -4744,7 +5008,8 @@
         "Vegetable oil",
         "Lemon"
       ],
-      "video": "XivddFddthc"
+      "video": "XivddFddthc",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-mandi": {
       "image": "https://www.themealdb.com/images/media/meals/er4d081765186828.jpg",
@@ -4767,7 +5032,8 @@
         "Pepper",
         "Bay Leaf"
       ],
-      "video": null
+      "video": null,
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-marengo": {
       "image": "https://www.themealdb.com/images/media/meals/qpxvuq1511798906.jpg",
@@ -4782,7 +5048,8 @@
         "Black Olives",
         "Parsley"
       ],
-      "video": "U33HYUr-0Fw"
+      "video": "U33HYUr-0Fw",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-parmentier": {
       "image": "https://www.themealdb.com/images/media/meals/uwvxpv1511557015.jpg",
@@ -4807,7 +5074,8 @@
         "Parsley",
         "Gruyere cheese"
       ],
-      "video": "tiG-xlmeyjg"
+      "video": "tiG-xlmeyjg",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-quinoa-greek-salad": {
       "image": "https://www.themealdb.com/images/media/meals/k29viq1585565980.jpg",
@@ -4826,7 +5094,8 @@
         "Mint",
         "Lemon"
       ],
-      "video": "akcrkXYr61M"
+      "video": "akcrkXYr61M",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-shawarma-with-homemade-garlic-herb-yoghurt-sauce": {
       "image": "https://www.themealdb.com/images/media/meals/hcg6l91763596970.jpg",
@@ -4848,7 +5117,8 @@
         "Cumin",
         "Lemon Juice"
       ],
-      "video": "TROZvPHqP1g"
+      "video": "TROZvPHqP1g",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-wings-with-cumin-lemon-garlic": {
       "image": "https://www.themealdb.com/images/media/meals/4hzyvq1763792564.jpg",
@@ -4862,7 +5132,8 @@
         "Olive Oil",
         "Honey"
       ],
-      "video": "hmJPOVzMvK4"
+      "video": "hmJPOVzMvK4",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chicken-with-saffron-raisins-pine-nuts": {
       "image": "https://www.themealdb.com/images/media/meals/4mhr3u1763481087.jpg",
@@ -4880,7 +5151,8 @@
         "Pine Nuts",
         "Parsley"
       ],
-      "video": "uKWjI2DNq0Q"
+      "video": "uKWjI2DNq0Q",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chickpea-chorizo-spinach-stew": {
       "image": "https://www.themealdb.com/images/media/meals/xvnx8j1763287209.jpg",
@@ -4901,7 +5173,8 @@
         "Sherry vinegar",
         "Spinach"
       ],
-      "video": "nI2Sm4B3gWU"
+      "video": "nI2Sm4B3gWU",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-chilli-ginger-lamb-chops": {
       "image": "https://www.themealdb.com/images/media/meals/8xuvhj1763794991.jpg",
@@ -4916,7 +5189,8 @@
         "Cumin",
         "Lamb Loin Chops"
       ],
-      "video": "MNrNHToyvtI"
+      "video": "MNrNHToyvtI",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-chinese-orange-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg",
@@ -4944,7 +5218,8 @@
         "Sesame Seed",
         "Rice"
       ],
-      "video": "-222Dutomek"
+      "video": "-222Dutomek",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-chivito-sandwich": {
       "image": "https://www.themealdb.com/images/media/meals/j80gmw1764372176.jpg",
@@ -4972,7 +5247,8 @@
         "Mustard",
         "Chimichurri sauce"
       ],
-      "video": "tX3fN9AG_ik"
+      "video": "tX3fN9AG_ik",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-chivito-uruguayo": {
       "image": "https://www.themealdb.com/images/media/meals/n7qnkb1630444129.jpg",
@@ -4990,7 +5266,8 @@
         "Onion",
         "Pepper"
       ],
-      "video": "0PXbbL1QdaA"
+      "video": "0PXbbL1QdaA",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-chorba-hamra-bel-frik-algerian-lamb-tomato-and-freekeh-soup": {
       "image": "https://www.themealdb.com/images/media/meals/p9tebp1764118792.jpg",
@@ -5016,7 +5293,8 @@
         "Tomato",
         "Potatoes"
       ],
-      "video": "2z6IldJl_lQ"
+      "video": "2z6IldJl_lQ",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-chorip-n": {
       "image": "https://www.themealdb.com/images/media/meals/5i25sg1763075353.jpg",
@@ -5027,7 +5305,8 @@
         "Crusty Bread",
         "Chimichurri sauce"
       ],
-      "video": "FNrU5mQKFOE"
+      "video": "FNrU5mQKFOE",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-chorizo-chickpea-soup": {
       "image": "https://www.themealdb.com/images/media/meals/kggfo91763288633.jpg",
@@ -5042,7 +5321,8 @@
         "Chicken Stock",
         "Crusty Bread"
       ],
-      "video": "I_oZ8r6VxL4"
+      "video": "I_oZ8r6VxL4",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-chorizo-soft-boiled-egg-salad": {
       "image": "https://www.themealdb.com/images/media/meals/v8eaed1763257313.jpg",
@@ -5057,7 +5337,8 @@
         "Sherry vinegar",
         "Parsley"
       ],
-      "video": "PfAjfn5dYHE"
+      "video": "PfAjfn5dYHE",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-chorizo-tomato-salad": {
       "image": "https://www.themealdb.com/images/media/meals/6cskio1763338156.jpg",
@@ -5071,7 +5352,8 @@
         "Extra Virgin Olive Oil",
         "Chorizo"
       ],
-      "video": "RFlENguMJNA"
+      "video": "RFlENguMJNA",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-chorizo-potato-cheese-omelette": {
       "image": "https://www.themealdb.com/images/media/meals/0y6uvc1763258983.jpg",
@@ -5085,7 +5367,8 @@
         "Parsley",
         "Cheddar Cheese"
       ],
-      "video": "K2Ba5BWYXUU"
+      "video": "K2Ba5BWYXUU",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-classic-tourti-re": {
       "image": "https://www.themealdb.com/images/media/meals/0sd7ac1764787957.jpg",
@@ -5108,7 +5391,8 @@
         "Shortcrust Pastry",
         "Egg"
       ],
-      "video": "PM9TZPUJTiU"
+      "video": "PM9TZPUJTiU",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-coddled-pork-with-cider": {
       "image": "https://www.themealdb.com/images/media/meals/7vpsfp1608588991.jpg",
@@ -5126,7 +5410,8 @@
         "Cider",
         "Chicken Stock"
       ],
-      "video": "ftn_4mc-65o"
+      "video": "ftn_4mc-65o",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-coq-au-vin": {
       "image": "https://www.themealdb.com/images/media/meals/qstyvs1505931190.jpg",
@@ -5152,7 +5437,8 @@
         "plain flour",
         "butter"
       ],
-      "video": "_ise46LADBs"
+      "video": "_ise46LADBs",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-corned-beef-and-cabbage": {
       "image": "https://www.themealdb.com/images/media/meals/xb97a81583266727.jpg",
@@ -5164,7 +5450,8 @@
         "Carrots",
         "Cabbage"
       ],
-      "video": null
+      "video": null,
+      "category": "Beef"
     },
     "dinner-meat-mealdb-corned-beef-and-cabbage-jamaican-style": {
       "image": "https://www.themealdb.com/images/media/meals/kdz63q1764793442.jpg",
@@ -5183,7 +5470,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "Bxjz-q2hioA"
+      "video": "Bxjz-q2hioA",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-corned-beef-hash": {
       "image": "https://www.themealdb.com/images/media/meals/vz94r81760534692.jpg",
@@ -5198,7 +5486,8 @@
         "Black Pepper",
         "Freshly Chopped Parsley"
       ],
-      "video": "SPr_UnCrYPg"
+      "video": "SPr_UnCrYPg",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-crispy-sausages-and-greens": {
       "image": "https://www.themealdb.com/images/media/meals/st1ifa1583267248.jpg",
@@ -5215,7 +5504,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": null
+      "video": null,
+      "category": "Pork"
     },
     "dinner-meat-mealdb-croatian-bean-stew": {
       "image": "https://www.themealdb.com/images/media/meals/tnwy8m1628770384.jpg",
@@ -5230,7 +5520,8 @@
         "Parsley",
         "Chorizo"
       ],
-      "video": "mrjnQal3S1A"
+      "video": "mrjnQal3S1A",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-croatian-lamb-peka": {
       "image": "https://www.themealdb.com/images/media/meals/pn59o51628769837.jpg",
@@ -5251,7 +5542,8 @@
         "White Wine",
         "Pepper"
       ],
-      "video": "K0ipnz4fwJI"
+      "video": "K0ipnz4fwJI",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-crock-pot-chicken-baked-tacos": {
       "image": "https://www.themealdb.com/images/media/meals/ypxvwv1505333929.jpg",
@@ -5273,7 +5565,8 @@
         "Sour Cream",
         "Milk"
       ],
-      "video": "oqL0mLDBzS4"
+      "video": "oqL0mLDBzS4",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-cumberland-pie": {
       "image": "https://www.themealdb.com/images/media/meals/pvfkz61761595976.jpg",
@@ -5296,7 +5589,8 @@
         "Mature Cheddar",
         "Parmesan Cheese"
       ],
-      "video": "r1lnsOTNjws"
+      "video": "r1lnsOTNjws",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-drunken-noodles-pad-kee-mao": {
       "image": "https://www.themealdb.com/images/media/meals/2wx8cm1763373419.jpg",
@@ -5315,7 +5609,8 @@
         "Fish Sauce",
         "Sugar"
       ],
-      "video": "eJ3w2iJB4x8"
+      "video": "eJ3w2iJB4x8",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-easy-spanish-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/kzxflc1763194887.jpg",
@@ -5335,7 +5630,8 @@
         "Chicken Thighs",
         "Parsley"
       ],
-      "video": "EusTpzrqYK4"
+      "video": "EusTpzrqYK4",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-egyptian-fatteh": {
       "image": "https://www.themealdb.com/images/media/meals/rlwcc51598734603.jpg",
@@ -5358,7 +5654,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "WLuOHkDE4A4"
+      "video": "WLuOHkDE4A4",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-empanadas": {
       "image": "https://www.themealdb.com/images/media/meals/q99te31763075494.jpg",
@@ -5378,7 +5675,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "RRNVLC6IAv4"
+      "video": "RRNVLC6IAv4",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-f-rik-l-norwegian-national-dish": {
       "image": "https://www.themealdb.com/images/media/meals/ttfxxn1762773067.jpg",
@@ -5392,7 +5690,8 @@
         "Water",
         "Flour"
       ],
-      "video": null
+      "video": null,
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-fa-rky": {
       "image": "https://www.themealdb.com/images/media/meals/gtpvwp1763363947.jpg",
@@ -5415,7 +5714,8 @@
         "Breadcrumbs",
         "Vegetable Oil"
       ],
-      "video": "ecBMVy3p6Ns"
+      "video": "ecBMVy3p6Ns",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-french-onion-chicken-with-roasted-carrots-mashed-potatoes": {
       "image": "https://www.themealdb.com/images/media/meals/b5ft861583188991.jpg",
@@ -5435,7 +5735,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": null
+      "video": null,
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-general-tsos-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
@@ -5463,7 +5764,8 @@
         "Spring Onions",
         "Ginger"
       ],
-      "video": "wWGwz0iBmvU"
+      "video": "wWGwz0iBmvU",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-golabki-cabbage-roll": {
       "image": "https://www.themealdb.com/images/media/meals/q8sp3j1593349686.jpg",
@@ -5481,7 +5783,8 @@
         "Black Pepper",
         "Tomato Puree"
       ],
-      "video": "rBrTkDdoPYg"
+      "video": "rBrTkDdoPYg",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-ham-croquetas": {
       "image": "https://www.themealdb.com/images/media/meals/6dpa7m1763331105.jpg",
@@ -5500,7 +5803,8 @@
         "Milk",
         "Nutmeg"
       ],
-      "video": null
+      "video": null,
+      "category": "Pork"
     },
     "dinner-meat-mealdb-ham-hock-colcannon": {
       "image": "https://www.themealdb.com/images/media/meals/n41ny81608588066.jpg",
@@ -5517,7 +5821,8 @@
         "Ham",
         "Eggs"
       ],
-      "video": "aQJAU2iJ730"
+      "video": "aQJAU2iJ730",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-honey-balsamic-chicken-with-crispy-broccoli-potatoes": {
       "image": "https://www.themealdb.com/images/media/meals/kvbotn1581012881.jpg",
@@ -5535,7 +5840,8 @@
         "Vegetable Oil",
         "Olive Oil"
       ],
-      "video": null
+      "video": null,
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-hot-and-sour-soup": {
       "image": "https://www.themealdb.com/images/media/meals/1529445893.jpg",
@@ -5558,7 +5864,8 @@
         "Water",
         "Spring Onions"
       ],
-      "video": "KgV9Zq3aSTo"
+      "video": "KgV9Zq3aSTo",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-hot-cumin-lamb-wrap-with-crunchy-slaw-spicy-mayo": {
       "image": "https://www.themealdb.com/images/media/meals/jyylmo1763790808.jpg",
@@ -5577,7 +5884,8 @@
         "Mayonnaise",
         "Pita Bread"
       ],
-      "video": null
+      "video": null,
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-imam-bayildi-with-bbq-lamb-tzatziki": {
       "image": "https://www.themealdb.com/images/media/meals/ampz9v1763787134.jpg",
@@ -5598,7 +5906,8 @@
         "Cucumber",
         "Mint"
       ],
-      "video": "k8ZMZtdu6Ac"
+      "video": "k8ZMZtdu6Ac",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-irish-stew": {
       "image": "https://www.themealdb.com/images/media/meals/sxxpst1468569714.jpg",
@@ -5619,7 +5928,8 @@
         "oregano",
         "chicken stock"
       ],
-      "video": "kYH2qJXnSMo"
+      "video": "kYH2qJXnSMo",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-jamaican-beef-patties": {
       "image": "https://www.themealdb.com/images/media/meals/wsqqsw1515364068.jpg",
@@ -5647,7 +5957,8 @@
         "Water",
         "Water"
       ],
-      "video": "ypQjoiZiTac"
+      "video": "ypQjoiZiTac",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-jamaican-curry-chicken-recipe": {
       "image": "https://www.themealdb.com/images/media/meals/o5fuq51764789643.jpg",
@@ -5669,7 +5980,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": null
+      "video": null,
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-jamaican-curry-goat": {
       "image": "https://www.themealdb.com/images/media/meals/uc9qp11764796575.jpg",
@@ -5691,7 +6003,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "SrX2KMsWbF4"
+      "video": "SrX2KMsWbF4",
+      "category": "Goat"
     },
     "dinner-meat-mealdb-jamon-wild-garlic-croquetas": {
       "image": "https://www.themealdb.com/images/media/meals/zc9cwz1763196177.jpg",
@@ -5708,7 +6021,8 @@
         "Breadcrumbs",
         "Vegetable Oil"
       ],
-      "video": "YFMDkUsMazw"
+      "video": "YFMDkUsMazw",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-japanese-katsudon": {
       "image": "https://www.themealdb.com/images/media/meals/d8f6qx1604182128.jpg",
@@ -5726,7 +6040,8 @@
         "Sushi Rice",
         "Chives"
       ],
-      "video": "voE-MBJqBVk"
+      "video": "voE-MBJqBVk",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-jerk-chicken-with-rice-peas": {
       "image": "https://www.themealdb.com/images/media/meals/tytyxu1515363282.jpg",
@@ -5754,7 +6069,8 @@
         "Allspice",
         "Kidney Beans"
       ],
-      "video": "qfchrS2D_v4"
+      "video": "qfchrS2D_v4",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-jiggs-dinner": {
       "image": "https://www.themealdb.com/images/media/meals/z1tfnw1764443171.jpg",
@@ -5770,7 +6086,8 @@
         "Butter",
         "Black Pepper"
       ],
-      "video": "w-rVGvZXVfs"
+      "video": "w-rVGvZXVfs",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-kabse": {
       "image": "https://www.themealdb.com/images/media/meals/utqnjv1763598650.jpg",
@@ -5790,7 +6107,8 @@
         "Salt",
         "Black Pepper"
       ],
-      "video": "lrcUixJEPK0"
+      "video": "lrcUixJEPK0",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-kapsalon": {
       "image": "https://www.themealdb.com/images/media/meals/sxysrt1468240488.jpg",
@@ -5806,7 +6124,8 @@
         "Cucumber",
         "Gouda cheese"
       ],
-      "video": "UIcuiU1kV8I"
+      "video": "UIcuiU1kV8I",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-karbonader-lean-beef-patties-with-caramelized-onions": {
       "image": "https://www.themealdb.com/images/media/meals/0bpjb11763075817.jpg",
@@ -5823,7 +6142,8 @@
         "Water",
         "Butter"
       ],
-      "video": "HDWgGMJqvgw"
+      "video": "HDWgGMJqvgw",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-katsu-chicken-curry": {
       "image": "https://www.themealdb.com/images/media/meals/vwrpps1503068729.jpg",
@@ -5847,7 +6167,8 @@
         "bay leaf",
         "garam masala"
       ],
-      "video": "MWzxDFRtVbc"
+      "video": "MWzxDFRtVbc",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-keleya-zaara": {
       "image": "https://www.themealdb.com/images/media/meals/8x09hy1560460923.jpg",
@@ -5863,7 +6184,8 @@
         "Butter",
         "Lemon"
       ],
-      "video": "u_OSIChzuL0"
+      "video": "u_OSIChzuL0",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-kentucky-fried-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/40r49m1763197022.jpg",
@@ -5888,7 +6210,8 @@
         "basil",
         "marjoram"
       ],
-      "video": "PTUxCvCz8Bc"
+      "video": "PTUxCvCz8Bc",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-kenyan-beef-curry": {
       "image": "https://www.themealdb.com/images/media/meals/lqampv1762325397.jpg",
@@ -5910,7 +6233,8 @@
         "Chilli",
         "Cilantro"
       ],
-      "video": "NxrOueTLiqA"
+      "video": "NxrOueTLiqA",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-kofta-burgers": {
       "image": "https://www.themealdb.com/images/media/meals/lgmnff1763789847.jpg",
@@ -5929,7 +6253,8 @@
         "Red Onions",
         "Yogurt"
       ],
-      "video": null
+      "video": null,
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-kung-pao-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/1525872624.jpg",
@@ -5950,7 +6275,8 @@
         "Water Chestnut",
         "Peanuts"
       ],
-      "video": "QqdcCHQlOe0"
+      "video": "QqdcCHQlOe0",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-lamb-apricot-meatballs": {
       "image": "https://www.themealdb.com/images/media/meals/72fgzj1764109947.jpg",
@@ -5970,7 +6296,8 @@
         "Breadcrumbs",
         "Pita Bread"
       ],
-      "video": "o0UbzRZw-GQ"
+      "video": "o0UbzRZw-GQ",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lamb-and-lemon-souvlaki": {
       "image": "https://www.themealdb.com/images/media/meals/rjhf741585564676.jpg",
@@ -5985,7 +6312,8 @@
         "Lamb Leg",
         "Pita Bread"
       ],
-      "video": "krR4rhjR75Y"
+      "video": "krR4rhjR75Y",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lamb-and-potato-pie": {
       "image": "https://www.themealdb.com/images/media/meals/sxrpws1511555907.jpg",
@@ -6002,7 +6330,8 @@
         "Shortcrust Pastry",
         "Eggs"
       ],
-      "video": "NCyPaaUNYUk"
+      "video": "NCyPaaUNYUk",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lamb-biryani": {
       "image": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
@@ -6030,7 +6359,8 @@
         "Red Chilli powder",
         "Biryani masala"
       ],
-      "video": "r7SYVSG5nxo"
+      "video": "r7SYVSG5nxo",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lamb-pilaf-plov": {
       "image": "https://www.themealdb.com/images/media/meals/kos9av1699014767.jpg",
@@ -6049,7 +6379,8 @@
         "Saffron",
         "Parsley"
       ],
-      "video": "rllQsUw1hFQ"
+      "video": "rllQsUw1hFQ",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lamb-rogan-josh": {
       "image": "https://www.themealdb.com/images/media/meals/vvstvq1487342592.jpg",
@@ -6071,7 +6402,8 @@
         "Greek yogurt",
         "Coriander"
       ],
-      "video": "NZVo32n7iS8"
+      "video": "NZVo32n7iS8",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lamb-tagine": {
       "image": "https://www.themealdb.com/images/media/meals/yuwtuu1511295751.jpg",
@@ -6094,7 +6426,8 @@
         "Couscous",
         "Parsley"
       ],
-      "video": "bR5Cqu84S_k"
+      "video": "bR5Cqu84S_k",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lamb-tomato-and-sweet-spices": {
       "image": "https://www.themealdb.com/images/media/meals/qtwtss1468572261.jpg",
@@ -6121,7 +6454,8 @@
         "cinnamon",
         "tomatoes"
       ],
-      "video": "vaZb1MnFBgA"
+      "video": "vaZb1MnFBgA",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lamb-tzatziki-burgers": {
       "image": "https://www.themealdb.com/images/media/meals/k420tj1585565244.jpg",
@@ -6140,7 +6474,8 @@
         "Greek Yogurt",
         "Mint"
       ],
-      "video": "s7_TF4ZHjPc"
+      "video": "s7_TF4ZHjPc",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lancashire-hotpot": {
       "image": "https://www.themealdb.com/images/media/meals/uttrxw1511637813.jpg",
@@ -6158,7 +6493,8 @@
         "Bay Leaves",
         "Potatoes"
       ],
-      "video": "w6TS5J8YRA4"
+      "video": "w6TS5J8YRA4",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles": {
       "image": "https://www.themealdb.com/images/media/meals/ntafxw1763586291.jpg",
@@ -6179,7 +6515,8 @@
         "Rice Noodles",
         "Lime"
       ],
-      "video": null
+      "video": null,
+      "category": "Beef"
     },
     "dinner-meat-mealdb-ma-po-tofu": {
       "image": "https://www.themealdb.com/images/media/meals/1525874812.jpg",
@@ -6204,7 +6541,8 @@
         "Water",
         "Cornstarch"
       ],
-      "video": "IhwPQL9dFYc"
+      "video": "IhwPQL9dFYc",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-massaman-beef-curry": {
       "image": "https://www.themealdb.com/images/media/meals/tvttqv1504640475.jpg",
@@ -6225,7 +6563,8 @@
         "chilli",
         "Jasmine Rice"
       ],
-      "video": "mVxgZSCU9_g"
+      "video": "mVxgZSCU9_g",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-matambre-a-la-pizza": {
       "image": "https://www.themealdb.com/images/media/meals/wf49qs1763075222.jpg",
@@ -6240,7 +6579,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "X5UxDaNHD30"
+      "video": "X5UxDaNHD30",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-mbuzi-choma-roasted-goat": {
       "image": "https://www.themealdb.com/images/media/meals/cuio7s1555492979.jpg",
@@ -6255,7 +6595,8 @@
         "Green Chilli",
         "Coriander Leaves"
       ],
-      "video": null
+      "video": null,
+      "category": "Goat"
     },
     "dinner-meat-mealdb-mcsinghs-scotch-pie": {
       "image": "https://www.themealdb.com/images/media/meals/vssrtx1511557680.jpg",
@@ -6279,7 +6620,8 @@
         "Lard",
         "Egg Yolks"
       ],
-      "video": "1nArqhRyszw"
+      "video": "1nArqhRyszw",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-milanesa": {
       "image": "https://www.themealdb.com/images/media/meals/wdfa171763065079.jpg",
@@ -6294,7 +6636,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "_G3cyucbB3o"
+      "video": "_G3cyucbB3o",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-minced-beef-pie": {
       "image": "https://www.themealdb.com/images/media/meals/xwutvy1511555540.jpg",
@@ -6312,7 +6655,8 @@
         "Shortcrust Pastry",
         "Egg Yolks"
       ],
-      "video": "QY47h-uqq5g"
+      "video": "QY47h-uqq5g",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-mini-chilli-beef-pies": {
       "image": "https://www.themealdb.com/images/media/meals/6sarfo1762340107.jpg",
@@ -6333,7 +6677,8 @@
         "Sour Cream",
         "Chopped Chive"
       ],
-      "video": "PHuU1L92-Ns"
+      "video": "PHuU1L92-Ns",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-montreal-smoked-meat": {
       "image": "https://www.themealdb.com/images/media/meals/uttupv1511815050.jpg",
@@ -6357,7 +6702,8 @@
         "Celery Salt",
         "Red Pepper Flakes"
       ],
-      "video": "g5oCDoyxbBk"
+      "video": "g5oCDoyxbBk",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-moussaka": {
       "image": "https://www.themealdb.com/images/media/meals/ctg8jd1585563097.jpg",
@@ -6373,7 +6719,8 @@
         "Tomato Puree",
         "Potatoes"
       ],
-      "video": "8U_29i9Qp5U"
+      "video": "8U_29i9Qp5U",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-mulukhiyah": {
       "image": "https://www.themealdb.com/images/media/meals/x372ug1598733932.jpg",
@@ -6388,7 +6735,8 @@
         "Garlic Clove",
         "Olive Oil"
       ],
-      "video": "vWc5JzgAkIQ"
+      "video": "vWc5JzgAkIQ",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-nutty-chicken-curry": {
       "image": "https://www.themealdb.com/images/media/meals/yxsurp1511304301.jpg",
@@ -6405,7 +6753,8 @@
         "Chicken Stock",
         "Greek Yogurt"
       ],
-      "video": "nSQNfZxOdeU"
+      "video": "nSQNfZxOdeU",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-oxtail-with-broad-beans": {
       "image": "https://www.themealdb.com/images/media/meals/1520083578.jpg",
@@ -6426,7 +6775,8 @@
         "Corn Flour",
         "Water"
       ],
-      "video": "DIhxk-98Hz8"
+      "video": "DIhxk-98Hz8",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-pad-see-ew": {
       "image": "https://www.themealdb.com/images/media/meals/uuuspp1468263334.jpg",
@@ -6446,7 +6796,8 @@
         "Egg",
         "Chinese broccoli"
       ],
-      "video": "Ohy1DELF4is"
+      "video": "Ohy1DELF4is",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-panang-chicken-curry-kaeng-panang-gai": {
       "image": "https://www.themealdb.com/images/media/meals/0dhtwr1763371444.jpg",
@@ -6474,7 +6825,8 @@
         "Ground Cumin",
         "Peanuts"
       ],
-      "video": "dYZHzK7YfYI"
+      "video": "dYZHzK7YfYI",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-paszteciki-polish-pasties": {
       "image": "https://www.themealdb.com/images/media/meals/c9a3l31593261890.jpg",
@@ -6494,7 +6846,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "qANmR6BBJpQ"
+      "video": "qANmR6BBJpQ",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-pate-chinois": {
       "image": "https://www.themealdb.com/images/media/meals/yyrrxr1511816289.jpg",
@@ -6512,7 +6865,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "QRFqnLkEv3I"
+      "video": "QRFqnLkEv3I",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-piri-piri-chicken-and-slaw": {
       "image": "https://www.themealdb.com/images/media/meals/hglsbl1614346998.jpg",
@@ -6537,7 +6891,8 @@
         "Red Wine Vinegar",
         "Cumin Seeds"
       ],
-      "video": "_RKwKjskopk"
+      "video": "_RKwKjskopk",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-pollo-en-pepitoria": {
       "image": "https://www.themealdb.com/images/media/meals/li30ck1763281992.jpg",
@@ -6562,7 +6917,8 @@
         "Egg",
         "Almonds"
       ],
-      "video": "dam5k5HCE1Y"
+      "video": "dam5k5HCE1Y",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-pork-sauerkraut-goulash": {
       "image": "https://www.themealdb.com/images/media/meals/cyuhwp1764362103.jpg",
@@ -6582,7 +6938,8 @@
         "Whipping Cream",
         "Sour Cream"
       ],
-      "video": "91FM8lHEGbQ"
+      "video": "91FM8lHEGbQ",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-pork-cassoulet": {
       "image": "https://www.themealdb.com/images/media/meals/wxuvuv1511299147.jpg",
@@ -6606,7 +6963,8 @@
         "Bread",
         "Broccoli"
       ],
-      "video": "MEdHMTD0VCA"
+      "video": "MEdHMTD0VCA",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-pork-rib-bortsch": {
       "image": "https://www.themealdb.com/images/media/meals/om5hsl1764364721.jpg",
@@ -6629,7 +6987,8 @@
         "Dill",
         "Sour Cream"
       ],
-      "video": "SqRP4xYS6wA"
+      "video": "SqRP4xYS6wA",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-portuguese-barbecued-pork-febras-assadas": {
       "image": "https://www.themealdb.com/images/media/meals/cybyue1614349443.jpg",
@@ -6646,7 +7005,8 @@
         "Potatoes",
         "Vegetable Oil"
       ],
-      "video": "tVpsZaejyYU"
+      "video": "tVpsZaejyYU",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-portuguese-prego-with-green-piri-piri": {
       "image": "https://www.themealdb.com/images/media/meals/ewcikl1614348364.jpg",
@@ -6668,7 +7028,8 @@
         "Garlic",
         "Caster Sugar"
       ],
-      "video": "FbIKfcDEPLA"
+      "video": "FbIKfcDEPLA",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-potato-gratin-with-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/qwrtut1468418027.jpg",
@@ -6686,7 +7047,8 @@
         "Spinach",
         "Peas"
       ],
-      "video": "p3u8eiy3yHI"
+      "video": "p3u8eiy3yHI",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-poulet-roti-a-l-algerienne-algerian-roast-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/nlxald1764112200.jpg",
@@ -6704,7 +7066,8 @@
         "Salt",
         "Chicken"
       ],
-      "video": "78O6Sv7HNO0"
+      "video": "78O6Sv7HNO0",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-rappie-pie": {
       "image": "https://www.themealdb.com/images/media/meals/ruwpww1511817242.jpg",
@@ -6719,7 +7082,8 @@
         "Salt",
         "Black Pepper"
       ],
-      "video": "Ys2kZnTVXAM"
+      "video": "Ys2kZnTVXAM",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-raspeballer-norwegian-potato-dumplings": {
       "image": "https://www.themealdb.com/images/media/meals/hhm7xy1763075871.jpg",
@@ -6741,7 +7105,8 @@
         "Butter",
         "Nutmeg"
       ],
-      "video": "2NFNabRkF04"
+      "video": "2NFNabRkF04",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-red-curry-chicken-kebabs": {
       "image": "https://www.themealdb.com/images/media/meals/prjve31763486864.jpg",
@@ -6756,7 +7121,8 @@
         "Red Onions",
         "Lime"
       ],
-      "video": "XJscdFRT8_8"
+      "video": "XJscdFRT8_8",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-red-peas-soup": {
       "image": "https://www.themealdb.com/images/media/meals/sqpqtp1515365614.jpg",
@@ -6779,7 +7145,8 @@
         "Water",
         "Coconut Milk"
       ],
-      "video": "1ogCfDXotMw"
+      "video": "1ogCfDXotMw",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-rice-paper-dumplings": {
       "image": "https://www.themealdb.com/images/media/meals/sfahy01763752319.jpg",
@@ -6802,7 +7169,8 @@
         "Sesame Seed",
         "Spring Onions"
       ],
-      "video": null
+      "video": null,
+      "category": "Pork"
     },
     "dinner-meat-mealdb-rigatoni-with-fennel-sausage-sauce": {
       "image": "https://www.themealdb.com/images/media/meals/qtqvys1468573168.jpg",
@@ -6827,7 +7195,8 @@
         "olive oil",
         "basil leaves"
       ],
-      "video": "45dpOfESxr8"
+      "video": "45dpOfESxr8",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-roasted-chicken-with-creamy-walnut-sauce": {
       "image": "https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg",
@@ -6847,7 +7216,8 @@
         "Lemon",
         "Coriander"
       ],
-      "video": "e8Bn3V3kmpM"
+      "video": "e8Bn3V3kmpM",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-rosemary-braised-red-cabbage-with-kabanos": {
       "image": "https://www.themealdb.com/images/media/meals/s1jxzl1764369317.jpg",
@@ -6865,7 +7235,8 @@
         "Bramley Apples",
         "Kabanos Sausages"
       ],
-      "video": null
+      "video": null,
+      "category": "Pork"
     },
     "dinner-meat-mealdb-rosol-polish-chicken-soup": {
       "image": "https://www.themealdb.com/images/media/meals/lx1kkj1593349302.jpg",
@@ -6886,7 +7257,8 @@
         "Pepper",
         "Salt"
       ],
-      "video": "AU60fxyxXGw"
+      "video": "AU60fxyxXGw",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-roti-john": {
       "image": "https://www.themealdb.com/images/media/meals/hx335q1619789561.jpg",
@@ -6902,7 +7274,8 @@
         "Pepper",
         "Mayonnaise"
       ],
-      "video": "cl4YH8wblRs"
+      "video": "cl4YH8wblRs",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-shawarma": {
       "image": "https://www.themealdb.com/images/media/meals/kcv6hj1598733479.jpg",
@@ -6925,7 +7298,8 @@
         "Tomato",
         "Pita Bread"
       ],
-      "video": "3lxUIeKDgic"
+      "video": "3lxUIeKDgic",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-shawarma-chuck-roast-wrap": {
       "image": "https://www.themealdb.com/images/media/meals/swo87v1763595282.jpg",
@@ -6945,7 +7319,8 @@
         "Ground Coriander",
         "Ground Clove"
       ],
-      "video": null
+      "video": null,
+      "category": "Beef"
     },
     "dinner-meat-mealdb-skillet-apple-pork-chops-with-roasted-sweet-potatoes-zucchini": {
       "image": "https://www.themealdb.com/images/media/meals/h3ijwo1581013377.jpg",
@@ -6963,7 +7338,8 @@
         "Sugar",
         "Butter"
       ],
-      "video": null
+      "video": null,
+      "category": "Pork"
     },
     "dinner-meat-mealdb-slow-roast-lamb-with-cinnamon-fennel-citrus": {
       "image": "https://www.themealdb.com/images/media/meals/gr4lo51763791826.jpg",
@@ -6979,7 +7355,8 @@
         "Ground Cumin",
         "Garlic"
       ],
-      "video": "4_mbvxabtJc"
+      "video": "4_mbvxabtJc",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-slow-roasted-ham-with-lemon-garlic-sage": {
       "image": "https://www.themealdb.com/images/media/meals/w36ets1764362474.jpg",
@@ -6994,7 +7371,8 @@
         "Pork Shoulder",
         "Dry White Wine"
       ],
-      "video": null
+      "video": null,
+      "category": "Pork"
     },
     "dinner-meat-mealdb-smoky-chicken-skewers": {
       "image": "https://www.themealdb.com/images/media/meals/3um6il1763794322.jpg",
@@ -7010,7 +7388,8 @@
         "Red Wine Vinegar",
         "Smoky Aïoli"
       ],
-      "video": "vNDTGF4ppu8"
+      "video": "vNDTGF4ppu8",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-soy-glazed-meatloaves-with-wasabi-mashed-potatoes-roasted-car": {
       "image": "https://www.themealdb.com/images/media/meals/o2wb6p1581005243.jpg",
@@ -7029,7 +7408,8 @@
         "Sugar",
         "Butter"
       ],
-      "video": null
+      "video": null,
+      "category": "Beef"
     },
     "dinner-meat-mealdb-spaghetti-bolognese": {
       "image": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
@@ -7049,7 +7429,8 @@
         "spaghetti",
         "parmesan"
       ],
-      "video": "-gF8d-fitkU"
+      "video": "-gF8d-fitkU",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-spaghetti-with-spanish-flavours": {
       "image": "https://www.themealdb.com/images/media/meals/vpcqn01763335688.jpg",
@@ -7063,7 +7444,8 @@
         "Olive Oil",
         "Parmesan Cheese"
       ],
-      "video": "BukrisTBv00"
+      "video": "BukrisTBv00",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-spanish-beans-with-chicken-chorizo": {
       "image": "https://www.themealdb.com/images/media/meals/bpkxtw1763332446.jpg",
@@ -7081,7 +7463,8 @@
         "Chorizo",
         "Spinach"
       ],
-      "video": null
+      "video": null,
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-spanish-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/pqulvm1763282839.jpg",
@@ -7096,7 +7479,8 @@
         "Chicken Stock",
         "Olive Oil"
       ],
-      "video": "fKqSOn5NCrk"
+      "video": "fKqSOn5NCrk",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-spanish-chicken-pie": {
       "image": "https://www.themealdb.com/images/media/meals/8ovxf41763253962.jpg",
@@ -7113,7 +7497,8 @@
         "Roasted pepper",
         "Green Olives"
       ],
-      "video": null
+      "video": null,
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-spanish-tomato-bread-with-jam-n-serrano": {
       "image": "https://www.themealdb.com/images/media/meals/hsp1fo1763327867.jpg",
@@ -7128,7 +7513,8 @@
         "Baguette",
         "Serrano Ham"
       ],
-      "video": "OG9zuXJht7I"
+      "video": "OG9zuXJht7I",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-spanish-style-slow-cooked-lamb-shoulder-beans": {
       "image": "https://www.themealdb.com/images/media/meals/9kwatm1763327074.jpg",
@@ -7150,7 +7536,8 @@
         "Olive Oil",
         "Rosemary"
       ],
-      "video": "D35ByGgKNaY"
+      "video": "D35ByGgKNaY",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-spiced-smoky-barbecued-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/a08uqk1761848682.jpg",
@@ -7169,7 +7556,8 @@
         "Thyme",
         "Bay Leaves"
       ],
-      "video": null
+      "video": null,
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-stamppot": {
       "image": "https://www.themealdb.com/images/media/meals/hyarod1565090529.jpg",
@@ -7187,7 +7575,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "hTrSXryX31A"
+      "video": "hTrSXryX31A",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-steak-vietnamese-noodle-salad": {
       "image": "https://www.themealdb.com/images/media/meals/st9shl1763755808.jpg",
@@ -7208,7 +7597,8 @@
         "Garlic Clove",
         "Fish Sauce"
       ],
-      "video": "Lo4_GdyetEU"
+      "video": "Lo4_GdyetEU",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-steak-and-kidney-pie": {
       "image": "https://www.themealdb.com/images/media/meals/qysyss1511558054.jpg",
@@ -7228,7 +7618,8 @@
         "Pepper",
         "Worcestershire Sauce"
       ],
-      "video": "oTw5tPt4KmA"
+      "video": "oTw5tPt4KmA",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-steak-diane": {
       "image": "https://www.themealdb.com/images/media/meals/vussxq1511882648.jpg",
@@ -7252,7 +7643,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "9rWZNHkrsNg"
+      "video": "9rWZNHkrsNg",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-sticky-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/cj56fs1762340001.jpg",
@@ -7266,7 +7658,8 @@
         "Tomato Puree",
         "Dijon Mustard"
       ],
-      "video": "o8tz2BOltTg"
+      "video": "o8tz2BOltTg",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-stir-fried-chicken-with-chillies-basil": {
       "image": "https://www.themealdb.com/images/media/meals/el64dy1763483009.jpg",
@@ -7283,7 +7676,8 @@
         "Sugar",
         "Basil Leaves"
       ],
-      "video": "fF4GpyiZL8Q"
+      "video": "fF4GpyiZL8Q",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-stuffed-lamb-tomatoes": {
       "image": "https://www.themealdb.com/images/media/meals/u55lbp1585564013.jpg",
@@ -7304,7 +7698,8 @@
         "Chopped Parsley",
         "Mint"
       ],
-      "video": "KfJp-QfrCz4"
+      "video": "KfJp-QfrCz4",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-sweet-and-sour-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/arzs741766434335.jpg",
@@ -7325,7 +7720,8 @@
         "Yellow Pepper",
         "Ginger"
       ],
-      "video": "cblsP5S9PhU"
+      "video": "cblsP5S9PhU",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-sweet-and-sour-pork": {
       "image": "https://www.themealdb.com/images/media/meals/1529442316.jpg",
@@ -7343,7 +7739,8 @@
         "Vinegar",
         "Coriander"
       ],
-      "video": "mdaBIhgEAMo"
+      "video": "mdaBIhgEAMo",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-szechuan-beef": {
       "image": "https://www.themealdb.com/images/media/meals/1529443236.jpg",
@@ -7371,7 +7768,8 @@
         "Sugar",
         "Soy Sauce"
       ],
-      "video": "SQGZqZYz7Ms"
+      "video": "SQGZqZYz7Ms",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-tajine-de-poulet-aux-carottes-et-patates-douces-chicken-and-s": {
       "image": "https://www.themealdb.com/images/media/meals/d8bfyg1764117503.jpg",
@@ -7397,7 +7795,8 @@
         "Carrots",
         "Prunes"
       ],
-      "video": "thf-JDXoTVg"
+      "video": "thf-JDXoTVg",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-tandoori-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
@@ -7417,7 +7816,8 @@
         "chilli powder",
         "turmeric"
       ],
-      "video": "-CKvt1KNU74"
+      "video": "-CKvt1KNU74",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-teriyaki-chicken-casserole": {
       "image": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg",
@@ -7434,7 +7834,8 @@
         "stir-fry vegetables",
         "brown rice"
       ],
-      "video": "4aZr5hZXP_s"
+      "video": "4aZr5hZXP_s",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-thai-beef-stir-fry": {
       "image": "https://www.themealdb.com/images/media/meals/kyuxew1763479470.jpg",
@@ -7447,7 +7848,8 @@
         "Oyster Sauce",
         "Basil Leaves"
       ],
-      "video": "N3OI_7zu5sA"
+      "video": "N3OI_7zu5sA",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-thai-chicken-cakes-with-sweet-chilli-sauce": {
       "image": "https://www.themealdb.com/images/media/meals/6s3i3p1763488540.jpg",
@@ -7466,7 +7868,8 @@
         "Spring Onions",
         "Red Chilli"
       ],
-      "video": "pT0WoqUZXw0"
+      "video": "pT0WoqUZXw0",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-thai-drumsticks": {
       "image": "https://www.themealdb.com/images/media/meals/ittake1763586925.jpg",
@@ -7480,7 +7883,8 @@
         "Thai Red Curry Paste",
         "Chicken drumsticks"
       ],
-      "video": "lv1tj9FK3f0"
+      "video": "lv1tj9FK3f0",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-thai-green-chicken-soup": {
       "image": "https://www.themealdb.com/images/media/meals/7kb44y1763589084.jpg",
@@ -7502,7 +7906,8 @@
         "Lime",
         "Basil"
       ],
-      "video": "3s4Yitd546w"
+      "video": "3s4Yitd546w",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-thai-green-curry": {
       "image": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg",
@@ -7522,7 +7927,8 @@
         "basil",
         "Rice"
       ],
-      "video": "LIbKVpBQKJI"
+      "video": "LIbKVpBQKJI",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-thai-pork-peanut-curry": {
       "image": "https://www.themealdb.com/images/media/meals/snmtd61763426568.jpg",
@@ -7542,7 +7948,8 @@
         "Lime",
         "Jasmine Rice"
       ],
-      "video": "cxryD8ZHCdQ"
+      "video": "cxryD8ZHCdQ",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-toad-in-the-hole": {
       "image": "https://www.themealdb.com/images/media/meals/ytuvwr1503070420.jpg",
@@ -7557,7 +7964,8 @@
         "milk",
         "cherry tomatoes"
       ],
-      "video": "t1dWkDrC330"
+      "video": "t1dWkDrC330",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-tom-kha-gai": {
       "image": "https://www.themealdb.com/images/media/meals/ol2xxt1763582263.jpg",
@@ -7578,7 +7986,8 @@
         "Coriander Leaves",
         "Rice"
       ],
-      "video": "2BbIZwmIP7Q"
+      "video": "2BbIZwmIP7Q",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-tonkatsu-pork": {
       "image": "https://www.themealdb.com/images/media/meals/lwsnkl1604181187.jpg",
@@ -7595,7 +8004,8 @@
         "Oyster Sauce",
         "Caster Sugar"
       ],
-      "video": "aASr5x0d3Ys"
+      "video": "aASr5x0d3Ys",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-torta-de-fiambre": {
       "image": "https://www.themealdb.com/images/media/meals/okl9cm1764371087.jpg",
@@ -7612,7 +8022,8 @@
         "Salt",
         "Dried Oregano"
       ],
-      "video": "JIDdt3XPi9U"
+      "video": "JIDdt3XPi9U",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-tourtiere": {
       "image": "https://www.themealdb.com/images/media/meals/ytpstt1511814614.jpg",
@@ -7631,7 +8042,8 @@
         "Shortcrust Pastry",
         "Egg"
       ],
-      "video": "A96hbwobKKs"
+      "video": "A96hbwobKKs",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-traditional-croatian-goulash": {
       "image": "https://www.themealdb.com/images/media/meals/n1hcou1628770088.jpg",
@@ -7651,7 +8063,8 @@
         "Paprika",
         "Vegetable Oil"
       ],
-      "video": "ipEz5u2T7KM"
+      "video": "ipEz5u2T7KM",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-tunisian-lamb-soup": {
       "image": "https://www.themealdb.com/images/media/meals/t8mn9g1560460231.jpg",
@@ -7672,7 +8085,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "w1qgTQmLRe4"
+      "video": "w1qgTQmLRe4",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-turkish-lahmacun": {
       "image": "https://www.themealdb.com/images/media/meals/tqd3ac1763786065.jpg",
@@ -7694,7 +8108,8 @@
         "Lemon",
         "Red Onions"
       ],
-      "video": "8HTa64s8RK8"
+      "video": "8HTa64s8RK8",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-turkish-lamb-pilau": {
       "image": "https://www.themealdb.com/images/media/meals/cr2kyr1763793839.jpg",
@@ -7711,7 +8126,8 @@
         "Dried Apricots",
         "Mint"
       ],
-      "video": "FXaQK06pMBI"
+      "video": "FXaQK06pMBI",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-turkish-style-lamb": {
       "image": "https://www.themealdb.com/images/media/meals/0p7l6b1763813981.jpg",
@@ -7728,7 +8144,8 @@
         "Red Onions",
         "Lemon"
       ],
-      "video": "RSXfGtom4RQ"
+      "video": "RSXfGtom4RQ",
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-vegetable-shepherds-pie": {
       "image": "https://www.themealdb.com/images/media/meals/w8umt11583268117.jpg",
@@ -7755,7 +8172,8 @@
         "Sage",
         "Chives"
       ],
-      "video": null
+      "video": null,
+      "category": "Beef"
     },
     "dinner-meat-mealdb-venezuelan-coconut-chicken": {
       "image": "https://www.themealdb.com/images/media/meals/z2sw3o1764378271.jpg",
@@ -7777,7 +8195,8 @@
         "Coconut Milk",
         "Water"
       ],
-      "video": "32rCc85rZJA"
+      "video": "32rCc85rZJA",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-venezuelan-sancocho": {
       "image": "https://www.themealdb.com/images/media/meals/8859m71764377470.jpg",
@@ -7802,7 +8221,8 @@
         "Pepper",
         "Cilantro"
       ],
-      "video": "w6KNOKkcRBs"
+      "video": "w6KNOKkcRBs",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-venezuelan-shredded-beef": {
       "image": "https://www.themealdb.com/images/media/meals/mq27gf1764436795.jpg",
@@ -7824,7 +8244,8 @@
         "Pepper",
         "Olive Oil"
       ],
-      "video": "TPn1BKS5Eio"
+      "video": "TPn1BKS5Eio",
+      "category": "Beef"
     },
     "dinner-meat-mealdb-vietnamese-chicken-salad": {
       "image": "https://www.themealdb.com/images/media/meals/pk8wtn1763758591.jpg",
@@ -7845,7 +8266,8 @@
         "Soy Sauce",
         "Sesame Seed Oil"
       ],
-      "video": "behSkhzKpHI"
+      "video": "behSkhzKpHI",
+      "category": "Chicken"
     },
     "dinner-meat-mealdb-vietnamese-grilled-pork-bun-thit-nuong": {
       "image": "https://www.themealdb.com/images/media/meals/qqwypw1504642429.jpg",
@@ -7866,7 +8288,8 @@
         "Mint",
         "Peanuts"
       ],
-      "video": "Q3qcQcENzbU"
+      "video": "Q3qcQcENzbU",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-vietnamese-lamb-shanks-with-sweet-potatoes": {
       "image": "https://www.themealdb.com/images/media/meals/7xte3u1763757761.jpg",
@@ -7892,7 +8315,8 @@
         "Mint",
         "Basil Leaves"
       ],
-      "video": null
+      "video": null,
+      "category": "Lamb"
     },
     "dinner-meat-mealdb-vietnamese-pork-salad": {
       "image": "https://www.themealdb.com/images/media/meals/g7jomp1763763994.jpg",
@@ -7918,7 +8342,8 @@
         "Coriander",
         "Mint"
       ],
-      "video": "_DCJNrNTTB4"
+      "video": "_DCJNrNTTB4",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-vietnamese-style-caramel-pork": {
       "image": "https://www.themealdb.com/images/media/meals/4mzt101763761546.jpg",
@@ -7937,7 +8362,8 @@
         "Rice",
         "Pak Choi"
       ],
-      "video": "qmQe0Qxvyzc"
+      "video": "qmQe0Qxvyzc",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-warm-roast-asparagus-salad": {
       "image": "https://www.themealdb.com/images/media/meals/ktsws11761998344.jpg",
@@ -7955,7 +8381,8 @@
         "Dijon Mustard",
         "Rocket"
       ],
-      "video": "pR_ZfbTxwms"
+      "video": "pR_ZfbTxwms",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-wontons": {
       "image": "https://www.themealdb.com/images/media/meals/1525876468.jpg",
@@ -7974,7 +8401,8 @@
         "Oil",
         "Water"
       ],
-      "video": "9h9No18ZyCI"
+      "video": "9h9No18ZyCI",
+      "category": "Pork"
     },
     "dinner-meat-mealdb-zapiekanki": {
       "image": "https://www.themealdb.com/images/media/meals/72lmpt1764122511.jpg",
@@ -7996,7 +8424,8 @@
         "Chives",
         "Tomato Ketchup"
       ],
-      "video": "uely-neGHLM"
+      "video": "uely-neGHLM",
+      "category": "Pork"
     },
     "dinner-rice-or-pasta-mealdb-chilli-prawn-linguine": {
       "image": "https://www.themealdb.com/images/media/meals/usywpp1511189717.jpg",
@@ -8017,7 +8446,8 @@
         "Lime",
         "Caster Sugar"
       ],
-      "video": "SC17Mc70Db0"
+      "video": "SC17Mc70Db0",
+      "category": "Pasta"
     },
     "dinner-rice-or-pasta-mealdb-fettuccine-alfredo": {
       "image": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg",
@@ -8031,7 +8461,8 @@
         "Parsley",
         "Black Pepper"
       ],
-      "video": "LPPcNPdq_j4"
+      "video": "LPPcNPdq_j4",
+      "category": "Pasta"
     },
     "dinner-rice-or-pasta-mealdb-fettucine-alfredo": {
       "image": "https://www.themealdb.com/images/media/meals/uquqtu1511178042.jpg",
@@ -8046,7 +8477,8 @@
         "Fettuccine",
         "Parsley"
       ],
-      "video": "FLEnwZvGzOE"
+      "video": "FLEnwZvGzOE",
+      "category": "Pasta"
     },
     "dinner-rice-or-pasta-mealdb-grilled-mac-and-cheese-sandwich": {
       "image": "https://www.themealdb.com/images/media/meals/xutquv1505330523.jpg",
@@ -8071,7 +8503,8 @@
         "Colby Jack Cheese",
         "Butter"
       ],
-      "video": "PYq31xLj-DY"
+      "video": "PYq31xLj-DY",
+      "category": "Pasta"
     },
     "dinner-rice-or-pasta-mealdb-lasagna-sandwiches": {
       "image": "https://www.themealdb.com/images/media/meals/xr0n4r1576788363.jpg",
@@ -8088,30 +8521,8 @@
         "Mozzarella",
         "Butter"
       ],
-      "video": null
-    },
-    "dinner-rice-or-pasta-mealdb-lasagne": {
-      "image": "https://www.themealdb.com/images/media/meals/wtsvxx1511296896.jpg",
-      "mealdb_id": "52844",
-      "source": "themealdb",
-      "ingredients": [
-        "Olive Oil",
-        "Bacon",
-        "Onion",
-        "Celery",
-        "Carrots",
-        "Garlic",
-        "Minced Beef",
-        "Tomato Puree",
-        "Chopped Tomatoes",
-        "Honey",
-        "Lasagne Sheets",
-        "Creme Fraiche",
-        "Mozzarella Balls",
-        "Parmesan Cheese",
-        "Basil Leaves"
-      ],
-      "video": "gfhfsBPt46s"
+      "video": null,
+      "category": "Pasta"
     },
     "dinner-rice-or-pasta-mealdb-pilchard-puttanesca": {
       "image": "https://www.themealdb.com/images/media/meals/vvtvtr1511180578.jpg",
@@ -8128,7 +8539,8 @@
         "Black Olives",
         "Parmesan"
       ],
-      "video": "wqZzLAPmr9k"
+      "video": "wqZzLAPmr9k",
+      "category": "Pasta"
     },
     "dinner-rice-or-pasta-mealdb-spaghetti-alla-carbonara": {
       "image": "https://www.themealdb.com/images/media/meals/llcbn01574260722.jpg",
@@ -8142,7 +8554,8 @@
         "Pecorino",
         "Black Pepper"
       ],
-      "video": "_T6jkRvhlkk"
+      "video": "_T6jkRvhlkk",
+      "category": "Pasta"
     },
     "dinner-rice-or-pasta-mealdb-syrian-spaghetti": {
       "image": "https://www.themealdb.com/images/media/meals/5fu4ew1760524857.jpg",
@@ -8157,7 +8570,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "MGmaX9Uv_Gs"
+      "video": "MGmaX9Uv_Gs",
+      "category": "Pasta"
     },
     "dinner-rice-or-pasta-mealdb-venetian-duck-ragu": {
       "image": "https://www.themealdb.com/images/media/meals/qvrwpt1511181864.jpg",
@@ -8180,7 +8594,8 @@
         "Paccheri Pasta",
         "Parmesan Cheese"
       ],
-      "video": "oWQDVgjB_Lw"
+      "video": "oWQDVgjB_Lw",
+      "category": "Pasta"
     },
     "dinner-seafood-mealdb-arroz-con-gambas-y-calamar": {
       "image": "https://www.themealdb.com/images/media/meals/jc6oub1763196663.jpg",
@@ -8198,7 +8613,8 @@
         "Seafood stock",
         "Squid"
       ],
-      "video": "nFFp0ebOlOo"
+      "video": "nFFp0ebOlOo",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-baked-salmon-with-fennel-tomatoes": {
       "image": "https://www.themealdb.com/images/media/meals/1548772327.jpg",
@@ -8213,7 +8629,8 @@
         "Salmon",
         "Black Olives"
       ],
-      "video": "xvPR2Tfw5k0"
+      "video": "xvPR2Tfw5k0",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-bang-bang-prawn-salad": {
       "image": "https://www.themealdb.com/images/media/meals/4xcfai1763765676.jpg",
@@ -8229,7 +8646,8 @@
         "Bean Sprouts",
         "Prawns"
       ],
-      "video": "Na-6-lzs2wU"
+      "video": "Na-6-lzs2wU",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-barramundi-with-moroccan-spices": {
       "image": "https://www.themealdb.com/images/media/meals/4o4wh11761848573.jpg",
@@ -8246,7 +8664,8 @@
         "Olive Oil",
         "Coriander"
       ],
-      "video": null
+      "video": null,
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-cajun-spiced-fish-tacos": {
       "image": "https://www.themealdb.com/images/media/meals/uvuyxu1503067369.jpg",
@@ -8266,7 +8685,8 @@
         "lemon",
         "garlic"
       ],
-      "video": "N4EdUt0Ou48"
+      "video": "N4EdUt0Ou48",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-clam-chorizo-white-bean-stew": {
       "image": "https://www.themealdb.com/images/media/meals/92wbmf1763252334.jpg",
@@ -8284,7 +8704,8 @@
         "Clams",
         "Crusty Bread"
       ],
-      "video": "IoRuT7TxDAo"
+      "video": "IoRuT7TxDAo",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-egg-foo-young": {
       "image": "https://www.themealdb.com/images/media/meals/47y6ii1765658818.jpg",
@@ -8309,7 +8730,8 @@
         "Vegetable Oil",
         "Jasmine Rice"
       ],
-      "video": "XVTJrkgW304"
+      "video": "XVTJrkgW304",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-escovitch-fish": {
       "image": "https://www.themealdb.com/images/media/meals/1520084413.jpg",
@@ -8334,7 +8756,8 @@
         "Malt Vinegar",
         "Pepper"
       ],
-      "video": "nF6DOtGE6k8"
+      "video": "nF6DOtGE6k8",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-fish-fofos": {
       "image": "https://www.themealdb.com/images/media/meals/a15wsa1614349126.jpg",
@@ -8354,7 +8777,8 @@
         "Breadcrumbs",
         "Vegetable Oil"
       ],
-      "video": "YXUZHK2PrV8"
+      "video": "YXUZHK2PrV8",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-fish-pie": {
       "image": "https://www.themealdb.com/images/media/meals/ysxwuq1487323065.jpg",
@@ -8377,7 +8801,8 @@
         "Gruyère",
         "Lemon"
       ],
-      "video": "2sX4fCgg-UI"
+      "video": "2sX4fCgg-UI",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-fish-soup-ukha": {
       "image": "https://www.themealdb.com/images/media/meals/7n8su21699013057.jpg",
@@ -8394,7 +8819,8 @@
         "Cod",
         "Salmon"
       ],
-      "video": "cS3Yn-y5uVg"
+      "video": "cS3Yn-y5uVg",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-fish-stew-with-rouille": {
       "image": "https://www.themealdb.com/images/media/meals/vptqpw1511798500.jpg",
@@ -8420,7 +8846,8 @@
         "Thyme",
         "Bread"
       ],
-      "video": "fp9Lqx2EUco"
+      "video": "fp9Lqx2EUco",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-fiskesuppe-creamy-norwegian-fish-soup": {
       "image": "https://www.themealdb.com/images/media/meals/raqjbj1762773035.jpg",
@@ -8440,7 +8867,8 @@
         "Shrimp",
         "Chives"
       ],
-      "video": null
+      "video": null,
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-fried-calamari": {
       "image": "https://www.themealdb.com/images/media/meals/yhi46r1763330279.jpg",
@@ -8455,7 +8883,8 @@
         "Vegetable Oil",
         "Lemon"
       ],
-      "video": "VcxMq33G-Do"
+      "video": "VcxMq33G-Do",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-gambas-al-ajillo": {
       "image": "https://www.themealdb.com/images/media/meals/ze8uwg1763196123.jpg",
@@ -8468,7 +8897,8 @@
         "Cayenne Pepper",
         "Parsley"
       ],
-      "video": "2tZlO8vNMtk"
+      "video": "2tZlO8vNMtk",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-garides-saganaki": {
       "image": "https://www.themealdb.com/images/media/meals/wuvryu1468232995.jpg",
@@ -8484,7 +8914,8 @@
         "Minced garlic",
         "Cubed Feta cheese"
       ],
-      "video": "uO0ejc85zSE"
+      "video": "uO0ejc85zSE",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-garlicky-prawns-with-sherry": {
       "image": "https://www.themealdb.com/images/media/meals/u2lhqb1763331899.jpg",
@@ -8497,7 +8928,8 @@
         "Dry sherry",
         "Parsley"
       ],
-      "video": "2hf2xltFbxQ"
+      "video": "2hf2xltFbxQ",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-grilled-portuguese-sardines": {
       "image": "https://www.themealdb.com/images/media/meals/lpd4wy1614347943.jpg",
@@ -8512,7 +8944,8 @@
         "Rosemary",
         "Red Chilli"
       ],
-      "video": "JYtMjKa6cdY"
+      "video": "JYtMjKa6cdY",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-honey-teriyaki-salmon": {
       "image": "https://www.themealdb.com/images/media/meals/xxyupu1468262513.jpg",
@@ -8525,7 +8958,8 @@
         "Sake",
         "Sesame Seed"
       ],
-      "video": "4MpYuaJsvRw"
+      "video": "4MpYuaJsvRw",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-jamaican-curry-shrimp-recipe": {
       "image": "https://www.themealdb.com/images/media/meals/n7h5zs1765318909.jpg",
@@ -8547,7 +8981,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "Lnaj4duQ7hs"
+      "video": "Lnaj4duQ7hs",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-jamaican-pepper-shrimp": {
       "image": "https://www.themealdb.com/images/media/meals/bx07m71764792853.jpg",
@@ -8566,7 +9001,8 @@
         "Thyme",
         "Salt"
       ],
-      "video": "ILCmxtCp8jc"
+      "video": "ILCmxtCp8jc",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-kedgeree": {
       "image": "https://www.themealdb.com/images/media/meals/utxqpt1511639216.jpg",
@@ -8585,7 +9021,8 @@
         "Curry Powder",
         "Rice"
       ],
-      "video": "_Pw1I1-SItE"
+      "video": "_Pw1I1-SItE",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-kung-po-prawns": {
       "image": "https://www.themealdb.com/images/media/meals/1525873040.jpg",
@@ -8605,7 +9042,8 @@
         "Water Chestnut",
         "Ginger"
       ],
-      "video": "ysiuZm9FIxs"
+      "video": "ysiuZm9FIxs",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-laksa-king-prawn-noodles": {
       "image": "https://www.themealdb.com/images/media/meals/rvypwy1503069308.jpg",
@@ -8623,7 +9061,8 @@
         "king prawns",
         "coriander"
       ],
-      "video": "OcarztU8cYo"
+      "video": "OcarztU8cYo",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-mediterranean-pasta-salad": {
       "image": "https://www.themealdb.com/images/media/meals/wvqpwt1468339226.jpg",
@@ -8640,7 +9079,8 @@
         "salt",
         "pepper"
       ],
-      "video": "e52IL8zYmaE"
+      "video": "e52IL8zYmaE",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-mee-goreng-mamak": {
       "image": "https://www.themealdb.com/images/media/meals/xquakq1619787532.jpg",
@@ -8663,7 +9103,8 @@
         "Noodles",
         "Egg"
       ],
-      "video": "pOJEmDBgtSk"
+      "video": "pOJEmDBgtSk",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-napa-cabbage-with-dried-shrimp": {
       "image": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg",
@@ -8682,7 +9123,8 @@
         "Kosher Salt",
         "Pepper"
       ],
-      "video": "Fj0JALB4_5k"
+      "video": "Fj0JALB4_5k",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-nasi-lemak": {
       "image": "https://www.themealdb.com/images/media/meals/wai9bw1619788844.jpg",
@@ -8708,7 +9150,8 @@
         "Sugar",
         "Tamarind Paste"
       ],
-      "video": "IUIs4C86Ilo"
+      "video": "IUIs4C86Ilo",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-noodle-bowl-salad": {
       "image": "https://www.themealdb.com/images/media/meals/zry07j1763779321.jpg",
@@ -8729,7 +9172,8 @@
         "Garlic",
         "Ginger"
       ],
-      "video": "7EAdKeikJ9o"
+      "video": "7EAdKeikJ9o",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-pad-thai": {
       "image": "https://www.themealdb.com/images/media/meals/rg9ze01763479093.jpg",
@@ -8750,7 +9194,8 @@
         "Lime",
         "sweet chilli sauce"
       ],
-      "video": "F86GfZIph8o"
+      "video": "F86GfZIph8o",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-paella": {
       "image": "https://www.themealdb.com/images/media/meals/9bl20p1763248192.jpg",
@@ -8772,7 +9217,8 @@
         "Broad Beans",
         "Lemon Zest"
       ],
-      "video": "vNBuXsTY15E"
+      "video": "vNBuXsTY15E",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-pan-fried-hake-white-bean-chorizo-broth": {
       "image": "https://www.themealdb.com/images/media/meals/4yjart1763248459.jpg",
@@ -8792,7 +9238,8 @@
         "Parsley",
         "Hake"
       ],
-      "video": "6hcNBBob_xI"
+      "video": "6hcNBBob_xI",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-portuguese-fish-stew-caldeirada-de-peixe": {
       "image": "https://www.themealdb.com/images/media/meals/do7zps1614349775.jpg",
@@ -8816,7 +9263,8 @@
         "Mussels",
         "Baguette"
       ],
-      "video": "utv-GpSJypk"
+      "video": "utv-GpSJypk",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-prawn-noodle-salad-with-crispy-shallots": {
       "image": "https://www.themealdb.com/images/media/meals/0iryz91763778419.jpg",
@@ -8839,7 +9287,8 @@
         "Vegetable Oil",
         "Flour"
       ],
-      "video": null
+      "video": null,
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-prawn-stir-fry": {
       "image": "https://www.themealdb.com/images/media/meals/96lt871763480970.jpg",
@@ -8863,7 +9312,8 @@
         "Rice Noodles",
         "Lime"
       ],
-      "video": "DddM8OGb4Jc"
+      "video": "DddM8OGb4Jc",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-prawns-with-romesco-sauce": {
       "image": "https://www.themealdb.com/images/media/meals/u03xhi1763308917.jpg",
@@ -8882,7 +9332,8 @@
         "Red Wine Vinegar",
         "Tiger Prawns"
       ],
-      "video": "miqfHkE6rJY"
+      "video": "miqfHkE6rJY",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-quick-salt-pepper-squid": {
       "image": "https://www.themealdb.com/images/media/meals/cp74zo1762341241.jpg",
@@ -8896,7 +9347,8 @@
         "Coriander",
         "sweet chilli sauce"
       ],
-      "video": "CxHTj_6sU_A"
+      "video": "CxHTj_6sU_A",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-recheado-masala-fish": {
       "image": "https://www.themealdb.com/images/media/meals/uwxusv1487344500.jpg",
@@ -8918,7 +9370,8 @@
         "Vinegar",
         "Oil"
       ],
-      "video": "FXtCris37nE"
+      "video": "FXtCris37nE",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-salmon-avocado-salad": {
       "image": "https://www.themealdb.com/images/media/meals/1549542994.jpg",
@@ -8934,7 +9387,8 @@
         "Honey",
         "Olive Oil"
       ],
-      "video": "FJiu2S0Xap0"
+      "video": "FJiu2S0Xap0",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-salmon-noodle-soup": {
       "image": "https://www.themealdb.com/images/media/meals/ikizdm1763760862.jpg",
@@ -8952,7 +9406,8 @@
         "Brown Sugar",
         "Coriander"
       ],
-      "video": "__Kh1sizUAM"
+      "video": "__Kh1sizUAM",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-salmon-noodle-wraps": {
       "image": "https://www.themealdb.com/images/media/meals/prrirc1763781360.jpg",
@@ -8967,7 +9422,8 @@
         "Lime",
         "Salmon"
       ],
-      "video": "9j2qftITN-Y"
+      "video": "9j2qftITN-Y",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-salmon-prawn-risotto": {
       "image": "https://www.themealdb.com/images/media/meals/xxrxux1503070723.jpg",
@@ -8986,7 +9442,8 @@
         "black pepper",
         "Parmesan"
       ],
-      "video": "V2PMvBv52IE"
+      "video": "V2PMvBv52IE",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-salt-pepper-squid": {
       "image": "https://www.themealdb.com/images/media/meals/yxiilf1763759428.jpg",
@@ -9008,7 +9465,8 @@
         "Caster Sugar",
         "Fish Sauce"
       ],
-      "video": "l1Ik6k22s1I"
+      "video": "l1Ik6k22s1I",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-salt-cod-tortilla": {
       "image": "https://www.themealdb.com/images/media/meals/njj1681763297231.jpg",
@@ -9023,7 +9481,8 @@
         "Parsley",
         "Salt Cod"
       ],
-      "video": "ga7YoAjGgnA"
+      "video": "ga7YoAjGgnA",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-saltfish-and-ackee": {
       "image": "https://www.themealdb.com/images/media/meals/vytypy1511883765.jpg",
@@ -9047,7 +9506,8 @@
         "Salt",
         "Olive Oil"
       ],
-      "video": "nbfNyZbdn2I"
+      "video": "nbfNyZbdn2I",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-sea-bass-with-sizzled-ginger-chilli-spring-onions": {
       "image": "https://www.themealdb.com/images/media/meals/tqd7s21763780609.jpg",
@@ -9062,7 +9522,8 @@
         "Spring Onions",
         "Soy Sauce"
       ],
-      "video": "xzDYKZl50FQ"
+      "video": "xzDYKZl50FQ",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-seafood-fideu": {
       "image": "https://www.themealdb.com/images/media/meals/wqqvyq1511179730.jpg",
@@ -9084,7 +9545,8 @@
         "Lemon",
         "Parsley"
       ],
-      "video": "itsFEc8W468"
+      "video": "itsFEc8W468",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-seafood-rice": {
       "image": "https://www.themealdb.com/images/media/meals/5r5rvx1763287943.jpg",
@@ -9100,7 +9562,8 @@
         "Peas",
         "Frozen Seafood mix"
       ],
-      "video": "Dr8Nsod20yg"
+      "video": "Dr8Nsod20yg",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-shrimp-chow-fun": {
       "image": "https://www.themealdb.com/images/media/meals/1529445434.jpg",
@@ -9125,7 +9588,8 @@
         "Vinegar",
         "Soy Sauce"
       ],
-      "video": "wzaTcpoFEaY"
+      "video": "wzaTcpoFEaY",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-shrimp-with-snow-peas": {
       "image": "https://www.themealdb.com/images/media/meals/fpl3mv1766433431.jpg",
@@ -9145,7 +9609,8 @@
         "Scallions",
         "Sesame Seed Oil"
       ],
-      "video": "RmbTaEqabN4"
+      "video": "RmbTaEqabN4",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-singapore-noodles-with-shrimp": {
       "image": "https://www.themealdb.com/images/media/meals/f3cxnc1765656994.jpg",
@@ -9171,7 +9636,8 @@
         "Shrimp",
         "Cilantro Leaves"
       ],
-      "video": "DiFUyPAGoug"
+      "video": "DiFUyPAGoug",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-sledz-w-oleju-polish-herrings": {
       "image": "https://www.themealdb.com/images/media/meals/7ttta31593350374.jpg",
@@ -9185,7 +9651,8 @@
         "Pepper",
         "Bay Leaf"
       ],
-      "video": "v6I3GZlBkOM"
+      "video": "v6I3GZlBkOM",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-spanish-rice-prawn-one-pot": {
       "image": "https://www.themealdb.com/images/media/meals/sl6vqv1763335988.jpg",
@@ -9202,7 +9669,8 @@
         "Tinned Tomatos",
         "Prawns"
       ],
-      "video": "fhz1QjO1tB0"
+      "video": "fhz1QjO1tB0",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-spanish-seafood-rice": {
       "image": "https://www.themealdb.com/images/media/meals/c6ghxm1763335584.jpg",
@@ -9221,7 +9689,8 @@
         "Lemon",
         "Parsley"
       ],
-      "video": "jA-G6k1wT9M"
+      "video": "jA-G6k1wT9M",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-spicy-thai-prawn-noodles": {
       "image": "https://www.themealdb.com/images/media/meals/568t931763584227.jpg",
@@ -9240,7 +9709,8 @@
         "Lime",
         "Peanuts"
       ],
-      "video": null
+      "video": null,
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-spring-onion-and-prawn-empanadas": {
       "image": "https://www.themealdb.com/images/media/meals/1c5oso1614347493.jpg",
@@ -9258,7 +9728,8 @@
         "Egg",
         "White Wine Vinegar"
       ],
-      "video": "Q24haJU-1dI"
+      "video": "Q24haJU-1dI",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-squid-chickpea-chorizo-salad": {
       "image": "https://www.themealdb.com/images/media/meals/wsu0rc1761848482.jpg",
@@ -9275,7 +9746,8 @@
         "Chorizo",
         "Lemon"
       ],
-      "video": null
+      "video": null,
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-sushi": {
       "image": "https://www.themealdb.com/images/media/meals/g046bb1663960946.jpg",
@@ -9290,7 +9762,8 @@
         "Soy Sauce",
         "Cucumber"
       ],
-      "video": "ub68OxEypaY"
+      "video": "ub68OxEypaY",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-thai-curry-noodle-soup": {
       "image": "https://www.themealdb.com/images/media/meals/118oj61763423896.jpg",
@@ -9309,7 +9782,8 @@
         "Red Chilli",
         "Spring Onions"
       ],
-      "video": "FN8tcugjCFs"
+      "video": "FN8tcugjCFs",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-thai-fried-rice-with-prawns-peas": {
       "image": "https://www.themealdb.com/images/media/meals/hblwvg1763478203.jpg",
@@ -9329,7 +9803,8 @@
         "Egg",
         "Hotsauce"
       ],
-      "video": "9wZAYbPcF-I"
+      "video": "9wZAYbPcF-I",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-thai-prawn-curry": {
       "image": "https://www.themealdb.com/images/media/meals/qqlwv91763501559.jpg",
@@ -9345,7 +9820,8 @@
         "Raw Frozen Prawns",
         "Coriander"
       ],
-      "video": "dEMPVKQXSYA"
+      "video": "dEMPVKQXSYA",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-thai-style-fish-broth-with-greens": {
       "image": "https://www.themealdb.com/images/media/meals/a2ec961763587756.jpg",
@@ -9362,7 +9838,8 @@
         "Pak Choi",
         "Coriander Leaves"
       ],
-      "video": "rRwnwCd5om8"
+      "video": "rRwnwCd5om8",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-thai-style-steamed-fish": {
       "image": "https://www.themealdb.com/images/media/meals/yx8j1i1763484612.jpg",
@@ -9377,7 +9854,8 @@
         "Baby Pak Koi",
         "Soy Sauce"
       ],
-      "video": "KQ-dl8fuBlQ"
+      "video": "KQ-dl8fuBlQ",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-three-fish-pie": {
       "image": "https://www.themealdb.com/images/media/meals/spswqs1511558697.jpg",
@@ -9399,7 +9877,8 @@
         "Smoked Haddock",
         "Eggs"
       ],
-      "video": "Ds1Jb8H5Sg8"
+      "video": "Ds1Jb8H5Sg8",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-tom-yum-hot-sour-soup-with-prawns": {
       "image": "https://www.themealdb.com/images/media/meals/9c5nlx1763424766.jpg",
@@ -9416,7 +9895,8 @@
         "Green Chilli",
         "Lime juice"
       ],
-      "video": "FJer_Cutb2I"
+      "video": "FJer_Cutb2I",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-tom-yum-soup-with-prawns": {
       "image": "https://www.themealdb.com/images/media/meals/l50vz41763422681.jpg",
@@ -9438,7 +9918,8 @@
         "Thai Chilli Jam",
         "Coriander"
       ],
-      "video": "fvLcZg9gNnE"
+      "video": "fvLcZg9gNnE",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-tuna-and-egg-briks": {
       "image": "https://www.themealdb.com/images/media/meals/2dsltq1560461468.jpg",
@@ -9457,7 +9938,8 @@
         "Lemon Juice",
         "Apricot Jam"
       ],
-      "video": "C5n1fN8TGHs"
+      "video": "C5n1fN8TGHs",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-tuna-nicoise": {
       "image": "https://www.themealdb.com/images/media/meals/yypwwq1511304979.jpg",
@@ -9474,7 +9956,8 @@
         "Spinach",
         "Tuna"
       ],
-      "video": "3_UAxkx0u6U"
+      "video": "3_UAxkx0u6U",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-vietnamese-caramel-trout": {
       "image": "https://www.themealdb.com/images/media/meals/p02vq41763754350.jpg",
@@ -9491,7 +9974,8 @@
         "Coriander",
         "Rice"
       ],
-      "video": "3MBbvrUtn74"
+      "video": "3MBbvrUtn74",
+      "category": "Seafood"
     },
     "dinner-seafood-mealdb-vietnamese-prawn-spiralized-rolls": {
       "image": "https://www.themealdb.com/images/media/meals/9r2xrg1763771238.jpg",
@@ -9510,7 +9994,8 @@
         "Carrots",
         "Courgettes"
       ],
-      "video": "lNU0LKVtHC4"
+      "video": "lNU0LKVtHC4",
+      "category": "Seafood"
     },
     "dinner-vegetarian-mealdb-air-fryer-patatas-bravas": {
       "image": "https://www.themealdb.com/images/media/meals/3m8yae1763257951.jpg",
@@ -9526,7 +10011,8 @@
         "Tinned Tomatos",
         "Basil Leaves"
       ],
-      "video": "kzLaw6PG2UY"
+      "video": "kzLaw6PG2UY",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-algerian-flafla-bell-pepper-salad": {
       "image": "https://www.themealdb.com/images/media/meals/tbj1bs1764118062.jpg",
@@ -9541,7 +10027,8 @@
         "Pepper",
         "Plum Tomatoes"
       ],
-      "video": "JXrS1doDnNg"
+      "video": "JXrS1doDnNg",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-aubergine-hummus-grills": {
       "image": "https://www.themealdb.com/images/media/meals/zub3s91764110535.jpg",
@@ -9558,7 +10045,8 @@
         "Lemon",
         "Extra Virgin Olive Oil"
       ],
-      "video": "P5LD03XptB8"
+      "video": "P5LD03XptB8",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-aubergine-couscous-salad": {
       "image": "https://www.themealdb.com/images/media/meals/02s6gc1763799560.jpg",
@@ -9574,7 +10062,8 @@
         "Goats Cheese",
         "Lemon"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-avocado-dip-with-new-potatoes": {
       "image": "https://www.themealdb.com/images/media/meals/flrajf1762341295.jpg",
@@ -9591,7 +10080,8 @@
         "Cumin Seeds",
         "Tortillas"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-baingan-bharta": {
       "image": "https://www.themealdb.com/images/media/meals/urtpqw1487341253.jpg",
@@ -9608,7 +10098,8 @@
         "Coriander Leaves",
         "salt"
       ],
-      "video": "-84Zz2EP4h4"
+      "video": "-84Zz2EP4h4",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-beetroot-red-cabbage-sauerkraut": {
       "image": "https://www.themealdb.com/images/media/meals/ra2k8a1764365055.jpg",
@@ -9621,7 +10112,8 @@
         "Caraway Seed",
         "Sea Salt"
       ],
-      "video": "ly1UeAjydEg"
+      "video": "ly1UeAjydEg",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-beetroot-latkes": {
       "image": "https://www.themealdb.com/images/media/meals/qwicc91764368097.jpg",
@@ -9641,7 +10133,8 @@
         "Ground Cumin",
         "Lemon"
       ],
-      "video": "pRLuLYQnPiM"
+      "video": "pRLuLYQnPiM",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-beetroot-soup-borscht": {
       "image": "https://www.themealdb.com/images/media/meals/zadvgb1699012544.jpg",
@@ -9656,7 +10149,8 @@
         "Cannellini Beans",
         "Dill"
       ],
-      "video": "6CXgPVw_-0g"
+      "video": "6CXgPVw_-0g",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-braised-stuffed-cabbage": {
       "image": "https://www.themealdb.com/images/media/meals/z267f71764364072.jpg",
@@ -9675,7 +10169,8 @@
         "Balsamic Vinegar",
         "Clear Honey"
       ],
-      "video": "RNrZpQaj5us"
+      "video": "RNrZpQaj5us",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-cabbage-soup-shchi": {
       "image": "https://www.themealdb.com/images/media/meals/60oc3k1699009846.jpg",
@@ -9694,7 +10189,8 @@
         "Sour Cream",
         "Dill"
       ],
-      "video": "lTjlbqGc_Y8"
+      "video": "lTjlbqGc_Y8",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-chickpea-fajitas": {
       "image": "https://www.themealdb.com/images/media/meals/tvtxpq1511464705.jpg",
@@ -9715,7 +10211,8 @@
         "Corn Tortillas",
         "Coriander"
       ],
-      "video": "LGY3V7EGpT0"
+      "video": "LGY3V7EGpT0",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-chinese-tomato-egg-stir-fry": {
       "image": "https://www.themealdb.com/images/media/meals/rwvw8q1765660071.jpg",
@@ -9733,7 +10230,8 @@
         "Spring Onions",
         "Jasmine Rice"
       ],
-      "video": "Wn8ox93Qhus"
+      "video": "Wn8ox93Qhus",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-chtitha-batata-algerian-potato-stew": {
       "image": "https://www.themealdb.com/images/media/meals/q8pu1k1764114334.jpg",
@@ -9753,7 +10251,8 @@
         "Water",
         "Salt"
       ],
-      "video": "kpsZQTVVjdk"
+      "video": "kpsZQTVVjdk",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-crispy-eggplant": {
       "image": "https://www.themealdb.com/images/media/meals/c7lzrl1683208757.jpg",
@@ -9768,7 +10267,8 @@
         "Pepper",
         "Vegetable Oil"
       ],
-      "video": "4mINk5d2hto"
+      "video": "4mINk5d2hto",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-cucumber-fennel-salad": {
       "image": "https://www.themealdb.com/images/media/meals/ei21r61764365935.jpg",
@@ -9783,7 +10283,8 @@
         "White Wine Vinegar",
         "Dill"
       ],
-      "video": "gfNjne0AMb0"
+      "video": "gfNjne0AMb0",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-dal-fry": {
       "image": "https://www.themealdb.com/images/media/meals/wuxrtu1483564410.jpg",
@@ -9807,7 +10308,8 @@
         "Sugar",
         "Garam Masala"
       ],
-      "video": "J4D855Q9-jg"
+      "video": "J4D855Q9-jg",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-egg-drop-soup": {
       "image": "https://www.themealdb.com/images/media/meals/1529446137.jpg",
@@ -9825,7 +10327,8 @@
         "Water",
         "Spring Onions"
       ],
-      "video": "9XpzHm9QpZg"
+      "video": "9XpzHm9QpZg",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-eggplant-adobo": {
       "image": "https://www.themealdb.com/images/media/meals/y7h0lq1683208991.jpg",
@@ -9843,7 +10346,8 @@
         "Soy Sauce",
         "Bay Leaf"
       ],
-      "video": "pKXACYjwMns"
+      "video": "pKXACYjwMns",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-ezme": {
       "image": "https://www.themealdb.com/images/media/meals/pb6mj11763788331.jpg",
@@ -9864,7 +10368,8 @@
         "Dried Mint",
         "Extra Virgin Olive Oil"
       ],
-      "video": "Z1mX-C2fAuc"
+      "video": "Z1mX-C2fAuc",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-falafel": {
       "image": "https://www.themealdb.com/images/media/meals/u5e9qq1763795441.jpg",
@@ -9880,7 +10385,8 @@
         "Parsley",
         "Egg"
       ],
-      "video": "NZcWedPKysk"
+      "video": "NZcWedPKysk",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-falafel-pita-sandwich-with-tahini-sauce": {
       "image": "https://www.themealdb.com/images/media/meals/ae6clc1760524712.jpg",
@@ -9901,7 +10407,8 @@
         "Red Onions",
         "Harissa Spice"
       ],
-      "video": "wt8nApxP5fE"
+      "video": "wt8nApxP5fE",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-fasoliyyeh-bi-z-zayt-syrian-green-beans-with-olive-oil": {
       "image": "https://www.themealdb.com/images/media/meals/21yc5s1760524759.jpg",
@@ -9914,7 +10421,8 @@
         "Garlic",
         "Cilantro"
       ],
-      "video": "_EadiEPxQI0"
+      "video": "_EadiEPxQI0",
+      "category": "Vegan"
     },
     "dinner-vegetarian-mealdb-flamiche": {
       "image": "https://www.themealdb.com/images/media/meals/wssvvs1511785879.jpg",
@@ -9935,7 +10443,8 @@
         "Cheddar Cheese",
         "Water"
       ],
-      "video": "vT0q5c880Rg"
+      "video": "vT0q5c880Rg",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-ful-medames": {
       "image": "https://www.themealdb.com/images/media/meals/lvn2d51598732465.jpg",
@@ -9949,7 +10458,8 @@
         "Garlic Clove",
         "Cumin"
       ],
-      "video": "ixpCabILuxw"
+      "video": "ixpCabILuxw",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-gigantes-plaki": {
       "image": "https://www.themealdb.com/images/media/meals/b79r6f1585566277.jpg",
@@ -9967,7 +10477,8 @@
         "Cinnamon",
         "Chopped Parsley"
       ],
-      "video": "e-2K2iyPASA"
+      "video": "e-2K2iyPASA",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-griddled-aubergines-with-sesame-dressing": {
       "image": "https://www.themealdb.com/images/media/meals/yoj48r1763817100.jpg",
@@ -9984,7 +10495,8 @@
         "Parsley",
         "Mint"
       ],
-      "video": "332VIeW67VM"
+      "video": "332VIeW67VM",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-grilled-aubergines-with-spicy-chickpeas-walnut-sauce": {
       "image": "https://www.themealdb.com/images/media/meals/ctw3ba1763788978.jpg",
@@ -10005,7 +10517,8 @@
         "Walnuts",
         "Coriander"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-grilled-eggplant-with-coconut-milk": {
       "image": "https://www.themealdb.com/images/media/meals/bopa2i1683209167.jpg",
@@ -10019,7 +10532,8 @@
         "Red Pepper Flakes",
         "Onions"
       ],
-      "video": "ourC5IhljB4"
+      "video": "ourC5IhljB4",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-hodge-podge": {
       "image": "https://www.themealdb.com/images/media/meals/xihv0c1764447887.jpg",
@@ -10038,7 +10552,8 @@
         "Salt",
         "Black Pepper"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-jamaican-instant-pot-rice-and-beans": {
       "image": "https://www.themealdb.com/images/media/meals/11bvtm1764795135.jpg",
@@ -10058,7 +10573,8 @@
         "Kidney Beans",
         "Thyme"
       ],
-      "video": "iJm1F-TE8Sk"
+      "video": "iJm1F-TE8Sk",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-jamaican-rice-and-peas": {
       "image": "https://www.themealdb.com/images/media/meals/pkyvrn1764878267.jpg",
@@ -10076,7 +10592,8 @@
         "Thyme",
         "Scotch Bonnet"
       ],
-      "video": "swVY-6tUK5g"
+      "video": "swVY-6tUK5g",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-kafteji": {
       "image": "https://www.themealdb.com/images/media/meals/1bsv1q1560459826.jpg",
@@ -10093,7 +10610,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "-TFf-Zu-xQU"
+      "video": "-TFf-Zu-xQU",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-kidney-bean-curry": {
       "image": "https://www.themealdb.com/images/media/meals/sywrsu1511463066.jpg",
@@ -10112,7 +10630,8 @@
         "Kidney Beans",
         "Basmati Rice"
       ],
-      "video": "Tp_PMWvIKzo"
+      "video": "Tp_PMWvIKzo",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-koshari": {
       "image": "https://www.themealdb.com/images/media/meals/4er7mj1598733193.jpg",
@@ -10128,7 +10647,8 @@
         "Salt",
         "Vegetable Oil"
       ],
-      "video": "y0d2ZMZBW4Y"
+      "video": "y0d2ZMZBW4Y",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-leblebi-soup": {
       "image": "https://www.themealdb.com/images/media/meals/x2fw9e1560460636.jpg",
@@ -10146,7 +10666,8 @@
         "Pepper",
         "Lime"
       ],
-      "video": "BgRifcCwinY"
+      "video": "BgRifcCwinY",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-matar-paneer": {
       "image": "https://www.themealdb.com/images/media/meals/xxpqsy1511452222.jpg",
@@ -10166,7 +10687,8 @@
         "Coriander",
         "Naan Bread"
       ],
-      "video": "wlseYNqwLNs"
+      "video": "wlseYNqwLNs",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-molasses-baked-beans": {
       "image": "https://www.themealdb.com/images/media/meals/9tddhg1764443699.jpg",
@@ -10183,7 +10705,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "60tmFXd4uoI"
+      "video": "60tmFXd4uoI",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-moroccan-carrot-soup": {
       "image": "https://www.themealdb.com/images/media/meals/jcr46d1614763831.jpg",
@@ -10199,7 +10722,8 @@
         "Garam Masala",
         "Lemon Juice"
       ],
-      "video": "7tDWOpnIhok"
+      "video": "7tDWOpnIhok",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-mushroom-chestnut-rotolo": {
       "image": "https://www.themealdb.com/images/media/meals/ssyqwr1511451678.jpg",
@@ -10219,7 +10743,8 @@
         "Sage",
         "Truffle Oil"
       ],
-      "video": "GNN7_ZSJ5YE"
+      "video": "GNN7_ZSJ5YE",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-nordic-sm-rrebr-d-with-asparagus-and-horseradish-cream": {
       "image": "https://www.themealdb.com/images/media/meals/8a8fu01762772651.jpg",
@@ -10243,7 +10768,8 @@
         "Salt",
         "Black Pepper"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-padron-peppers": {
       "image": "https://www.themealdb.com/images/media/meals/0ljvc51763248075.jpg",
@@ -10253,7 +10779,8 @@
         "Olive Oil",
         "Padron peppers"
       ],
-      "video": "wD6NE3cMKBY"
+      "video": "wD6NE3cMKBY",
+      "category": "Vegan"
     },
     "dinner-vegetarian-mealdb-patatas-bravas": {
       "image": "https://www.themealdb.com/images/media/meals/bvg8sn1763298713.jpg",
@@ -10272,7 +10799,8 @@
         "Potatoes",
         "Olive Oil"
       ],
-      "video": "2Hup2nypG2w"
+      "video": "2Hup2nypG2w",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-pisto-con-huevos": {
       "image": "https://www.themealdb.com/images/media/meals/0nswfe1763279040.jpg",
@@ -10292,7 +10820,8 @@
         "Egg",
         "Parsley"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-pomegranate-salad": {
       "image": "https://www.themealdb.com/images/media/meals/fqpqml1764359125.jpg",
@@ -10310,7 +10839,8 @@
         "Pomegranate",
         "Feta"
       ],
-      "video": "wTqashUAid8"
+      "video": "wTqashUAid8",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-potato-salad-olivier-salad": {
       "image": "https://www.themealdb.com/images/media/meals/ebvuir1699013665.jpg",
@@ -10328,7 +10858,8 @@
         "Onions",
         "Mayonnaise"
       ],
-      "video": "RnsWwHcpKiY"
+      "video": "RnsWwHcpKiY",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-proven-al-omelette-cake": {
       "image": "https://www.themealdb.com/images/media/meals/qwtrtp1511799242.jpg",
@@ -10349,7 +10880,8 @@
         "Rocket",
         "Parmesan"
       ],
-      "video": "B7isFo2uP2k"
+      "video": "B7isFo2uP2k",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-ratatouille": {
       "image": "https://www.themealdb.com/images/media/meals/wrpwuu1511786491.jpg",
@@ -10367,7 +10899,8 @@
         "Red Wine Vinegar",
         "Sugar"
       ],
-      "video": "BFdQUgAFtGU"
+      "video": "BFdQUgAFtGU",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-red-onion-pickle": {
       "image": "https://www.themealdb.com/images/media/meals/ppodrp1762325183.jpg",
@@ -10381,7 +10914,8 @@
         "Black Pepper",
         "Bay Leaves"
       ],
-      "video": "3z2jTcsL28g"
+      "video": "3z2jTcsL28g",
+      "category": "Vegan"
     },
     "dinner-vegetarian-mealdb-ribollita": {
       "image": "https://www.themealdb.com/images/media/meals/xrrwpx1487347049.jpg",
@@ -10403,7 +10937,8 @@
         "Red Onions",
         "Parmesan"
       ],
-      "video": "BiQUYTBb6eQ"
+      "video": "BiQUYTBb6eQ",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-roast-aubergine-with-goat-s-cheese-toasted-flatbread": {
       "image": "https://www.themealdb.com/images/media/meals/iydbwy1763816111.jpg",
@@ -10422,7 +10957,8 @@
         "Goats Cheese",
         "Rocket"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-roast-fennel-and-aubergine-paella": {
       "image": "https://www.themealdb.com/images/media/meals/1520081754.jpg",
@@ -10445,7 +10981,8 @@
         "Salt",
         "Black Pepper"
       ],
-      "video": "H5SmjR-fxUs"
+      "video": "H5SmjR-fxUs",
+      "category": "Vegan"
     },
     "dinner-vegetarian-mealdb-roasted-eggplant-with-tahini-pine-nuts-and-lentils": {
       "image": "https://www.themealdb.com/images/media/meals/ysqrus1487425681.jpg",
@@ -10468,7 +11005,8 @@
         "Pine nuts",
         "Parsley"
       ],
-      "video": "HkywCtna9t0"
+      "video": "HkywCtna9t0",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-sauerkraut-pierogi": {
       "image": "https://www.themealdb.com/images/media/meals/ckbx1h1764123606.jpg",
@@ -10488,7 +11026,8 @@
         "Butter",
         "Sour Cream"
       ],
-      "video": "eVWBJt2jaPU"
+      "video": "eVWBJt2jaPU",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-sauerkraut-pierogii": {
       "image": "https://www.themealdb.com/images/media/meals/gqlxgc1764368767.jpg",
@@ -10508,24 +11047,8 @@
         "Butter",
         "Sour Cream"
       ],
-      "video": "eVWBJt2jaPU"
-    },
-    "dinner-vegetarian-mealdb-shakshuka": {
-      "image": "https://www.themealdb.com/images/media/meals/g373701551450225.jpg",
-      "mealdb_id": "52963",
-      "source": "themealdb",
-      "ingredients": [
-        "Olive Oil",
-        "Red Onions",
-        "Red Chilli",
-        "Garlic",
-        "Coriander",
-        "Cherry Tomatoes",
-        "Caster Sugar",
-        "Eggs",
-        "Feta"
-      ],
-      "video": "C-3_jYrfdBU"
+      "video": "eVWBJt2jaPU",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-sichuan-eggplant": {
       "image": "https://www.themealdb.com/images/media/meals/1oz4nb1765687990.jpg",
@@ -10546,7 +11069,8 @@
         "Scallions",
         "Cilantro"
       ],
-      "video": "j54Af9gBmzo"
+      "video": "j54Af9gBmzo",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-sichuan-style-stir-fried-chinese-long-beans": {
       "image": "https://www.themealdb.com/images/media/meals/i0610h1765659464.jpg",
@@ -10562,7 +11086,8 @@
         "Sesame Seed Oil",
         "Soy Sauce"
       ],
-      "video": "7mzLphZJ3xc"
+      "video": "7mzLphZJ3xc",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-silken-tofu-with-sesame-soy-sauce": {
       "image": "https://www.themealdb.com/images/media/meals/j9nray1765657692.jpg",
@@ -10575,7 +11100,8 @@
         "Scallions",
         "Sesame Seed"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-smoky-lentil-chili-with-squash": {
       "image": "https://www.themealdb.com/images/media/meals/uwxqwy1483389553.jpg",
@@ -10602,7 +11128,8 @@
         "Cashews",
         "Apple Cider Vinegar"
       ],
-      "video": "pKmqawK2Tqs"
+      "video": "pKmqawK2Tqs",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-spanish-tortilla": {
       "image": "https://www.themealdb.com/images/media/meals/quuxsx1511476154.jpg",
@@ -10620,7 +11147,8 @@
         "Vine Tomatoes",
         "Olive Oil"
       ],
-      "video": "JceGMNG7rpU"
+      "video": "JceGMNG7rpU",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-spiced-tortilla": {
       "image": "https://www.themealdb.com/images/media/meals/7b862e1763194846.jpg",
@@ -10636,7 +11164,8 @@
         "Coriander",
         "Egg"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-spicy-arrabiata-penne": {
       "image": "https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg",
@@ -10652,7 +11181,8 @@
         "basil",
         "Parmigiano-Reggiano"
       ],
-      "video": "1IszT_guI08"
+      "video": "1IszT_guI08",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-spicy-north-african-potato-salad": {
       "image": "https://www.themealdb.com/images/media/meals/urtwux1486983078.jpg",
@@ -10671,7 +11201,8 @@
         "Salt",
         "Pepper"
       ],
-      "video": "zxBzwJvTK4g"
+      "video": "zxBzwJvTK4g",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-spinach-ricotta-cannelloni": {
       "image": "https://www.themealdb.com/images/media/meals/wspuvp1511303478.jpg",
@@ -10694,7 +11225,8 @@
         "Nutmeg",
         "Cannellini Beans"
       ],
-      "video": "rYGaEJjyLQA"
+      "video": "rYGaEJjyLQA",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-squash-linguine": {
       "image": "https://www.themealdb.com/images/media/meals/wxswxy1511452625.jpg",
@@ -10707,7 +11239,8 @@
         "Linguine Pasta",
         "Sage"
       ],
-      "video": "xHZ-PoGwTLQ"
+      "video": "xHZ-PoGwTLQ",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-stovetop-eggplant-with-harissa-chickpeas-and-cumin-yogu": {
       "image": "https://www.themealdb.com/images/media/meals/yqwtvu1487426027.jpg",
@@ -10723,7 +11256,8 @@
         "Ground cumin",
         "Parsley"
       ],
-      "video": "uYB-1xJp4lg"
+      "video": "uYB-1xJp4lg",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-stuffed-bell-peppers-with-quinoa-and-black-beans": {
       "image": "https://www.themealdb.com/images/media/meals/b66myb1683207208.jpg",
@@ -10746,7 +11280,8 @@
         "Shredded Mexican Cheese",
         "Cilantro"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-sukuma-wiki": {
       "image": "https://www.themealdb.com/images/media/meals/60o82j1762341177.jpg",
@@ -10759,7 +11294,8 @@
         "Salt",
         "Double Cream"
       ],
-      "video": "02hHtPDAxOs"
+      "video": "02hHtPDAxOs",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-summer-pistou": {
       "image": "https://www.themealdb.com/images/media/meals/rqtxvr1511792990.jpg",
@@ -10777,7 +11313,8 @@
         "Basil",
         "Parmesan"
       ],
-      "video": "fyeqZJKEXp0"
+      "video": "fyeqZJKEXp0",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-sweet-potato-salad": {
       "image": "https://www.themealdb.com/images/media/meals/z458v91763817681.jpg",
@@ -10793,7 +11330,8 @@
         "Extra Virgin Olive Oil",
         "Honey"
       ],
-      "video": "RkiKSO0IuVQ"
+      "video": "RkiKSO0IuVQ",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-tahini-lentils": {
       "image": "https://www.themealdb.com/images/media/meals/vpxyqt1511464175.jpg",
@@ -10811,7 +11349,8 @@
         "Kale",
         "Lentils"
       ],
-      "video": "8kRlmz8pW0I"
+      "video": "8kRlmz8pW0I",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-tamiya": {
       "image": "https://www.themealdb.com/images/media/meals/n3xxd91598732796.jpg",
@@ -10828,7 +11367,8 @@
         "Flour",
         "Vegetable Oil"
       ],
-      "video": "mulqW-J3Yy4"
+      "video": "mulqW-J3Yy4",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-tangy-cabbage-slaw": {
       "image": "https://www.themealdb.com/images/media/meals/e2g2r21764367568.jpg",
@@ -10846,7 +11386,8 @@
         "Onion",
         "Celery"
       ],
-      "video": "oVuAky9HTlM"
+      "video": "oVuAky9HTlM",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-tangy-carrot-cabbage-onion-salad": {
       "image": "https://www.themealdb.com/images/media/meals/dbazbg1763779999.jpg",
@@ -10864,7 +11405,8 @@
         "Red Chilli",
         "Brown Sugar"
       ],
-      "video": "-BJWMkJMIns"
+      "video": "-BJWMkJMIns",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-thai-coconut-veg-broth": {
       "image": "https://www.themealdb.com/images/media/meals/4k8nzy1763583384.jpg",
@@ -10885,7 +11427,8 @@
         "Spring Onions",
         "Coriander"
       ],
-      "video": "1OeM2sdLOPk"
+      "video": "1OeM2sdLOPk",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-thai-pumpkin-soup": {
       "image": "https://www.themealdb.com/images/media/meals/1brbso1763585098.jpg",
@@ -10904,7 +11447,8 @@
         "Sugar",
         "Red Chilli"
       ],
-      "video": "X3BxTRAhgTc"
+      "video": "X3BxTRAhgTc",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-thai-rice-noodle-salad": {
       "image": "https://www.themealdb.com/images/media/meals/6g3rso1763486069.jpg",
@@ -10927,7 +11471,8 @@
         "Sirloin steak",
         "Red Chilli"
       ],
-      "video": null
+      "video": null,
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-tofu-greens-cashew-stir-fry": {
       "image": "https://www.themealdb.com/images/media/meals/minfsc1763766806.jpg",
@@ -10946,7 +11491,8 @@
         "Soy Sauce",
         "Cashew Nuts"
       ],
-      "video": "l8wuWeNy3J4"
+      "video": "l8wuWeNy3J4",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-tortang-talong": {
       "image": "https://www.themealdb.com/images/media/meals/va668f1683209318.jpg",
@@ -10958,7 +11504,8 @@
         "Salt",
         "Olive Oil"
       ],
-      "video": "eLl8ekOu1MM"
+      "video": "eLl8ekOu1MM",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-vegan-banh-mi": {
       "image": "https://www.themealdb.com/images/media/meals/sonirb1763782831.jpg",
@@ -10975,7 +11522,8 @@
         "Mint",
         "Hotsauce"
       ],
-      "video": "i0_C3eRTbgg"
+      "video": "i0_C3eRTbgg",
+      "category": "Vegan"
     },
     "dinner-vegetarian-mealdb-vegan-chocolate-cake": {
       "image": "https://www.themealdb.com/images/media/meals/qxutws1486978099.jpg",
@@ -10991,7 +11539,8 @@
         "vanilla",
         "water"
       ],
-      "video": "C3pAgB7pync"
+      "video": "C3pAgB7pync",
+      "category": "Vegan"
     },
     "dinner-vegetarian-mealdb-vegan-lasagna": {
       "image": "https://www.themealdb.com/images/media/meals/rvxxuy1468312893.jpg",
@@ -11011,7 +11560,8 @@
         "mustard",
         "vinegar"
       ],
-      "video": "VU8cXvlGbvc"
+      "video": "VU8cXvlGbvc",
+      "category": "Vegan"
     },
     "dinner-vegetarian-mealdb-vegetarian-casserole": {
       "image": "https://www.themealdb.com/images/media/meals/vptwyt1511450962.jpg",
@@ -11034,7 +11584,8 @@
         "Thyme",
         "Lentils"
       ],
-      "video": "oHmKE9mWtWM"
+      "video": "oHmKE9mWtWM",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-vegetarian-chilli": {
       "image": "https://www.themealdb.com/images/media/meals/wqurxy1511453156.jpg",
@@ -11046,7 +11597,8 @@
         "Chopped Tomatoes",
         "Mixed Grain"
       ],
-      "video": "D0bFRVH_EqU"
+      "video": "D0bFRVH_EqU",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-vegetarian-shakshuka": {
       "image": "https://www.themealdb.com/images/media/meals/eo0yfb1763600916.jpg",
@@ -11065,7 +11617,8 @@
         "Chilli Flakes",
         "Toast"
       ],
-      "video": "ZNEos6ybryg"
+      "video": "ZNEos6ybryg",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-vietnamese-veg-parcels": {
       "image": "https://www.themealdb.com/images/media/meals/f698g91763768731.jpg",
@@ -11086,7 +11639,8 @@
         "Lime",
         "Red Chilli"
       ],
-      "video": "k3ciVdNBuK0"
+      "video": "k3ciVdNBuK0",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-vietnamese-style-veggie-hotpot": {
       "image": "https://www.themealdb.com/images/media/meals/4uje7l1763762276.jpg",
@@ -11105,7 +11659,8 @@
         "Coriander Leaves",
         "Jasmine Rice"
       ],
-      "video": "OR6jC9gw_Hw"
+      "video": "OR6jC9gw_Hw",
+      "category": "Vegetarian"
     },
     "dinner-vegetarian-mealdb-yaki-udon": {
       "image": "https://www.themealdb.com/images/media/meals/wrustq1511475474.jpg",
@@ -11123,7 +11678,8 @@
         "Caster Sugar",
         "Worcestershire Sauce"
       ],
-      "video": "5Iy0MCowSvA"
+      "video": "5Iy0MCowSvA",
+      "category": "Vegetarian"
     }
   }
 }
