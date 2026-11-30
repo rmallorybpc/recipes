@@ -1728,3 +1728,19 @@ body.reels-open .pickerPanel {
     overflow-wrap: anywhere;
   }
 }
+
+/* ---------- Show more ---------- */
+
+.showMoreButton {
+  display: block;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  border-radius: 999px;
+  border: 1px solid #e0cfbf;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
