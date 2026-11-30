@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-06-10T20:36:58.127Z",
-  "total_ingredients": 2132,
+  "generated_at": "2026-11-30T17:35:15.570Z",
+  "total_ingredients": 2209,
   "entries": [
     {
       "ingredient": "- chicken breasts",
@@ -90,13 +90,20 @@
     {
       "ingredient": "all-purpose flour",
       "recipe_ids": [
+        "breakfast-baked-casserole-big-daddy-biscuits",
         "breakfast-baked-casserole-pineapple-zucchini-muffin",
+        "dinner-baked-casserole-homemade-pizza",
         "dinner-baked-casserole-suggested-eggplant-parmesan",
         "dinner-meat-chicken-parm",
+        "dinner-meat-fried-chicken",
+        "dinner-meat-round-steak-stroganoff",
+        "dinner-meat-stew",
         "dinner-meat-suggested-japanese-chicken-katsu",
         "dinner-rice-or-pasta-hamburger-stroganoff",
+        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-soup-or-stew-cheddar-broccoli-soup",
-        "dinner-soup-or-stew-chicken-wild-rice-soup"
+        "dinner-soup-or-stew-chicken-wild-rice-soup",
+        "dinner-soup-or-stew-suggested-clam-chowder"
       ]
     },
     {
@@ -119,7 +126,6 @@
         "dinner-baked-casserole-mealdb-yemeni-lahsa-elite-shakshuka",
         "dinner-bowls-mealdb-mutabbaq",
         "dinner-bowls-mealdb-syrian-rice-with-meat",
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-braised-beef-chilli",
         "dinner-meat-mealdb-brown-stew-chicken",
         "dinner-meat-mealdb-jamaican-beef-patties",
@@ -214,8 +220,7 @@
       "ingredient": "apples",
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-apple-cake",
-        "dinner-meat-mealdb-skillet-apple-pork-chops-with-roasted-sweet-potatoes-zucchini",
-        "dinner-meat-pork-chops"
+        "dinner-meat-mealdb-skillet-apple-pork-chops-with-roasted-sweet-potatoes-zucchini"
       ]
     },
     {
@@ -262,6 +267,12 @@
       ]
     },
     {
+      "ingredient": "asparagus trimmed",
+      "recipe_ids": [
+        "dinner-seafood-suggested-baked-salmon-with-asparagus"
+      ]
+    },
+    {
       "ingredient": "aubergine",
       "recipe_ids": [
         "dinner-meat-mealdb-imam-bayildi-with-bbq-lamb-tzatziki",
@@ -278,7 +289,6 @@
         "dinner-baked-casserole-mealdb-chocolate-avocado-mousse",
         "dinner-bowls-salmon-veggie-bowls",
         "dinner-bowls-suggested-teriyaki-salmon-bowls",
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos",
         "dinner-seafood-mealdb-salmon-avocado-salad",
         "dinner-vegetarian-mealdb-chickpea-fajitas",
@@ -288,6 +298,7 @@
     {
       "ingredient": "avocado slices",
       "recipe_ids": [
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw"
       ]
     },
@@ -348,8 +359,6 @@
         "dinner-meat-mealdb-chivito-sandwich",
         "dinner-meat-mealdb-coddled-pork-with-cider",
         "dinner-meat-mealdb-potato-gratin-with-chicken",
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-vegetarian-mealdb-molasses-baked-beans"
       ]
     },
@@ -380,8 +389,7 @@
     {
       "ingredient": "bag vermicelli rice noodles",
       "recipe_ids": [
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -396,8 +404,10 @@
     {
       "ingredient": "baking powder",
       "recipe_ids": [
+        "breakfast-baked-casserole-big-daddy-biscuits",
         "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins",
         "breakfast-baked-casserole-pineapple-zucchini-muffin",
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-apam-balik",
         "dinner-baked-casserole-mealdb-beetroot-pancakes",
         "dinner-baked-casserole-mealdb-bleskiver",
@@ -429,6 +439,7 @@
         "dinner-bowls-mealdb-jamaican-festival-sweet-dumpling",
         "dinner-bowls-mealdb-jamaican-fried-dumplings",
         "dinner-bowls-mealdb-shawarma-bread",
+        "dinner-meat-chicken-wings",
         "dinner-meat-mealdb-beef-dumpling-stew",
         "dinner-meat-mealdb-cevapi-sausages",
         "dinner-meat-mealdb-torta-de-fiambre",
@@ -483,9 +494,14 @@
     {
       "ingredient": "basil",
       "recipe_ids": [
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-bigos-hunters-stew",
         "dinner-meat-mealdb-kentucky-fried-chicken"
+      ]
+    },
+    {
+      "ingredient": "basil and cilantro for garnish",
+      "recipe_ids": [
+        "dinner-bowls-suggested-thai-green-curry"
       ]
     },
     {
@@ -493,6 +509,8 @@
       "recipe_ids": [
         "dinner-baked-casserole-suggested-eggplant-parmesan",
         "dinner-meat-chicken-parm",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-penne-lasagne",
         "dinner-rice-or-pasta-tortellini-with-pesto-and-shrimp-and-spinach",
         "dinner-rice-or-pasta-zucchini-and-squash-lasagne"
@@ -545,6 +563,7 @@
       "ingredient": "basmati rice or naan",
       "recipe_ids": [
         "dinner-bowls-suggested-vegetable-curry",
+        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-suggested-saag-paneer"
       ]
     },
@@ -583,9 +602,6 @@
         "dinner-seafood-mealdb-portuguese-fish-stew-caldeirada-de-peixe",
         "dinner-seafood-mealdb-sledz-w-oleju-polish-herrings",
         "dinner-soup-or-stew-chicken-wild-rice-soup",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
-        "dinner-soup-or-stew-suggested-clam-chowder",
-        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-cabbage-soup-shchi",
         "dinner-vegetarian-mealdb-dal-fry",
         "dinner-vegetarian-mealdb-eggplant-adobo"
@@ -611,9 +627,11 @@
         "dinner-meat-mealdb-spiced-smoky-barbecued-chicken",
         "dinner-meat-mealdb-vegetable-shepherds-pie",
         "dinner-meat-mealdb-venezuelan-coconut-chicken",
+        "dinner-meat-stew",
         "dinner-rice-or-pasta-mealdb-venetian-duck-ragu",
         "dinner-seafood-mealdb-kedgeree",
         "dinner-seafood-mealdb-pan-fried-hake-white-bean-chorizo-broth",
+        "dinner-soup-or-stew-suggested-clam-chowder",
         "dinner-vegetarian-mealdb-red-onion-pickle",
         "dinner-vegetarian-mealdb-roasted-eggplant-with-tahini-pine-nuts-and-lentils"
       ]
@@ -628,7 +646,14 @@
       "ingredient": "bean sprouts",
       "recipe_ids": [
         "dinner-meat-mealdb-beef-lo-mein",
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-shrimp-chow-fun"
+      ]
+    },
+    {
+      "ingredient": "bean sprouts basil lime jalape o and hoisin sauce",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-vietnamese-pho"
       ]
     },
     {
@@ -702,6 +727,12 @@
       ]
     },
     {
+      "ingredient": "beef bouillon cubes",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-spaghetti"
+      ]
+    },
+    {
       "ingredient": "beef brisket",
       "recipe_ids": [
         "dinner-meat-mealdb-beef-brisket-pot-roast",
@@ -715,7 +746,16 @@
       "ingredient": "beef broth",
       "recipe_ids": [
         "dinner-meat-braised-short-ribs",
-        "dinner-meat-chili"
+        "dinner-meat-chili",
+        "dinner-meat-round-steak-stroganoff",
+        "dinner-meat-stew",
+        "dinner-soup-or-stew-suggested-vietnamese-pho"
+      ]
+    },
+    {
+      "ingredient": "beef chuck cut into -inch cubes",
+      "recipe_ids": [
+        "dinner-meat-stew"
       ]
     },
     {
@@ -737,9 +777,21 @@
       ]
     },
     {
+      "ingredient": "beef or chicken broth",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice"
+      ]
+    },
+    {
       "ingredient": "beef shin",
       "recipe_ids": [
         "dinner-meat-mealdb-borsch"
+      ]
+    },
+    {
+      "ingredient": "beef sirloin or brisket thinly",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-vietnamese-pho"
       ]
     },
     {
@@ -768,10 +820,7 @@
         "dinner-meat-mealdb-steak-and-kidney-pie",
         "dinner-meat-mealdb-steak-diane",
         "dinner-meat-mealdb-venezuelan-sancocho",
-        "dinner-meat-mealdb-venezuelan-shredded-beef",
-        "dinner-meat-round-steak-stroganoff",
-        "dinner-meat-stew",
-        "dinner-soup-or-stew-suggested-vietnamese-pho"
+        "dinner-meat-mealdb-venezuelan-shredded-beef"
       ]
     },
     {
@@ -812,7 +861,6 @@
     {
       "ingredient": "bicarbonate of soda",
       "recipe_ids": [
-        "breakfast-baked-casserole-big-daddy-biscuits",
         "dinner-baked-casserole-mealdb-anzac-biscuits",
         "dinner-baked-casserole-mealdb-carrot-cake",
         "dinner-baked-casserole-mealdb-sticky-toffee-pudding",
@@ -855,6 +903,7 @@
         "dinner-bowls-mealdb-syrian-rice-with-meat",
         "dinner-bowls-mealdb-zemiakov-placky",
         "dinner-meat-bbq-in-crockpot",
+        "dinner-meat-chicken-wings",
         "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-beef-and-broccoli-stir-fry",
         "dinner-meat-mealdb-beef-mechado",
@@ -874,6 +923,7 @@
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf",
         "dinner-rice-or-pasta-mealdb-fettuccine-alfredo",
         "dinner-rice-or-pasta-mealdb-grilled-mac-and-cheese-sandwich",
+        "dinner-rice-or-pasta-spaghetti",
         "dinner-seafood-mealdb-salt-pepper-squid",
         "dinner-vegetarian-mealdb-chtitha-batata-algerian-potato-stew",
         "dinner-vegetarian-mealdb-hodge-podge",
@@ -915,7 +965,6 @@
     {
       "ingredient": "boiled rice",
       "recipe_ids": [
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-thai-green-curry"
       ]
     },
@@ -944,6 +993,12 @@
       "ingredient": "bone-in beef short ribs",
       "recipe_ids": [
         "dinner-meat-braised-short-ribs"
+      ]
+    },
+    {
+      "ingredient": "bone-in pork chops",
+      "recipe_ids": [
+        "dinner-meat-pork-chops"
       ]
     },
     {
@@ -1007,6 +1062,12 @@
       ]
     },
     {
+      "ingredient": "boneless skinless chicken breasts thinly",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai"
+      ]
+    },
+    {
       "ingredient": "boneless skinless chicken thighs",
       "recipe_ids": [
         "dinner-bowls-chipotle-bowls"
@@ -1016,6 +1077,12 @@
       "ingredient": "boneless skinless chicken thighs cubed",
       "recipe_ids": [
         "dinner-meat-suggested-butter-chicken"
+      ]
+    },
+    {
+      "ingredient": "boneless skinless chicken thighs or tofu cubed",
+      "recipe_ids": [
+        "dinner-bowls-suggested-thai-green-curry"
       ]
     },
     {
@@ -1092,8 +1159,15 @@
       "recipe_ids": [
         "dinner-meat-mealdb-fa-rky",
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf",
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-vegetarian-mealdb-crispy-eggplant",
         "dinner-vegetarian-mealdb-mushroom-chestnut-rotolo"
+      ]
+    },
+    {
+      "ingredient": "breadcrumbs and butter for topping",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-homemade-mac-n-cheese"
       ]
     },
     {
@@ -1160,9 +1234,9 @@
         "dinner-baked-casserole-mealdb-pouding-chomeur",
         "dinner-baked-casserole-mealdb-sugar-pie",
         "dinner-bowls-suggested-korean-beef-bulgogi-bowls",
+        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-bbq-in-crockpot",
         "dinner-meat-beef-and-broccoli",
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-kentucky-fried-chicken",
         "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles",
         "dinner-meat-mealdb-panang-chicken-curry-kaeng-panang-gai",
@@ -1171,7 +1245,7 @@
         "dinner-meat-mealdb-teriyaki-chicken-casserole",
         "dinner-meat-mealdb-thai-pork-peanut-curry",
         "dinner-meat-mealdb-vietnamese-lamb-shanks-with-sweet-potatoes",
-        "dinner-meat-stew",
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-rice-or-pasta-suggested-dan-dan-noodles",
         "dinner-seafood-mealdb-prawn-noodle-salad-with-crispy-shallots",
         "dinner-vegetarian-mealdb-molasses-baked-beans",
@@ -1365,13 +1439,26 @@
         "dinner-soup-or-stew-chicken-tortilla-soup",
         "dinner-soup-or-stew-chicken-tortilla-soup-in-crock-pot",
         "dinner-soup-or-stew-suggested-butternut-squash-soup",
+        "dinner-soup-or-stew-suggested-clam-chowder",
         "dinner-vegetarian-mealdb-hodge-podge"
+      ]
+    },
+    {
+      "ingredient": "butter cubed and cold",
+      "recipe_ids": [
+        "breakfast-baked-casserole-big-daddy-biscuits"
       ]
     },
     {
       "ingredient": "butter melted",
       "recipe_ids": [
         "dinner-baked-casserole-suggested-spanakopita"
+      ]
+    },
+    {
+      "ingredient": "butter or coconut oil for cooking",
+      "recipe_ids": [
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes"
       ]
     },
     {
@@ -1387,9 +1474,16 @@
       ]
     },
     {
+      "ingredient": "butter softened",
+      "recipe_ids": [
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+      ]
+    },
+    {
       "ingredient": "buttermilk",
       "recipe_ids": [
-        "dinner-baked-casserole-mealdb-bleskiver"
+        "dinner-baked-casserole-mealdb-bleskiver",
+        "dinner-meat-fried-chicken"
       ]
     },
     {
@@ -1423,7 +1517,6 @@
     {
       "ingredient": "cajun",
       "recipe_ids": [
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos"
       ]
     },
@@ -1437,6 +1530,8 @@
       "ingredient": "can black beans",
       "recipe_ids": [
         "dinner-meat-mealdb-arepa-pabell-n",
+        "dinner-soup-or-stew-chicken-tortilla-soup",
+        "dinner-soup-or-stew-chicken-tortilla-soup-in-crock-pot",
         "dinner-vegetarian-mealdb-stuffed-bell-peppers-with-quinoa-and-black-beans"
       ]
     },
@@ -1495,7 +1590,11 @@
         "dinner-bowls-suggested-vegetable-curry",
         "dinner-handheld-suggested-sausage-and-peppers",
         "dinner-meat-suggested-butter-chicken",
-        "dinner-rice-or-pasta-penne-lasagne"
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
+        "dinner-rice-or-pasta-penne-lasagne",
+        "dinner-vegetarian-mealdb-shakshuka",
+        "dinner-vegetarian-suggested-shakshuka"
       ]
     },
     {
@@ -1547,12 +1646,15 @@
       "recipe_ids": [
         "dinner-bowls-mealdb-venezuelan-turnovers",
         "dinner-meat-chili",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-penne-lasagne"
       ]
     },
     {
       "ingredient": "can tomatoes",
       "recipe_ids": [
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-rice-or-pasta-suggested-one-pot-chicken-and-rice",
         "dinner-soup-or-stew-suggested-black-bean-soup",
         "dinner-vegetarian-mealdb-smoky-lentil-chili-with-squash",
@@ -1589,8 +1691,7 @@
       "ingredient": "canola oil",
       "recipe_ids": [
         "dinner-meat-mealdb-chicken-fried-rice",
-        "dinner-meat-mealdb-classic-tourti-re",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables"
+        "dinner-meat-mealdb-classic-tourti-re"
       ]
     },
     {
@@ -1620,6 +1721,18 @@
       "ingredient": "cans chickpeas drained",
       "recipe_ids": [
         "dinner-bowls-suggested-vegetable-curry"
+      ]
+    },
+    {
+      "ingredient": "cans clams juice reserved",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-clam-chowder"
+      ]
+    },
+    {
+      "ingredient": "cans coconut milk",
+      "recipe_ids": [
+        "dinner-bowls-suggested-thai-green-curry"
       ]
     },
     {
@@ -1663,6 +1776,12 @@
       "ingredient": "cans white beans drained",
       "recipe_ids": [
         "breakfast-meat-white-chicken-chili"
+      ]
+    },
+    {
+      "ingredient": "cans whole peeled tomatoes",
+      "recipe_ids": [
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
       ]
     },
     {
@@ -1777,6 +1896,12 @@
       ]
     },
     {
+      "ingredient": "carrots cut into -inch pieces",
+      "recipe_ids": [
+        "dinner-meat-stew"
+      ]
+    },
+    {
       "ingredient": "carrots shredded",
       "recipe_ids": [
         "dinner-soup-or-stew-cheddar-broccoli-soup"
@@ -1828,8 +1953,8 @@
       "recipe_ids": [
         "dinner-bowls-suggested-chicken-tikka-masala",
         "dinner-bowls-suggested-vegetable-curry",
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-meat-chili",
+        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-ayam-percik",
         "dinner-meat-mealdb-chick-fil-a-sandwich",
         "dinner-meat-mealdb-chicken-shawarma-with-homemade-garlic-herb-yoghurt-sauce",
@@ -1839,16 +1964,18 @@
         "dinner-meat-mealdb-tajine-de-poulet-aux-carottes-et-patates-douces-chicken-and-s",
         "dinner-meat-suggested-butter-chicken",
         "dinner-meat-suggested-lamb-kofta-with-tzatziki",
+        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-rice-or-pasta-mealdb-grilled-mac-and-cheese-sandwich",
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos",
         "dinner-seafood-mealdb-gambas-al-ajillo",
         "dinner-seafood-mealdb-pad-thai",
         "dinner-soup-or-stew-cheddar-broccoli-soup",
         "dinner-soup-or-stew-suggested-butternut-squash-soup",
         "dinner-vegetarian-mealdb-chtitha-batata-algerian-potato-stew",
+        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-mealdb-tamiya",
-        "dinner-vegetarian-mealdb-vegetarian-shakshuka"
+        "dinner-vegetarian-mealdb-vegetarian-shakshuka",
+        "dinner-vegetarian-suggested-shakshuka"
       ]
     },
     {
@@ -1881,10 +2008,15 @@
     {
       "ingredient": "celery salt",
       "recipe_ids": [
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-chick-fil-a-sandwich",
         "dinner-meat-mealdb-kentucky-fried-chicken",
         "dinner-vegetarian-mealdb-tangy-cabbage-slaw"
+      ]
+    },
+    {
+      "ingredient": "celery sticks and blue cheese or ranch dressing",
+      "recipe_ids": [
+        "dinner-meat-chicken-wings"
       ]
     },
     {
@@ -1900,8 +2032,7 @@
     {
       "ingredient": "cheddar cheese",
       "recipe_ids": [
-        "dinner-meat-mealdb-chicken-fajita-mac-and-cheese",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese"
+        "dinner-meat-mealdb-chicken-fajita-mac-and-cheese"
       ]
     },
     {
@@ -1931,7 +2062,8 @@
       "ingredient": "cherry tomatoes halved",
       "recipe_ids": [
         "dinner-rice-or-pasta-suggested-caprese-pasta",
-        "dinner-seafood-suggested-mediterranean-baked-cod"
+        "dinner-seafood-suggested-mediterranean-baked-cod",
+        "lunch-bowls-suggested-greek-salad-with-chicken"
       ]
     },
     {
@@ -1963,7 +2095,6 @@
         "dinner-meat-mealdb-general-tsos-chicken",
         "dinner-meat-mealdb-honey-balsamic-chicken-with-crispy-broccoli-potatoes",
         "dinner-meat-mealdb-rappie-pie",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-vegetarian-mealdb-vietnamese-veg-parcels"
       ]
     },
@@ -1986,6 +2117,7 @@
       "ingredient": "chicken broth",
       "recipe_ids": [
         "dinner-meat-bbq-in-crockpot",
+        "dinner-meat-pork-chops",
         "dinner-rice-or-pasta-suggested-one-pot-chicken-and-rice",
         "dinner-rice-or-pasta-tortellini-with-sausage-spinach-mushrooms-lemon",
         "dinner-soup-or-stew-chicken-wild-rice-soup",
@@ -2011,9 +2143,16 @@
       "ingredient": "chicken or vegetable broth",
       "recipe_ids": [
         "dinner-soup-or-stew-cheddar-broccoli-soup",
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
         "dinner-soup-or-stew-suggested-black-bean-soup",
         "dinner-soup-or-stew-suggested-butternut-squash-soup",
         "lunch-soup-or-stew-suggested-lentil-soup"
+      ]
+    },
+    {
+      "ingredient": "chicken pieces",
+      "recipe_ids": [
+        "dinner-meat-fried-chicken"
       ]
     },
     {
@@ -2049,8 +2188,6 @@
         "dinner-meat-mealdb-stuffed-lamb-tomatoes",
         "dinner-meat-mealdb-tajine-de-poulet-aux-carottes-et-patates-douces-chicken-and-s",
         "dinner-meat-mealdb-tom-kha-gai",
-        "dinner-meat-pork-chops",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-seafood-mealdb-pan-fried-hake-white-bean-chorizo-broth",
         "dinner-seafood-mealdb-salmon-noodle-soup",
         "dinner-seafood-mealdb-shrimp-with-snow-peas",
@@ -2088,15 +2225,19 @@
         "dinner-meat-mealdb-spanish-chicken",
         "dinner-meat-mealdb-spiced-smoky-barbecued-chicken",
         "dinner-meat-mealdb-sweet-and-sour-chicken",
-        "dinner-meat-mealdb-tajine-de-poulet-aux-carottes-et-patates-douces-chicken-and-s",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables"
+        "dinner-meat-mealdb-tajine-de-poulet-aux-carottes-et-patates-douces-chicken-and-s"
       ]
     },
     {
       "ingredient": "chicken wings",
       "recipe_ids": [
-        "dinner-meat-chicken-wings",
         "dinner-meat-mealdb-chicken-wings-with-cumin-lemon-garlic"
+      ]
+    },
+    {
+      "ingredient": "chicken wings split at joints tips discarded",
+      "recipe_ids": [
+        "dinner-meat-chicken-wings"
       ]
     },
     {
@@ -2118,20 +2259,22 @@
         "dinner-baked-casserole-suggested-black-bean-enchiladas",
         "dinner-bowls-chipotle-bowls",
         "dinner-bowls-mealdb-chakchouka",
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-bbq-in-crockpot",
         "dinner-meat-camper-chicken-enchiladas",
         "dinner-meat-chili",
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-chilli-ginger-lamb-chops",
         "dinner-meat-mealdb-kentucky-fried-chicken",
         "dinner-meat-tacos",
         "dinner-soup-or-stew-chicken-tortilla-soup",
         "dinner-soup-or-stew-chicken-tortilla-soup-in-crock-pot",
         "dinner-soup-or-stew-suggested-black-bean-soup",
+        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-mealdb-smoky-lentil-chili-with-squash",
         "dinner-vegetarian-suggested-aloo-gobi",
         "dinner-vegetarian-suggested-saag-paneer",
+        "dinner-vegetarian-suggested-shakshuka",
         "lunch-handheld-suggested-black-bean-tacos"
       ]
     },
@@ -2192,7 +2335,6 @@
       "ingredient": "chinese five spice powder",
       "recipe_ids": [
         "dinner-meat-mealdb-chicken-fried-rice",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-seafood-mealdb-quick-salt-pepper-squid"
       ]
     },
@@ -2243,6 +2385,12 @@
       ]
     },
     {
+      "ingredient": "chives or dill",
+      "recipe_ids": [
+        "lunch-handheld-suggested-egg-salad-sandwich"
+      ]
+    },
+    {
       "ingredient": "chocolate chips",
       "recipe_ids": [
         "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins",
@@ -2288,13 +2436,15 @@
     {
       "ingredient": "cilantro",
       "recipe_ids": [
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-mealdb-venezuelan-sancocho",
         "dinner-soup-or-stew-chicken-tortilla-soup",
         "dinner-soup-or-stew-chicken-tortilla-soup-in-crock-pot",
         "dinner-vegetarian-mealdb-fasoliyyeh-bi-z-zayt-syrian-green-beans-with-olive-oil",
         "dinner-vegetarian-mealdb-stuffed-bell-peppers-with-quinoa-and-black-beans",
-        "lunch-bowls-bang-bang-chicken-salad-with-crispy-rice"
+        "lunch-bowls-bang-bang-chicken-salad-with-crispy-rice",
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -2309,6 +2459,7 @@
         "dinner-bowls-suggested-chicken-tikka-masala",
         "dinner-bowls-suggested-vegetable-curry",
         "dinner-meat-suggested-butter-chicken",
+        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-suggested-aloo-gobi"
       ]
     },
@@ -2327,6 +2478,7 @@
     {
       "ingredient": "cinnamon",
       "recipe_ids": [
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-bread-and-butter-pudding",
         "dinner-baked-casserole-mealdb-budino-di-ricotta",
         "dinner-baked-casserole-mealdb-carrot-cake",
@@ -2366,7 +2518,12 @@
         "dinner-meat-mealdb-lamb-rogan-josh",
         "dinner-meat-mealdb-massaman-beef-curry",
         "dinner-meat-mealdb-pollo-en-pepitoria",
-        "dinner-seafood-mealdb-recheado-masala-fish",
+        "dinner-seafood-mealdb-recheado-masala-fish"
+      ]
+    },
+    {
+      "ingredient": "cinnamon sticks",
+      "recipe_ids": [
         "dinner-soup-or-stew-suggested-vietnamese-pho"
       ]
     },
@@ -2387,7 +2544,6 @@
       "recipe_ids": [
         "dinner-bowls-mealdb-fennel-dauphinoise",
         "dinner-bowls-mealdb-spanish-meatballs-with-clams-chorizo-squid",
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-meat-mealdb-chicken-quinoa-greek-salad",
         "dinner-meat-mealdb-lamb-tzatziki-burgers",
         "dinner-meat-mealdb-spanish-tomato-bread-with-jam-n-serrano",
@@ -2395,15 +2551,13 @@
         "dinner-seafood-mealdb-noodle-bowl-salad",
         "dinner-seafood-mealdb-singapore-noodles-with-shrimp",
         "dinner-vegetarian-mealdb-beetroot-latkes",
-        "dinner-vegetarian-mealdb-jamaican-instant-pot-rice-and-beans",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-vegetarian-mealdb-jamaican-instant-pot-rice-and-beans"
       ]
     },
     {
       "ingredient": "clove garlic",
       "recipe_ids": [
         "dinner-bowls-suggested-roasted-vegetable-grain-bowls",
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-beef-empanadas",
         "dinner-meat-mealdb-beef-stroganoff",
         "dinner-meat-mealdb-chicken-karaage",
@@ -2413,13 +2567,9 @@
         "dinner-meat-mealdb-thai-chicken-cakes-with-sweet-chilli-sauce",
         "dinner-meat-mealdb-thai-green-curry",
         "dinner-meat-mealdb-zapiekanki",
-        "dinner-meat-round-steak-stroganoff",
-        "dinner-rice-or-pasta-spaghetti",
         "dinner-seafood-mealdb-fiskesuppe-creamy-norwegian-fish-soup",
         "dinner-seafood-mealdb-spring-onion-and-prawn-empanadas",
-        "dinner-vegetarian-mealdb-fasoliyyeh-bi-z-zayt-syrian-green-beans-with-olive-oil",
-        "dinner-vegetarian-mealdb-shakshuka",
-        "dinner-vegetarian-suggested-shakshuka"
+        "dinner-vegetarian-mealdb-fasoliyyeh-bi-z-zayt-syrian-green-beans-with-olive-oil"
       ]
     },
     {
@@ -2492,7 +2642,6 @@
         "dinner-meat-mealdb-slow-roast-lamb-with-cinnamon-fennel-citrus",
         "dinner-meat-mealdb-spanish-style-slow-cooked-lamb-shoulder-beans",
         "dinner-meat-mealdb-venezuelan-sancocho",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-seafood-mealdb-prawn-stir-fry"
       ]
     },
@@ -2523,13 +2672,13 @@
         "dinner-bowls-suggested-chicken-tikka-masala",
         "dinner-bowls-suggested-korean-beef-bulgogi-bowls",
         "dinner-bowls-suggested-teriyaki-salmon-bowls",
+        "dinner-bowls-suggested-thai-green-curry",
         "dinner-bowls-suggested-vegetable-curry",
         "dinner-handheld-lettuce-wraps",
         "dinner-handheld-suggested-sausage-and-peppers",
         "dinner-meat-beef-and-broccoli",
         "dinner-meat-braised-short-ribs",
         "dinner-meat-camper-chicken-enchiladas",
-        "dinner-meat-chicken-wings",
         "dinner-meat-chili",
         "dinner-meat-mealdb-arepa-pelua",
         "dinner-meat-mealdb-barbecue-pork-buns",
@@ -2594,19 +2743,22 @@
         "dinner-meat-mealdb-venezuelan-sancocho",
         "dinner-meat-mealdb-venezuelan-shredded-beef",
         "dinner-meat-pork-chops",
+        "dinner-meat-round-steak-stroganoff",
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf",
         "dinner-meat-steak-kabobs-deconstructed",
+        "dinner-meat-stew",
         "dinner-meat-suggested-butter-chicken",
         "dinner-meat-suggested-lamb-kofta-with-tzatziki",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-rice-or-pasta-lasagne",
         "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-mealdb-pilchard-puttanesca",
         "dinner-rice-or-pasta-mealdb-venetian-duck-ragu",
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-rice-or-pasta-penne-lasagne",
         "dinner-rice-or-pasta-salmon-and-rice",
         "dinner-rice-or-pasta-suggested-caprese-pasta",
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-rice-or-pasta-suggested-dan-dan-noodles",
         "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-rice-or-pasta-suggested-garlic-butter-shrimp-with-pasta",
@@ -2631,13 +2783,17 @@
         "dinner-seafood-mealdb-seafood-fideu",
         "dinner-seafood-mealdb-shrimp-with-snow-peas",
         "dinner-seafood-mealdb-spanish-rice-prawn-one-pot",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-seafood-suggested-mediterranean-baked-cod",
         "dinner-soup-or-stew-cheddar-broccoli-soup",
         "dinner-soup-or-stew-chicken-tortilla-soup",
         "dinner-soup-or-stew-chicken-tortilla-soup-in-crock-pot",
         "dinner-soup-or-stew-chicken-wild-rice-soup",
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
         "dinner-soup-or-stew-suggested-black-bean-soup",
         "dinner-soup-or-stew-suggested-butternut-squash-soup",
+        "dinner-soup-or-stew-suggested-clam-chowder",
+        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-baingan-bharta",
         "dinner-vegetarian-mealdb-chtitha-batata-algerian-potato-stew",
         "dinner-vegetarian-mealdb-ezme",
@@ -2646,6 +2802,7 @@
         "dinner-vegetarian-mealdb-leblebi-soup",
         "dinner-vegetarian-mealdb-mushroom-chestnut-rotolo",
         "dinner-vegetarian-mealdb-patatas-bravas",
+        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-mealdb-sichuan-eggplant",
         "dinner-vegetarian-mealdb-smoky-lentil-chili-with-squash",
         "dinner-vegetarian-mealdb-spanish-tortilla",
@@ -2655,7 +2812,9 @@
         "dinner-vegetarian-mealdb-vegetarian-casserole",
         "dinner-vegetarian-suggested-aloo-gobi",
         "dinner-vegetarian-suggested-saag-paneer",
+        "dinner-vegetarian-suggested-shakshuka",
         "dinner-vegetarian-suggested-veggie-stir-fry-with-tofu",
+        "lunch-bowls-suggested-asian-noodle-salad",
         "lunch-handheld-suggested-black-bean-tacos",
         "lunch-soup-or-stew-suggested-lentil-soup"
       ]
@@ -2731,7 +2890,6 @@
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-jamaican-sweet-potato-pudding",
         "dinner-baked-casserole-mealdb-seri-muka-kuih",
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-brown-stew-chicken",
         "dinner-meat-mealdb-panang-chicken-curry-kaeng-panang-gai",
         "dinner-meat-mealdb-red-peas-soup",
@@ -2788,7 +2946,14 @@
     {
       "ingredient": "cooked white rice day-old preferred",
       "recipe_ids": [
+        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-rice-or-pasta-suggested-shrimp-fried-rice"
+      ]
+    },
+    {
+      "ingredient": "cooking salt",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-spaghetti"
       ]
     },
     {
@@ -2814,13 +2979,12 @@
         "dinner-seafood-mealdb-kedgeree",
         "dinner-seafood-mealdb-thai-prawn-curry",
         "dinner-seafood-mealdb-tom-yum-hot-sour-soup-with-prawns",
+        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-koshari",
         "dinner-vegetarian-mealdb-matar-paneer",
         "dinner-vegetarian-mealdb-moroccan-carrot-soup",
-        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-suggested-aloo-gobi",
         "dinner-vegetarian-suggested-saag-paneer",
-        "dinner-vegetarian-suggested-shakshuka",
         "lunch-soup-or-stew-suggested-lentil-soup"
       ]
     },
@@ -2834,8 +2998,7 @@
       "ingredient": "coriander seeds",
       "recipe_ids": [
         "dinner-meat-mealdb-beef-pho",
-        "dinner-meat-mealdb-chicken-handi",
-        "dinner-soup-or-stew-suggested-vietnamese-pho"
+        "dinner-meat-mealdb-chicken-handi"
       ]
     },
     {
@@ -2852,6 +3015,12 @@
         "dinner-meat-mealdb-mbuzi-choma-roasted-goat",
         "dinner-rice-or-pasta-mealdb-fettucine-alfredo",
         "dinner-seafood-mealdb-kung-po-prawns"
+      ]
+    },
+    {
+      "ingredient": "corn kernels",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables"
       ]
     },
     {
@@ -2959,8 +3128,6 @@
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-chinon-apple-tarts",
         "dinner-meat-mealdb-borsch",
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-seafood-mealdb-fiskesuppe-creamy-norwegian-fish-soup",
         "dinner-vegetarian-mealdb-flamiche",
         "dinner-vegetarian-mealdb-nordic-sm-rrebr-d-with-asparagus-and-horseradish-cream"
@@ -2969,6 +3136,7 @@
     {
       "ingredient": "cremini mushrooms",
       "recipe_ids": [
+        "dinner-meat-round-steak-stroganoff",
         "dinner-rice-or-pasta-tortellini-with-sausage-spinach-mushrooms-lemon"
       ]
     },
@@ -2990,6 +3158,13 @@
         "dinner-meat-mealdb-chorip-n",
         "dinner-soup-or-stew-cheddar-broccoli-soup",
         "lunch-soup-or-stew-suggested-lentil-soup"
+      ]
+    },
+    {
+      "ingredient": "crusty bread or pita",
+      "recipe_ids": [
+        "dinner-vegetarian-mealdb-shakshuka",
+        "dinner-vegetarian-suggested-shakshuka"
       ]
     },
     {
@@ -3019,7 +3194,8 @@
         "dinner-seafood-mealdb-sushi",
         "dinner-seafood-mealdb-tuna-and-egg-briks",
         "dinner-vegetarian-mealdb-falafel-pita-sandwich-with-tahini-sauce",
-        "dinner-vegetarian-mealdb-vietnamese-veg-parcels"
+        "dinner-vegetarian-mealdb-vietnamese-veg-parcels",
+        "lunch-bowls-suggested-greek-salad-with-chicken"
       ]
     },
     {
@@ -3027,6 +3203,12 @@
       "recipe_ids": [
         "breakfast-meat-greek-pitas-with-turkey-meat",
         "dinner-meat-suggested-lamb-kofta-with-tzatziki"
+      ]
+    },
+    {
+      "ingredient": "cucumber julienned",
+      "recipe_ids": [
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -3049,6 +3231,7 @@
         "dinner-bowls-suggested-chicken-tikka-masala",
         "dinner-bowls-suggested-roasted-vegetable-grain-bowls",
         "dinner-bowls-suggested-vegetable-curry",
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-camper-chicken-enchiladas",
         "dinner-meat-chili",
@@ -3075,9 +3258,11 @@
         "dinner-vegetarian-mealdb-leblebi-soup",
         "dinner-vegetarian-mealdb-matar-paneer",
         "dinner-vegetarian-mealdb-moroccan-carrot-soup",
+        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-mealdb-stuffed-bell-peppers-with-quinoa-and-black-beans",
         "dinner-vegetarian-mealdb-tamiya",
         "dinner-vegetarian-mealdb-vegetarian-shakshuka",
+        "dinner-vegetarian-suggested-shakshuka",
         "lunch-handheld-suggested-black-bean-tacos",
         "lunch-handheld-suggested-quesadillas",
         "lunch-soup-or-stew-suggested-lentil-soup"
@@ -3086,7 +3271,6 @@
     {
       "ingredient": "cumin seeds",
       "recipe_ids": [
-        "dinner-meat-chicken-wings",
         "dinner-meat-mealdb-chicken-handi",
         "dinner-meat-mealdb-chicken-wings-with-cumin-lemon-garlic",
         "dinner-meat-mealdb-lamb-biryani",
@@ -3244,7 +3428,6 @@
     {
       "ingredient": "cut thick slices casabe",
       "recipe_ids": [
-        "dinner-baked-casserole-homemade-pizza",
         "dinner-meat-mealdb-cassava-pizza"
       ]
     },
@@ -3426,7 +3609,11 @@
         "dinner-meat-mealdb-poulet-roti-a-l-algerienne-algerian-roast-chicken",
         "dinner-meat-mealdb-sticky-chicken",
         "dinner-meat-mealdb-warm-roast-asparagus-salad",
+        "dinner-meat-pork-chops",
+        "dinner-rice-or-pasta-homemade-mac-n-cheese",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "lunch-handheld-suggested-blt-sandwich",
+        "lunch-handheld-suggested-egg-salad-sandwich",
         "lunch-handheld-suggested-tuna-salad-sandwich"
       ]
     },
@@ -3492,7 +3679,6 @@
         "dinner-meat-mealdb-chicken-ham-and-leek-pie",
         "dinner-meat-mealdb-ham-hock-colcannon",
         "dinner-seafood-mealdb-fish-pie",
-        "dinner-soup-or-stew-suggested-clam-chowder",
         "dinner-vegetarian-mealdb-sukuma-wiki"
       ]
     },
@@ -3501,8 +3687,7 @@
       "recipe_ids": [
         "dinner-meat-mealdb-chicken-couscous",
         "dinner-meat-mealdb-lamb-apricot-meatballs",
-        "dinner-meat-mealdb-turkish-lamb-pilau",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice"
+        "dinner-meat-mealdb-turkish-lamb-pilau"
       ]
     },
     {
@@ -3511,8 +3696,17 @@
         "dinner-baked-casserole-suggested-eggplant-parmesan",
         "dinner-handheld-suggested-sausage-and-peppers",
         "dinner-meat-chicken-parm",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-penne-lasagne",
-        "dinner-rice-or-pasta-zucchini-and-squash-lasagne"
+        "dinner-rice-or-pasta-zucchini-and-squash-lasagne",
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+      ]
+    },
+    {
+      "ingredient": "dried bay leaves",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-spaghetti"
       ]
     },
     {
@@ -3560,6 +3754,7 @@
         "dinner-baked-casserole-suggested-eggplant-parmesan",
         "dinner-handheld-suggested-sausage-and-peppers",
         "dinner-meat-chicken-parm",
+        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-beef-empanadas",
         "dinner-meat-mealdb-braised-beef-chilli",
         "dinner-meat-mealdb-piri-piri-chicken-and-slaw",
@@ -3567,11 +3762,13 @@
         "dinner-meat-mealdb-torta-de-fiambre",
         "dinner-meat-mealdb-turkish-style-lamb",
         "dinner-meat-steak-kabobs-deconstructed",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-penne-lasagne",
-        "dinner-rice-or-pasta-spaghetti",
         "dinner-rice-or-pasta-zucchini-and-squash-lasagne",
         "dinner-seafood-suggested-mediterranean-baked-cod",
-        "dinner-vegetarian-mealdb-smoky-lentil-chili-with-squash"
+        "dinner-vegetarian-mealdb-smoky-lentil-chili-with-squash",
+        "lunch-bowls-suggested-greek-salad-with-chicken"
       ]
     },
     {
@@ -3597,8 +3794,10 @@
       "recipe_ids": [
         "breakfast-meat-greek-pitas-with-chicken",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-seafood-suggested-mediterranean-baked-cod",
-        "dinner-soup-or-stew-chicken-wild-rice-soup"
+        "dinner-soup-or-stew-chicken-wild-rice-soup",
+        "dinner-soup-or-stew-suggested-clam-chowder"
       ]
     },
     {
@@ -3704,7 +3903,9 @@
     {
       "ingredient": "dry red wine",
       "recipe_ids": [
-        "dinner-meat-braised-short-ribs"
+        "dinner-meat-braised-short-ribs",
+        "dinner-meat-stew",
+        "dinner-rice-or-pasta-spaghetti"
       ]
     },
     {
@@ -3840,8 +4041,19 @@
         "dinner-seafood-mealdb-shrimp-chow-fun",
         "dinner-vegetarian-mealdb-flamiche",
         "dinner-vegetarian-mealdb-spiced-tortilla",
-        "dinner-vegetarian-mealdb-vegetarian-shakshuka",
-        "lunch-handheld-suggested-egg-salad-sandwich"
+        "dinner-vegetarian-mealdb-vegetarian-shakshuka"
+      ]
+    },
+    {
+      "ingredient": "egg beaten",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice"
+      ]
+    },
+    {
+      "ingredient": "egg noodles",
+      "recipe_ids": [
+        "dinner-meat-round-steak-stroganoff"
       ]
     },
     {
@@ -3870,7 +4082,6 @@
         "dinner-baked-casserole-mealdb-passion-fruit-mousse",
         "dinner-baked-casserole-mealdb-polish-chocolate-walnut-cake",
         "dinner-baked-casserole-mealdb-postre-chaj",
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-boxty-breakfast",
         "dinner-meat-mealdb-kentucky-fried-chicken",
         "dinner-meat-mealdb-szechuan-beef"
@@ -3906,6 +4117,7 @@
       "recipe_ids": [
         "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins",
         "breakfast-baked-casserole-pineapple-zucchini-muffin",
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "breakfast-vegetarian-suggested-avocado-toast-with-egg",
         "dinner-baked-casserole-mealdb-apam-balik",
         "dinner-baked-casserole-mealdb-apple-cake",
@@ -3947,10 +4159,8 @@
         "dinner-vegetarian-mealdb-crispy-eggplant",
         "dinner-vegetarian-mealdb-potato-salad-olivier-salad",
         "dinner-vegetarian-mealdb-proven-al-omelette-cake",
-        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-mealdb-spanish-tortilla",
-        "dinner-vegetarian-mealdb-tortang-talong",
-        "dinner-vegetarian-suggested-shakshuka"
+        "dinner-vegetarian-mealdb-tortang-talong"
       ]
     },
     {
@@ -3962,8 +4172,23 @@
         "dinner-meat-chicken-parm",
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf",
         "dinner-meat-suggested-japanese-chicken-katsu",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
+        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-rice-or-pasta-suggested-shrimp-fried-rice",
         "dinner-rice-or-pasta-zucchini-and-squash-lasagne"
+      ]
+    },
+    {
+      "ingredient": "eggs lightly beaten",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai"
+      ]
+    },
+    {
+      "ingredient": "elbow macaroni",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-homemade-mac-n-cheese"
       ]
     },
     {
@@ -3984,8 +4209,7 @@
         "dinner-bowls-mealdb-bean-sausage-hotpot",
         "dinner-meat-mealdb-beef-stroganoff",
         "dinner-meat-mealdb-beef-wellington",
-        "dinner-meat-mealdb-montreal-smoked-meat",
-        "dinner-meat-round-steak-stroganoff"
+        "dinner-meat-mealdb-montreal-smoked-meat"
       ]
     },
     {
@@ -4075,7 +4299,10 @@
       "recipe_ids": [
         "breakfast-meat-greek-pitas-with-chicken",
         "breakfast-meat-greek-pitas-with-turkey-meat",
-        "dinner-baked-casserole-suggested-spanakopita"
+        "dinner-baked-casserole-suggested-spanakopita",
+        "dinner-vegetarian-mealdb-shakshuka",
+        "dinner-vegetarian-suggested-shakshuka",
+        "lunch-bowls-suggested-greek-salad-with-chicken"
       ]
     },
     {
@@ -4087,7 +4314,6 @@
     {
       "ingredient": "fillets white fish",
       "recipe_ids": [
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos"
       ]
     },
@@ -4167,11 +4393,8 @@
         "dinner-meat-mealdb-lamb-tagine",
         "dinner-meat-mealdb-pate-chinois",
         "dinner-meat-mealdb-tourtiere",
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-mealdb-pilchard-puttanesca",
         "dinner-seafood-mealdb-salmon-prawn-risotto",
-        "dinner-soup-or-stew-suggested-clam-chowder",
         "dinner-vegetarian-mealdb-kidney-bean-curry",
         "dinner-vegetarian-mealdb-roast-fennel-and-aubergine-paella"
       ]
@@ -4188,9 +4411,7 @@
       "ingredient": "finely red chilli",
       "recipe_ids": [
         "dinner-seafood-mealdb-laksa-king-prawn-noodles",
-        "dinner-seafood-mealdb-spring-onion-and-prawn-empanadas",
-        "dinner-vegetarian-mealdb-shakshuka",
-        "dinner-vegetarian-suggested-shakshuka"
+        "dinner-seafood-mealdb-spring-onion-and-prawn-empanadas"
       ]
     },
     {
@@ -4205,15 +4426,13 @@
       "ingredient": "finely red pepper",
       "recipe_ids": [
         "dinner-meat-mealdb-chicken-fajita-mac-and-cheese",
-        "dinner-meat-mealdb-mcsinghs-scotch-pie",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese"
+        "dinner-meat-mealdb-mcsinghs-scotch-pie"
       ]
     },
     {
       "ingredient": "finely spring onions",
       "recipe_ids": [
         "dinner-meat-mealdb-steak-vietnamese-noodle-salad",
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-pad-thai",
         "dinner-vegetarian-mealdb-proven-al-omelette-cake"
       ]
@@ -4263,8 +4482,13 @@
         "dinner-seafood-mealdb-vietnamese-prawn-spiralized-rolls",
         "dinner-soup-or-stew-suggested-vietnamese-pho",
         "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "dinner-vegetarian-mealdb-vietnamese-veg-parcels",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-vietnamese-veg-parcels"
+      ]
+    },
+    {
+      "ingredient": "fish sauce or soy sauce",
+      "recipe_ids": [
+        "dinner-bowls-suggested-thai-green-curry"
       ]
     },
     {
@@ -4281,8 +4505,7 @@
     {
       "ingredient": "five spice powder",
       "recipe_ids": [
-        "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles",
-        "dinner-meat-stew"
+        "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles"
       ]
     },
     {
@@ -4313,6 +4536,13 @@
       "ingredient": "flank steak or sirloin thinly against the grain",
       "recipe_ids": [
         "dinner-meat-beef-and-broccoli"
+      ]
+    },
+    {
+      "ingredient": "flat rice noodles",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
+        "dinner-soup-or-stew-suggested-vietnamese-pho"
       ]
     },
     {
@@ -4352,7 +4582,6 @@
         "dinner-bowls-mealdb-pierogi-polish-dumplings",
         "dinner-bowls-mealdb-shawarma-bread",
         "dinner-bowls-mealdb-syrian-bread",
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-bigos-hunters-stew",
         "dinner-meat-mealdb-chick-fil-a-sandwich",
         "dinner-meat-mealdb-cumberland-pie",
@@ -4381,7 +4610,6 @@
     {
       "ingredient": "flour tortilla",
       "recipe_ids": [
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos"
       ]
     },
@@ -4550,6 +4778,12 @@
       ]
     },
     {
+      "ingredient": "frozen peas and carrots thawed",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables"
+      ]
+    },
+    {
       "ingredient": "fry oil",
       "recipe_ids": [
         "dinner-meat-mealdb-wontons"
@@ -4641,8 +4875,7 @@
     {
       "ingredient": "g baby new potatoes",
       "recipe_ids": [
-        "dinner-meat-mealdb-chorizo-soft-boiled-egg-salad",
-        "lunch-handheld-suggested-egg-salad-sandwich"
+        "dinner-meat-mealdb-chorizo-soft-boiled-egg-salad"
       ]
     },
     {
@@ -4660,8 +4893,7 @@
         "dinner-meat-mealdb-bigos-polish-hunter-s-stew",
         "dinner-meat-mealdb-bryndzov-halu-ky",
         "dinner-meat-mealdb-chivito-uruguayo",
-        "dinner-rice-or-pasta-mealdb-spaghetti-alla-carbonara",
-        "dinner-soup-or-stew-suggested-clam-chowder"
+        "dinner-rice-or-pasta-mealdb-spaghetti-alla-carbonara"
       ]
     },
     {
@@ -4702,13 +4934,11 @@
     {
       "ingredient": "g bean sprouts",
       "recipe_ids": [
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-bang-bang-prawn-salad",
         "dinner-seafood-mealdb-pad-thai",
         "dinner-seafood-mealdb-prawn-stir-fry",
         "dinner-vegetarian-mealdb-thai-coconut-veg-broth",
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -4733,17 +4963,19 @@
         "dinner-meat-mealdb-mulukhiyah",
         "dinner-meat-mealdb-pate-chinois",
         "dinner-meat-mealdb-thai-beef-stir-fry",
-        "dinner-meat-mealdb-traditional-croatian-goulash",
-        "dinner-meat-stew",
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne"
+        "dinner-meat-mealdb-traditional-croatian-goulash"
       ]
     },
     {
       "ingredient": "g beef fillet",
       "recipe_ids": [
-        "dinner-meat-mealdb-beef-stroganoff",
-        "dinner-meat-round-steak-stroganoff"
+        "dinner-meat-mealdb-beef-stroganoff"
+      ]
+    },
+    {
+      "ingredient": "g beef mince",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-spaghetti"
       ]
     },
     {
@@ -4817,7 +5049,6 @@
     {
       "ingredient": "g boneless chicken",
       "recipe_ids": [
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-thai-green-curry"
       ]
     },
@@ -4859,7 +5090,6 @@
         "dinner-meat-mealdb-lamb-apricot-meatballs",
         "dinner-meat-mealdb-milanesa",
         "dinner-meat-mealdb-tonkatsu-pork",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-seafood-mealdb-fish-fofos"
       ]
     },
@@ -4936,7 +5166,6 @@
     {
       "ingredient": "g butter",
       "recipe_ids": [
-        "breakfast-baked-casserole-big-daddy-biscuits",
         "dinner-baked-casserole-mealdb-alfajores",
         "dinner-baked-casserole-mealdb-anzac-biscuits",
         "dinner-baked-casserole-mealdb-apple-blackberry-crumble",
@@ -5016,12 +5245,10 @@
         "dinner-seafood-mealdb-salmon-prawn-risotto",
         "dinner-seafood-mealdb-spring-onion-and-prawn-empanadas",
         "dinner-seafood-mealdb-three-fish-pie",
-        "dinner-soup-or-stew-suggested-clam-chowder",
         "dinner-vegetarian-mealdb-flamiche",
         "dinner-vegetarian-mealdb-sauerkraut-pierogi",
         "dinner-vegetarian-mealdb-sauerkraut-pierogii",
-        "dinner-vegetarian-mealdb-spanish-tortilla",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-vegetarian-mealdb-spanish-tortilla"
       ]
     },
     {
@@ -5059,10 +5286,15 @@
       ]
     },
     {
+      "ingredient": "g can crushed tomato",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-spaghetti"
+      ]
+    },
+    {
       "ingredient": "g can tomatoes",
       "recipe_ids": [
-        "dinner-meat-mealdb-spaghetti-bolognese",
-        "dinner-rice-or-pasta-spaghetti"
+        "dinner-meat-mealdb-spaghetti-bolognese"
       ]
     },
     {
@@ -5102,8 +5334,7 @@
       "ingredient": "g carrots",
       "recipe_ids": [
         "dinner-handheld-mealdb-creamy-tomato-soup",
-        "dinner-meat-mealdb-beef-dumpling-stew",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+        "dinner-meat-mealdb-beef-dumpling-stew"
       ]
     },
     {
@@ -5116,7 +5347,6 @@
     {
       "ingredient": "g caster sugar",
       "recipe_ids": [
-        "breakfast-baked-casserole-big-daddy-biscuits",
         "dinner-baked-casserole-mealdb-anzac-biscuits",
         "dinner-baked-casserole-mealdb-apple-blackberry-crumble",
         "dinner-baked-casserole-mealdb-apple-frangipan-tart",
@@ -5198,14 +5428,11 @@
       "recipe_ids": [
         "dinner-meat-mealdb-toad-in-the-hole",
         "dinner-seafood-mealdb-baked-salmon-with-fennel-tomatoes",
-        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-vegetarian-mealdb-aubergine-couscous-salad",
         "dinner-vegetarian-mealdb-aubergine-hummus-grills",
         "dinner-vegetarian-mealdb-beetroot-latkes",
         "dinner-vegetarian-mealdb-pomegranate-salad",
-        "dinner-vegetarian-mealdb-shakshuka",
-        "dinner-vegetarian-mealdb-spiced-tortilla",
-        "dinner-vegetarian-suggested-shakshuka"
+        "dinner-vegetarian-mealdb-spiced-tortilla"
       ]
     },
     {
@@ -5237,8 +5464,7 @@
       "recipe_ids": [
         "dinner-meat-mealdb-chicken-couscous",
         "dinner-meat-mealdb-chicken-quinoa-greek-salad",
-        "dinner-meat-mealdb-panang-chicken-curry-kaeng-panang-gai",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-meat-mealdb-panang-chicken-curry-kaeng-panang-gai"
       ]
     },
     {
@@ -5302,7 +5528,6 @@
     {
       "ingredient": "g chorizo",
       "recipe_ids": [
-        "dinner-baked-casserole-homemade-pizza",
         "dinner-bowls-mealdb-spanish-meatballs-with-clams-chorizo-squid",
         "dinner-meat-mealdb-braised-beef-chilli",
         "dinner-meat-mealdb-cassava-pizza",
@@ -5321,8 +5546,7 @@
         "dinner-seafood-mealdb-pan-fried-hake-white-bean-chorizo-broth",
         "dinner-seafood-mealdb-seafood-rice",
         "dinner-seafood-mealdb-spanish-rice-prawn-one-pot",
-        "dinner-seafood-mealdb-squid-chickpea-chorizo-salad",
-        "lunch-handheld-suggested-egg-salad-sandwich"
+        "dinner-seafood-mealdb-squid-chickpea-chorizo-salad"
       ]
     },
     {
@@ -5468,8 +5692,7 @@
     {
       "ingredient": "g creme fraiche",
       "recipe_ids": [
-        "dinner-meat-mealdb-beef-stroganoff",
-        "dinner-meat-round-steak-stroganoff"
+        "dinner-meat-mealdb-beef-stroganoff"
       ]
     },
     {
@@ -5532,7 +5755,6 @@
     {
       "ingredient": "g desiccated coconut",
       "recipe_ids": [
-        "breakfast-baked-casserole-big-daddy-biscuits",
         "dinner-baked-casserole-mealdb-anzac-biscuits",
         "dinner-baked-casserole-mealdb-chocolate-coconut-squares",
         "dinner-baked-casserole-mealdb-lamingtons",
@@ -5639,8 +5861,7 @@
         "dinner-meat-mealdb-chicken-quinoa-greek-salad",
         "dinner-seafood-mealdb-spring-onion-and-prawn-empanadas",
         "dinner-vegetarian-mealdb-pomegranate-salad",
-        "dinner-vegetarian-mealdb-spicy-north-african-potato-salad",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-vegetarian-mealdb-spicy-north-african-potato-salad"
       ]
     },
     {
@@ -5811,21 +6032,18 @@
     {
       "ingredient": "g green beans",
       "recipe_ids": [
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-beef-and-mustard-pie",
         "dinner-meat-mealdb-chorizo-soft-boiled-egg-salad",
         "dinner-meat-mealdb-panang-chicken-curry-kaeng-panang-gai",
         "dinner-meat-mealdb-thai-green-chicken-soup",
         "dinner-meat-mealdb-thai-green-curry",
         "dinner-vegetarian-mealdb-summer-pistou",
-        "dinner-vegetarian-mealdb-tahini-lentils",
-        "lunch-handheld-suggested-egg-salad-sandwich"
+        "dinner-vegetarian-mealdb-tahini-lentils"
       ]
     },
     {
       "ingredient": "g green olives",
       "recipe_ids": [
-        "dinner-baked-casserole-homemade-pizza",
         "dinner-meat-mealdb-cassava-pizza",
         "dinner-meat-mealdb-easy-spanish-chicken",
         "dinner-meat-mealdb-empanadas",
@@ -6056,8 +6274,7 @@
         "dinner-meat-mealdb-lamb-apricot-meatballs",
         "dinner-meat-mealdb-lamb-tomato-and-sweet-spices",
         "dinner-meat-mealdb-lamb-tzatziki-burgers",
-        "dinner-meat-mealdb-tunisian-lamb-soup",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice"
+        "dinner-meat-mealdb-tunisian-lamb-soup"
       ]
     },
     {
@@ -6085,16 +6302,13 @@
     {
       "ingredient": "g lasagne sheets",
       "recipe_ids": [
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-vegetarian-mealdb-mushroom-chestnut-rotolo"
       ]
     },
     {
       "ingredient": "g lean beef",
       "recipe_ids": [
-        "dinner-meat-mealdb-spaghetti-bolognese",
-        "dinner-rice-or-pasta-spaghetti"
+        "dinner-meat-mealdb-spaghetti-bolognese"
       ]
     },
     {
@@ -6139,8 +6353,7 @@
       "ingredient": "g macaroni",
       "recipe_ids": [
         "dinner-meat-mealdb-chicken-fajita-mac-and-cheese",
-        "dinner-meat-mealdb-tunisian-lamb-soup",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese"
+        "dinner-meat-mealdb-tunisian-lamb-soup"
       ]
     },
     {
@@ -6212,8 +6425,7 @@
     {
       "ingredient": "g mint",
       "recipe_ids": [
-        "dinner-meat-mealdb-lamb-apricot-meatballs",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice"
+        "dinner-meat-mealdb-lamb-apricot-meatballs"
       ]
     },
     {
@@ -6225,7 +6437,6 @@
     {
       "ingredient": "g mozzarella",
       "recipe_ids": [
-        "dinner-baked-casserole-homemade-pizza",
         "dinner-bowls-mealdb-pizza-express-margherita",
         "dinner-meat-mealdb-cassava-pizza",
         "dinner-meat-mealdb-chivito-uruguayo",
@@ -6236,8 +6447,6 @@
     {
       "ingredient": "g mozzarella balls",
       "recipe_ids": [
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-seafood-mealdb-mediterranean-pasta-salad"
       ]
     },
@@ -6274,8 +6483,6 @@
         "dinner-meat-mealdb-minced-beef-pie",
         "dinner-meat-mealdb-spaghetti-bolognese",
         "dinner-meat-mealdb-zapiekanki",
-        "dinner-meat-round-steak-stroganoff",
-        "dinner-rice-or-pasta-spaghetti",
         "dinner-vegetarian-mealdb-mushroom-chestnut-rotolo"
       ]
     },
@@ -6297,7 +6504,6 @@
     {
       "ingredient": "g new potatoes",
       "recipe_ids": [
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-thai-green-curry"
       ]
     },
@@ -6415,7 +6621,6 @@
     {
       "ingredient": "g paprika",
       "recipe_ids": [
-        "dinner-baked-casserole-homemade-pizza",
         "dinner-meat-mealdb-cassava-pizza"
       ]
     },
@@ -6433,9 +6638,7 @@
         "dinner-handheld-mealdb-cream-cheese-tart",
         "dinner-meat-mealdb-cumberland-pie",
         "dinner-meat-mealdb-spaghetti-with-spanish-flavours",
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-fettucine-alfredo",
-        "dinner-rice-or-pasta-mealdb-lasagne"
+        "dinner-rice-or-pasta-mealdb-fettucine-alfredo"
       ]
     },
     {
@@ -6453,8 +6656,7 @@
         "dinner-bowls-mealdb-pizza-express-margherita",
         "dinner-handheld-mealdb-creamy-tomato-soup",
         "dinner-handheld-mealdb-quick-gazpacho",
-        "dinner-meat-mealdb-chicken-marengo",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+        "dinner-meat-mealdb-chicken-marengo"
       ]
     },
     {
@@ -6481,7 +6683,6 @@
         "dinner-meat-mealdb-kung-pao-chicken",
         "dinner-meat-mealdb-massaman-beef-curry",
         "dinner-meat-mealdb-vietnamese-chicken-salad",
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-kung-po-prawns",
         "dinner-seafood-mealdb-mee-goreng-mamak",
         "dinner-seafood-mealdb-pad-thai"
@@ -6499,7 +6700,6 @@
     {
       "ingredient": "g pecan nuts",
       "recipe_ids": [
-        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-baklava-with-spiced-nuts-ricotta-chocolate",
         "dinner-baked-casserole-mealdb-banana-pancakes",
         "dinner-baked-casserole-mealdb-choc-chip-pecan-pie",
@@ -6576,7 +6776,6 @@
     {
       "ingredient": "g plain flour",
       "recipe_ids": [
-        "breakfast-baked-casserole-big-daddy-biscuits",
         "dinner-baked-casserole-mealdb-anzac-biscuits",
         "dinner-baked-casserole-mealdb-apple-blackberry-crumble",
         "dinner-baked-casserole-mealdb-bakewell-tart",
@@ -6649,8 +6848,7 @@
         "dinner-meat-mealdb-pork-cassoulet",
         "dinner-meat-mealdb-sweet-and-sour-pork",
         "dinner-meat-mealdb-tourtiere",
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -6681,7 +6879,6 @@
     {
       "ingredient": "g porridge oats",
       "recipe_ids": [
-        "breakfast-baked-casserole-big-daddy-biscuits",
         "dinner-baked-casserole-mealdb-anzac-biscuits"
       ]
     },
@@ -6704,7 +6901,6 @@
         "dinner-seafood-mealdb-mee-goreng-mamak",
         "dinner-seafood-mealdb-portuguese-fish-stew-caldeirada-de-peixe",
         "dinner-seafood-mealdb-tuna-nicoise",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
         "dinner-vegetarian-mealdb-air-fryer-patatas-bravas",
         "dinner-vegetarian-mealdb-patatas-bravas",
         "dinner-vegetarian-mealdb-spanish-tortilla",
@@ -6772,8 +6968,7 @@
     {
       "ingredient": "g quinoa",
       "recipe_ids": [
-        "dinner-meat-mealdb-chicken-quinoa-greek-salad",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-meat-mealdb-chicken-quinoa-greek-salad"
       ]
     },
     {
@@ -6793,7 +6988,6 @@
     {
       "ingredient": "g raspberries",
       "recipe_ids": [
-        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-banana-pancakes",
         "dinner-baked-casserole-mealdb-chocolate-raspberry-brownies",
         "dinner-baked-casserole-mealdb-pistachio-cake",
@@ -6897,8 +7091,6 @@
         "dinner-meat-mealdb-beef-pho",
         "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles",
         "dinner-meat-mealdb-vietnamese-chicken-salad",
-        "dinner-meat-stew",
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-bang-bang-prawn-salad",
         "dinner-seafood-mealdb-laksa-king-prawn-noodles",
         "dinner-seafood-mealdb-noodle-bowl-salad",
@@ -6907,7 +7099,6 @@
         "dinner-seafood-mealdb-salmon-noodle-soup",
         "dinner-seafood-mealdb-salmon-noodle-wraps",
         "dinner-seafood-mealdb-spicy-thai-prawn-noodles",
-        "dinner-soup-or-stew-suggested-vietnamese-pho",
         "dinner-vegetarian-mealdb-vietnamese-veg-parcels"
       ]
     },
@@ -6978,8 +7169,7 @@
         "dinner-seafood-mealdb-salmon-avocado-salad",
         "dinner-seafood-mealdb-salmon-noodle-wraps",
         "dinner-seafood-mealdb-salmon-prawn-risotto",
-        "dinner-seafood-mealdb-three-fish-pie",
-        "dinner-seafood-suggested-baked-salmon-with-asparagus"
+        "dinner-seafood-mealdb-three-fish-pie"
       ]
     },
     {
@@ -7113,8 +7303,7 @@
       "recipe_ids": [
         "dinner-meat-mealdb-beef-empanadas",
         "dinner-meat-mealdb-beef-pho",
-        "dinner-meat-mealdb-drunken-noodles-pad-kee-mao",
-        "dinner-soup-or-stew-suggested-vietnamese-pho"
+        "dinner-meat-mealdb-drunken-noodles-pad-kee-mao"
       ]
     },
     {
@@ -7336,7 +7525,6 @@
     {
       "ingredient": "g sweetcorn",
       "recipe_ids": [
-        "dinner-baked-casserole-homemade-pizza",
         "dinner-meat-mealdb-cassava-pizza",
         "dinner-meat-mealdb-thai-pork-peanut-curry",
         "dinner-seafood-mealdb-salmon-noodle-soup"
@@ -7364,7 +7552,6 @@
       "ingredient": "g tiger prawns",
       "recipe_ids": [
         "dinner-bowls-mealdb-prawn-fennel-bisque",
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-pad-thai",
         "dinner-seafood-mealdb-prawns-with-romesco-sauce"
       ]
@@ -7384,7 +7571,6 @@
         "dinner-meat-mealdb-easy-spanish-chicken",
         "dinner-meat-mealdb-lamb-apricot-meatballs",
         "dinner-meat-mealdb-spanish-chicken-pie",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-seafood-mealdb-clam-chorizo-white-bean-stew",
         "dinner-seafood-mealdb-spanish-rice-prawn-one-pot",
         "dinner-seafood-mealdb-thai-prawn-curry",
@@ -7425,7 +7611,6 @@
     {
       "ingredient": "g tomato sauce",
       "recipe_ids": [
-        "dinner-baked-casserole-homemade-pizza",
         "dinner-meat-mealdb-cassava-pizza",
         "dinner-meat-mealdb-matambre-a-la-pizza"
       ]
@@ -7434,8 +7619,6 @@
       "ingredient": "g tomatoes",
       "recipe_ids": [
         "dinner-bowls-mealdb-prawn-fennel-bisque",
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-mealdb-venetian-duck-ragu",
         "dinner-seafood-mealdb-fish-stew-with-rouille",
         "dinner-seafood-mealdb-saltfish-and-ackee",
@@ -7471,7 +7654,6 @@
     {
       "ingredient": "g turkey ham",
       "recipe_ids": [
-        "dinner-baked-casserole-homemade-pizza",
         "dinner-meat-mealdb-cassava-pizza"
       ]
     },
@@ -7746,7 +7928,6 @@
         "dinner-meat-mealdb-tandoori-chicken",
         "dinner-meat-mealdb-thai-green-chicken-soup",
         "dinner-meat-mealdb-wontons",
-        "dinner-meat-stew",
         "dinner-seafood-mealdb-barramundi-with-moroccan-spices",
         "dinner-seafood-mealdb-clam-chorizo-white-bean-stew",
         "dinner-seafood-mealdb-gambas-al-ajillo",
@@ -7762,8 +7943,7 @@
         "dinner-vegetarian-mealdb-summer-pistou",
         "dinner-vegetarian-mealdb-tamiya",
         "dinner-vegetarian-mealdb-tofu-greens-cashew-stir-fry",
-        "dinner-vegetarian-mealdb-vietnamese-style-veggie-hotpot",
-        "lunch-handheld-suggested-egg-salad-sandwich"
+        "dinner-vegetarian-mealdb-vietnamese-style-veggie-hotpot"
       ]
     },
     {
@@ -7771,6 +7951,7 @@
       "recipe_ids": [
         "breakfast-meat-peanut-chicken-lettuce-wraps-with-ginger-garlic-sauce",
         "dinner-rice-or-pasta-hamburger-stroganoff",
+        "dinner-rice-or-pasta-spaghetti",
         "dinner-soup-or-stew-wonton-soup",
         "dinner-vegetarian-stir-fry"
       ]
@@ -7795,6 +7976,7 @@
         "dinner-meat-bbq-in-crockpot",
         "dinner-meat-cheeseburgers",
         "dinner-meat-chicken-parm",
+        "dinner-meat-chicken-wings",
         "dinner-meat-deconstructed-steak-sandwiches-with-cheese",
         "dinner-meat-fried-chicken",
         "dinner-meat-grilled-chicken-with-potato-salad",
@@ -7803,8 +7985,10 @@
         "dinner-meat-mealdb-general-tsos-chicken",
         "dinner-meat-mealdb-kentucky-fried-chicken",
         "dinner-meat-mealdb-soy-glazed-meatloaves-with-wasabi-mashed-potatoes-roasted-car",
+        "dinner-meat-pork-chops",
         "dinner-meat-suggested-caprese-stuffed-chicken",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables",
+        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-rice-or-pasta-mealdb-grilled-mac-and-cheese-sandwich",
         "lunch-handheld-suggested-quesadillas"
       ]
@@ -7872,7 +8056,6 @@
         "dinner-meat-mealdb-chicken-fajita-mac-and-cheese",
         "dinner-meat-mealdb-coq-au-vin",
         "dinner-meat-mealdb-lamb-pilaf-plov",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-vegetarian-mealdb-vegetarian-shakshuka"
       ]
     },
@@ -7927,6 +8110,12 @@
       ]
     },
     {
+      "ingredient": "ghee or butter",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-dal-tadka"
+      ]
+    },
+    {
       "ingredient": "ginger",
       "recipe_ids": [
         "breakfast-meat-peanut-chicken-lettuce-wraps-with-ginger-garlic-sauce",
@@ -7946,7 +8135,6 @@
         "dinner-meat-mealdb-sweet-and-sour-chicken",
         "dinner-meat-mealdb-szechuan-beef",
         "dinner-meat-mealdb-wontons",
-        "dinner-meat-stew",
         "dinner-seafood-mealdb-escovitch-fish",
         "dinner-seafood-mealdb-kung-po-prawns",
         "dinner-seafood-mealdb-napa-cabbage-with-dried-shrimp",
@@ -7979,14 +8167,18 @@
         "dinner-bowls-suggested-chicken-tikka-masala",
         "dinner-bowls-suggested-korean-beef-bulgogi-bowls",
         "dinner-bowls-suggested-teriyaki-salmon-bowls",
+        "dinner-bowls-suggested-thai-green-curry",
         "dinner-bowls-suggested-vegetable-curry",
         "dinner-handheld-lettuce-wraps",
         "dinner-meat-beef-and-broccoli",
         "dinner-meat-suggested-butter-chicken",
         "dinner-rice-or-pasta-suggested-dan-dan-noodles",
+        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
+        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-suggested-aloo-gobi",
         "dinner-vegetarian-suggested-saag-paneer",
-        "dinner-vegetarian-suggested-veggie-stir-fry-with-tofu"
+        "dinner-vegetarian-suggested-veggie-stir-fry-with-tofu",
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -8111,10 +8303,14 @@
       "ingredient": "grated parmesan cheese",
       "recipe_ids": [
         "breakfast-vegetarian-spicy-pesto-and-cheese-stuffed-zucchini-involtin",
+        "dinner-baked-casserole-homemade-pizza",
         "dinner-baked-casserole-suggested-eggplant-parmesan",
         "dinner-meat-chicken-parm",
         "dinner-meat-mealdb-chicken-alfredo-primavera",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-mealdb-venetian-duck-ragu",
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-rice-or-pasta-penne-lasagne",
         "dinner-rice-or-pasta-suggested-caprese-pasta",
         "dinner-rice-or-pasta-suggested-garlic-butter-shrimp-with-pasta",
@@ -8205,6 +8401,12 @@
       ]
     },
     {
+      "ingredient": "green curry paste",
+      "recipe_ids": [
+        "dinner-bowls-suggested-thai-green-curry"
+      ]
+    },
+    {
       "ingredient": "green onions",
       "recipe_ids": [
         "breakfast-meat-peanut-chicken-lettuce-wraps-with-ginger-garlic-sauce"
@@ -8246,6 +8448,12 @@
       ]
     },
     {
+      "ingredient": "grilled chicken breasts",
+      "recipe_ids": [
+        "lunch-bowls-suggested-greek-salad-with-chicken"
+      ]
+    },
+    {
       "ingredient": "ground allspice",
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-jamaican-cornmeal-porridge",
@@ -8270,7 +8478,9 @@
         "dinner-meat-mealdb-karbonader-lean-beef-patties-with-caramelized-onions",
         "dinner-meat-mealdb-soy-glazed-meatloaves-with-wasabi-mashed-potatoes-roasted-car",
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf",
-        "dinner-meat-tacos"
+        "dinner-meat-tacos",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne"
       ]
     },
     {
@@ -8283,6 +8493,12 @@
       "ingredient": "ground beef or italian sausage",
       "recipe_ids": [
         "dinner-rice-or-pasta-penne-lasagne"
+      ]
+    },
+    {
+      "ingredient": "ground beef or mixed beef and pork",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice"
       ]
     },
     {
@@ -8344,7 +8560,6 @@
         "dinner-meat-mealdb-lamb-apricot-meatballs",
         "dinner-meat-mealdb-panang-chicken-curry-kaeng-panang-gai",
         "dinner-meat-mealdb-shawarma-chuck-roast-wrap",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-vegetarian-mealdb-falafel",
         "dinner-vegetarian-mealdb-smoky-lentil-chili-with-squash"
       ]
@@ -8362,7 +8577,6 @@
         "dinner-meat-mealdb-slow-roast-lamb-with-cinnamon-fennel-citrus",
         "dinner-meat-mealdb-smoky-chicken-skewers",
         "dinner-meat-mealdb-tajine-de-poulet-aux-carottes-et-patates-douces-chicken-and-s",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-seafood-mealdb-barramundi-with-moroccan-spices",
         "dinner-vegetarian-mealdb-beetroot-latkes",
         "dinner-vegetarian-mealdb-chtitha-batata-algerian-potato-stew",
@@ -8391,7 +8605,6 @@
         "dinner-meat-mealdb-tajine-de-poulet-aux-carottes-et-patates-douces-chicken-and-s",
         "dinner-meat-mealdb-teriyaki-chicken-casserole",
         "dinner-meat-mealdb-vietnamese-style-caramel-pork",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-seafood-mealdb-shrimp-with-snow-peas"
       ]
     },
@@ -8449,6 +8662,12 @@
       ]
     },
     {
+      "ingredient": "gruyere cheese shredded",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-homemade-mac-n-cheese"
+      ]
+    },
+    {
       "ingredient": "hake",
       "recipe_ids": [
         "dinner-seafood-mealdb-pan-fried-hake-white-bean-chorizo-broth"
@@ -8501,8 +8720,7 @@
     {
       "ingredient": "handful basil",
       "recipe_ids": [
-        "dinner-meat-mealdb-beef-pho",
-        "dinner-soup-or-stew-suggested-vietnamese-pho"
+        "dinner-meat-mealdb-beef-pho"
       ]
     },
     {
@@ -8519,8 +8737,7 @@
     {
       "ingredient": "handful black olives",
       "recipe_ids": [
-        "dinner-meat-mealdb-chicken-quinoa-greek-salad",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-meat-mealdb-chicken-quinoa-greek-salad"
       ]
     },
     {
@@ -8531,13 +8748,11 @@
         "dinner-meat-mealdb-roasted-chicken-with-creamy-walnut-sauce",
         "dinner-meat-mealdb-steak-vietnamese-noodle-salad",
         "dinner-meat-mealdb-vietnamese-pork-salad",
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-kedgeree",
         "dinner-seafood-mealdb-noodle-bowl-salad",
         "dinner-seafood-mealdb-pad-thai",
         "dinner-seafood-mealdb-prawn-noodle-salad-with-crispy-shallots",
         "dinner-seafood-mealdb-tom-yum-soup-with-prawns",
-        "dinner-soup-or-stew-suggested-vietnamese-pho",
         "dinner-vegetarian-mealdb-griddled-aubergines-with-sesame-dressing",
         "dinner-vegetarian-mealdb-grilled-aubergines-with-spicy-chickpeas-walnut-sauce",
         "dinner-vegetarian-mealdb-thai-coconut-veg-broth",
@@ -8663,7 +8878,6 @@
     {
       "ingredient": "handfull basil",
       "recipe_ids": [
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-thai-green-curry"
       ]
     },
@@ -8695,6 +8909,12 @@
       "ingredient": "hard taco shells",
       "recipe_ids": [
         "dinner-meat-mealdb-crock-pot-chicken-baked-tacos"
+      ]
+    },
+    {
+      "ingredient": "hard-boiled eggs peeled and",
+      "recipe_ids": [
+        "lunch-handheld-suggested-egg-salad-sandwich"
       ]
     },
     {
@@ -8737,6 +8957,12 @@
       ]
     },
     {
+      "ingredient": "head romaine lettuce",
+      "recipe_ids": [
+        "lunch-bowls-suggested-greek-salad-with-chicken"
+      ]
+    },
+    {
       "ingredient": "head white cabbage",
       "recipe_ids": [
         "dinner-meat-mealdb-f-rik-l-norwegian-national-dish"
@@ -8766,10 +8992,11 @@
         "dinner-meat-mealdb-chicken-alfredo-primavera",
         "dinner-meat-mealdb-chicken-fajita-mac-and-cheese",
         "dinner-meat-suggested-butter-chicken",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-rice-or-pasta-mealdb-fettuccine-alfredo",
         "dinner-rice-or-pasta-mealdb-grilled-mac-and-cheese-sandwich",
         "dinner-rice-or-pasta-tortellini-with-sausage-spinach-mushrooms-lemon",
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
+        "dinner-soup-or-stew-suggested-clam-chowder",
         "dinner-vegetarian-mealdb-hodge-podge"
       ]
     },
@@ -8845,15 +9072,16 @@
         "dinner-bowls-salmon-veggie-bowls",
         "dinner-bowls-suggested-teriyaki-salmon-bowls",
         "dinner-handheld-mealdb-cream-cheese-tart",
-        "dinner-meat-chicken-wings",
         "dinner-meat-mealdb-chicken-wings-with-cumin-lemon-garlic",
         "dinner-meat-mealdb-honey-balsamic-chicken-with-crispy-broccoli-potatoes",
         "dinner-meat-mealdb-katsu-chicken-curry",
         "dinner-meat-mealdb-sticky-chicken",
         "dinner-rice-or-pasta-salmon-and-rice",
         "dinner-seafood-mealdb-salmon-avocado-salad",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-vegetarian-mealdb-pomegranate-salad",
-        "dinner-vegetarian-mealdb-sweet-potato-salad"
+        "dinner-vegetarian-mealdb-sweet-potato-salad",
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -8865,8 +9093,7 @@
     {
       "ingredient": "hot beef stock",
       "recipe_ids": [
-        "dinner-meat-mealdb-spaghetti-bolognese",
-        "dinner-rice-or-pasta-spaghetti"
+        "dinner-meat-mealdb-spaghetti-bolognese"
       ]
     },
     {
@@ -8874,6 +9101,12 @@
       "recipe_ids": [
         "dinner-meat-mealdb-mini-chilli-beef-pies",
         "dinner-vegetarian-mealdb-avocado-dip-with-new-potatoes"
+      ]
+    },
+    {
+      "ingredient": "hot sauce",
+      "recipe_ids": [
+        "dinner-meat-chicken-wings"
       ]
     },
     {
@@ -8912,6 +9145,12 @@
       ]
     },
     {
+      "ingredient": "inch piece ginger halved",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-vietnamese-pho"
+      ]
+    },
+    {
       "ingredient": "instant or rapid rise yeast",
       "recipe_ids": [
         "breakfast-baked-casserole-crusty-bread"
@@ -8942,6 +9181,13 @@
       ]
     },
     {
+      "ingredient": "italian sausage",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne"
+      ]
+    },
+    {
       "ingredient": "italian sausage casings removed",
       "recipe_ids": [
         "dinner-rice-or-pasta-tortellini-with-sausage-spinach-mushrooms-lemon"
@@ -8965,6 +9211,7 @@
       "recipe_ids": [
         "dinner-meat-suggested-caprese-stuffed-chicken",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables",
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-vegetarian-mealdb-spicy-arrabiata-penne"
       ]
     },
@@ -8972,6 +9219,7 @@
       "ingredient": "jalapeno",
       "recipe_ids": [
         "dinner-bowls-mealdb-algerian-bouzgene-berber-bread-with-roasted-pepper-sauce",
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-mealdb-portuguese-prego-with-green-piri-piri",
         "dinner-seafood-mealdb-singapore-noodles-with-shrimp"
@@ -9030,8 +9278,8 @@
     {
       "ingredient": "jasmine rice",
       "recipe_ids": [
+        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-chicken-fried-rice",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-seafood-mealdb-egg-foo-young",
         "dinner-vegetarian-mealdb-chinese-tomato-egg-stir-fry"
       ]
@@ -9094,7 +9342,6 @@
         "dinner-vegetarian-mealdb-cucumber-fennel-salad",
         "dinner-vegetarian-mealdb-griddled-aubergines-with-sesame-dressing",
         "dinner-vegetarian-mealdb-grilled-aubergines-with-spicy-chickpeas-walnut-sauce",
-        "lunch-bowls-suggested-greek-salad-with-chicken",
         "lunch-soup-or-stew-suggested-lentil-soup"
       ]
     },
@@ -9102,6 +9349,7 @@
       "ingredient": "juice of lime",
       "recipe_ids": [
         "dinner-bowls-mealdb-purple-sprouting-broccoli-tempura-with-nuoc-cham",
+        "dinner-bowls-suggested-thai-green-curry",
         "dinner-handheld-mealdb-quick-gazpacho",
         "dinner-meat-mealdb-jerk-chicken-with-rice-peas",
         "dinner-meat-mealdb-steak-vietnamese-noodle-salad",
@@ -9110,7 +9358,6 @@
         "dinner-meat-mealdb-tom-kha-gai",
         "dinner-meat-mealdb-vietnamese-lamb-shanks-with-sweet-potatoes",
         "dinner-meat-mealdb-vietnamese-pork-salad",
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-pad-thai",
         "dinner-seafood-mealdb-prawn-noodle-salad-with-crispy-shallots",
         "dinner-seafood-mealdb-prawn-stir-fry",
@@ -9181,14 +9428,14 @@
     {
       "ingredient": "kaffir leaves lime",
       "recipe_ids": [
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-thai-green-curry"
       ]
     },
     {
       "ingredient": "kalamata olives pitted",
       "recipe_ids": [
-        "dinner-seafood-suggested-mediterranean-baked-cod"
+        "dinner-seafood-suggested-mediterranean-baked-cod",
+        "lunch-bowls-suggested-greek-salad-with-chicken"
       ]
     },
     {
@@ -9215,15 +9462,13 @@
     {
       "ingredient": "kg clams",
       "recipe_ids": [
-        "dinner-handheld-mealdb-clam-chowder",
-        "dinner-soup-or-stew-suggested-clam-chowder"
+        "dinner-handheld-mealdb-clam-chowder"
       ]
     },
     {
       "ingredient": "kg tomatoes",
       "recipe_ids": [
-        "dinner-handheld-mealdb-creamy-tomato-soup",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+        "dinner-handheld-mealdb-creamy-tomato-soup"
       ]
     },
     {
@@ -9263,8 +9508,7 @@
         "dinner-seafood-mealdb-noodle-bowl-salad",
         "dinner-seafood-mealdb-sea-bass-with-sizzled-ginger-chilli-spring-onions",
         "dinner-seafood-mealdb-thai-style-steamed-fish",
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -9373,7 +9617,6 @@
     {
       "ingredient": "large banana",
       "recipe_ids": [
-        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-banana-pancakes"
       ]
     },
@@ -9411,7 +9654,6 @@
         "dinner-meat-mealdb-irish-stew",
         "dinner-meat-mealdb-pork-rib-bortsch",
         "dinner-meat-mealdb-red-peas-soup",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-seafood-mealdb-vietnamese-prawn-spiralized-rolls"
       ]
     },
@@ -9472,7 +9714,6 @@
         "dinner-meat-mealdb-chicken-fried-rice",
         "dinner-meat-mealdb-chinese-orange-chicken",
         "dinner-meat-mealdb-ham-croquetas",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-seafood-mealdb-egg-foo-young",
         "dinner-seafood-mealdb-singapore-noodles-with-shrimp",
         "dinner-seafood-mealdb-thai-fried-rice-with-prawns-peas",
@@ -9520,7 +9761,9 @@
         "dinner-baked-casserole-mealdb-tunisian-orange-cake",
         "dinner-bowls-mealdb-brie-wrapped-in-prosciutto-brioche",
         "dinner-bowls-mealdb-turkey-meatloaf",
-        "dinner-vegetarian-mealdb-chinese-tomato-egg-stir-fry"
+        "dinner-vegetarian-mealdb-chinese-tomato-egg-stir-fry",
+        "dinner-vegetarian-mealdb-shakshuka",
+        "dinner-vegetarian-suggested-shakshuka"
       ]
     },
     {
@@ -9559,8 +9802,7 @@
     {
       "ingredient": "large ginger",
       "recipe_ids": [
-        "dinner-meat-mealdb-beef-pho",
-        "dinner-soup-or-stew-suggested-vietnamese-pho"
+        "dinner-meat-mealdb-beef-pho"
       ]
     },
     {
@@ -9581,6 +9823,7 @@
         "dinner-bowls-mealdb-prawn-fennel-bisque",
         "dinner-bowls-mealdb-turkey-meatloaf",
         "dinner-bowls-suggested-chicken-tikka-masala",
+        "dinner-bowls-suggested-thai-green-curry",
         "dinner-bowls-suggested-vegetable-curry",
         "dinner-handheld-suggested-sausage-and-peppers",
         "dinner-meat-braised-short-ribs",
@@ -9595,20 +9838,29 @@
         "dinner-meat-mealdb-keleya-zaara",
         "dinner-meat-mealdb-pork-cassoulet",
         "dinner-meat-mealdb-turkish-lamb-pilau",
+        "dinner-meat-round-steak-stroganoff",
+        "dinner-meat-stew",
         "dinner-meat-suggested-butter-chicken",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-rice-or-pasta-penne-lasagne",
         "dinner-rice-or-pasta-suggested-one-pot-chicken-and-rice",
         "dinner-rice-or-pasta-zucchini-and-squash-lasagne",
         "dinner-seafood-mealdb-salt-cod-tortilla",
         "dinner-soup-or-stew-cheddar-broccoli-soup",
         "dinner-soup-or-stew-chicken-wild-rice-soup",
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
         "dinner-soup-or-stew-suggested-black-bean-soup",
         "dinner-soup-or-stew-suggested-butternut-squash-soup",
-        "dinner-soup-or-stew-suggested-vietnamese-pho",
+        "dinner-soup-or-stew-suggested-clam-chowder",
+        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-cabbage-soup-shchi",
         "dinner-vegetarian-mealdb-koshari",
+        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-suggested-aloo-gobi",
         "dinner-vegetarian-suggested-saag-paneer",
+        "dinner-vegetarian-suggested-shakshuka",
         "lunch-handheld-suggested-black-bean-tacos",
         "lunch-soup-or-stew-suggested-lentil-soup"
       ]
@@ -9630,6 +9882,12 @@
       "ingredient": "large onion grated",
       "recipe_ids": [
         "dinner-meat-suggested-lamb-kofta-with-tzatziki"
+      ]
+    },
+    {
+      "ingredient": "large onion halved",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-vietnamese-pho"
       ]
     },
     {
@@ -9810,6 +10068,8 @@
     {
       "ingredient": "lasagne noodles",
       "recipe_ids": [
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-zucchini-and-squash-lasagne"
       ]
     },
@@ -9924,7 +10184,6 @@
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-smoked-haddock-kedgeree",
         "dinner-bowls-mealdb-baba-ghanoush",
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-meat-mealdb-beef-asado",
         "dinner-meat-mealdb-bistek",
         "dinner-meat-mealdb-chicken-karaage",
@@ -9934,7 +10193,6 @@
         "dinner-meat-mealdb-skillet-apple-pork-chops-with-roasted-sweet-potatoes-zucchini",
         "dinner-meat-mealdb-turkish-lahmacun",
         "dinner-meat-mealdb-turkish-style-lamb",
-        "dinner-meat-pork-chops",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos",
         "dinner-seafood-mealdb-grilled-portuguese-sardines",
         "dinner-vegetarian-mealdb-roast-fennel-and-aubergine-paella"
@@ -9969,6 +10227,7 @@
         "dinner-vegetarian-mealdb-moroccan-carrot-soup",
         "dinner-vegetarian-mealdb-nordic-sm-rrebr-d-with-asparagus-and-horseradish-cream",
         "dinner-vegetarian-mealdb-pomegranate-salad",
+        "lunch-handheld-suggested-egg-salad-sandwich",
         "lunch-handheld-suggested-tuna-salad-sandwich",
         "lunch-handheld-suggested-turkey-and-avocado-wrap"
       ]
@@ -9976,13 +10235,15 @@
     {
       "ingredient": "lemon slices",
       "recipe_ids": [
-        "dinner-rice-or-pasta-salmon-and-rice"
+        "dinner-rice-or-pasta-salmon-and-rice",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus"
       ]
     },
     {
       "ingredient": "lemon wedges",
       "recipe_ids": [
         "dinner-meat-grilled-chicken-with-potato-salad",
+        "dinner-meat-pork-chops",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables"
       ]
     },
@@ -10008,7 +10269,6 @@
         "dinner-meat-mealdb-tom-kha-gai",
         "dinner-meat-mealdb-vietnamese-lamb-shanks-with-sweet-potatoes",
         "dinner-meat-mealdb-vietnamese-pork-salad",
-        "dinner-meat-stew",
         "dinner-seafood-mealdb-tom-yum-soup-with-prawns"
       ]
     },
@@ -10037,6 +10297,7 @@
     {
       "ingredient": "lettuce and tomato",
       "recipe_ids": [
+        "lunch-handheld-suggested-egg-salad-sandwich",
         "lunch-handheld-suggested-tuna-salad-sandwich"
       ]
     },
@@ -10068,10 +10329,8 @@
         "dinner-meat-mealdb-beef-rendang",
         "dinner-meat-mealdb-brown-stew-chicken",
         "dinner-meat-mealdb-jerk-chicken-with-rice-peas",
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-escovitch-fish",
         "dinner-seafood-mealdb-pad-thai",
-        "dinner-soup-or-stew-suggested-vietnamese-pho",
         "dinner-vegetarian-mealdb-chickpea-fajitas",
         "dinner-vegetarian-mealdb-leblebi-soup"
       ]
@@ -10079,6 +10338,7 @@
     {
       "ingredient": "lime juice",
       "recipe_ids": [
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-tacos",
         "dinner-seafood-mealdb-tom-yum-hot-sour-soup-with-prawns",
@@ -10098,6 +10358,18 @@
         "dinner-meat-mealdb-thai-green-chicken-soup",
         "dinner-meat-mealdb-tom-kha-gai",
         "dinner-seafood-mealdb-thai-style-fish-broth-with-greens"
+      ]
+    },
+    {
+      "ingredient": "lime wedges",
+      "recipe_ids": [
+        "lunch-bowls-suggested-asian-noodle-salad"
+      ]
+    },
+    {
+      "ingredient": "lime wedges and cilantro",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai"
       ]
     },
     {
@@ -10160,6 +10432,7 @@
       "ingredient": "long-grain white rice",
       "recipe_ids": [
         "dinner-bowls-chipotle-bowls",
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-rice-or-pasta-suggested-one-pot-chicken-and-rice"
       ]
     },
@@ -10211,6 +10484,7 @@
     {
       "ingredient": "mango",
       "recipe_ids": [
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw"
       ]
     },
@@ -10220,6 +10494,12 @@
         "dinner-baked-casserole-mealdb-beetroot-pancakes",
         "dinner-baked-casserole-mealdb-choc-chip-pecan-pie",
         "dinner-baked-casserole-mealdb-pouding-chomeur"
+      ]
+    },
+    {
+      "ingredient": "maple syrup and fruit",
+      "recipe_ids": [
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes"
       ]
     },
     {
@@ -10241,7 +10521,6 @@
       "ingredient": "marjoram",
       "recipe_ids": [
         "dinner-bowls-mealdb-zemiakov-placky",
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-bigos-hunters-stew",
         "dinner-meat-mealdb-fa-rky",
         "dinner-meat-mealdb-kentucky-fried-chicken"
@@ -10293,6 +10572,7 @@
       "ingredient": "mayonnaise",
       "recipe_ids": [
         "dinner-bowls-mealdb-turkey-b-nh-m",
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-cheeseburgers",
         "dinner-meat-grilled-chicken-with-potato-salad",
@@ -10303,6 +10583,7 @@
         "dinner-vegetarian-mealdb-potato-salad-olivier-salad",
         "dinner-vegetarian-mealdb-tangy-cabbage-slaw",
         "lunch-handheld-suggested-blt-sandwich",
+        "lunch-handheld-suggested-egg-salad-sandwich",
         "lunch-handheld-suggested-tuna-salad-sandwich"
       ]
     },
@@ -10353,8 +10634,6 @@
       "ingredient": "medium carrots",
       "recipe_ids": [
         "dinner-bowls-mealdb-air-fryer-egg-rolls",
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-seafood-mealdb-fish-soup-ukha",
         "dinner-vegetarian-mealdb-vegetarian-casserole"
       ]
@@ -10389,7 +10668,6 @@
     {
       "ingredient": "medium eggs",
       "recipe_ids": [
-        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-banana-pancakes",
         "dinner-baked-casserole-mealdb-battenberg-cake",
         "dinner-meat-mealdb-toad-in-the-hole"
@@ -10398,8 +10676,7 @@
     {
       "ingredient": "medium fennel",
       "recipe_ids": [
-        "dinner-seafood-mealdb-baked-salmon-with-fennel-tomatoes",
-        "dinner-seafood-suggested-baked-salmon-with-asparagus"
+        "dinner-seafood-mealdb-baked-salmon-with-fennel-tomatoes"
       ]
     },
     {
@@ -10470,6 +10747,12 @@
       ]
     },
     {
+      "ingredient": "medium potatoes cut into -inch cubes",
+      "recipe_ids": [
+        "dinner-meat-stew"
+      ]
+    },
+    {
       "ingredient": "medium red onions",
       "recipe_ids": [
         "dinner-meat-mealdb-kenyan-beef-curry",
@@ -10509,6 +10792,12 @@
       ]
     },
     {
+      "ingredient": "medium zucchini",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice"
+      ]
+    },
+    {
       "ingredient": "medium zucchini lengthwise into thin strips",
       "recipe_ids": [
         "breakfast-vegetarian-spicy-pesto-and-cheese-stuffed-zucchini-involtin"
@@ -10539,6 +10828,8 @@
     {
       "ingredient": "milk",
       "recipe_ids": [
+        "breakfast-baked-casserole-big-daddy-biscuits",
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-apam-balik",
         "dinner-baked-casserole-mealdb-beavertails",
         "dinner-baked-casserole-mealdb-beetroot-pancakes",
@@ -10598,7 +10889,6 @@
         "dinner-seafood-mealdb-fiskesuppe-creamy-norwegian-fish-soup",
         "dinner-seafood-mealdb-kedgeree",
         "dinner-seafood-mealdb-three-fish-pie",
-        "dinner-soup-or-stew-suggested-clam-chowder",
         "dinner-vegetarian-mealdb-hodge-podge",
         "dinner-vegetarian-mealdb-spinach-ricotta-cannelloni"
       ]
@@ -10621,8 +10911,7 @@
         "dinner-baked-casserole-mealdb-apricot-turkish-delight-mess",
         "dinner-bowls-mealdb-corba",
         "dinner-meat-mealdb-chicken-quinoa-greek-salad",
-        "dinner-vegetarian-mealdb-spicy-north-african-potato-salad",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-vegetarian-mealdb-spicy-north-african-potato-salad"
       ]
     },
     {
@@ -10709,10 +10998,8 @@
     {
       "ingredient": "muscovado sugar",
       "recipe_ids": [
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-pad-thai",
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -10760,7 +11047,6 @@
     {
       "ingredient": "mustard seeds",
       "recipe_ids": [
-        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-dal-fry"
       ]
     },
@@ -10824,7 +11110,6 @@
       "ingredient": "oil",
       "recipe_ids": [
         "breakfast-baked-casserole-pineapple-zucchini-muffin",
-        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-apam-balik",
         "dinner-baked-casserole-mealdb-banana-pancakes",
         "dinner-bowls-mealdb-jamaican-fried-dumplings",
@@ -10838,8 +11123,7 @@
         "dinner-seafood-mealdb-quick-salt-pepper-squid",
         "dinner-vegetarian-mealdb-baingan-bharta",
         "dinner-vegetarian-mealdb-sukuma-wiki",
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -10848,6 +11132,7 @@
         "breakfast-meat-greek-pitas-with-chicken",
         "breakfast-meat-greek-pitas-with-turkey-meat",
         "breakfast-vegetarian-spicy-pesto-and-cheese-stuffed-zucchini-involtin",
+        "dinner-baked-casserole-homemade-pizza",
         "dinner-baked-casserole-mealdb-tunisian-orange-cake",
         "dinner-baked-casserole-mealdb-yemeni-lahsa-elite-shakshuka",
         "dinner-baked-casserole-suggested-black-bean-enchiladas",
@@ -10868,12 +11153,12 @@
         "dinner-bowls-salmon-veggie-bowls",
         "dinner-bowls-suggested-roasted-vegetable-grain-bowls",
         "dinner-handheld-mealdb-creamy-tomato-soup",
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-sausage-and-peppers",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-braised-short-ribs",
         "dinner-meat-camper-chicken-enchiladas",
         "dinner-meat-chicken-parm",
-        "dinner-meat-chicken-wings",
         "dinner-meat-chili",
         "dinner-meat-grilled-chicken-with-potato-salad",
         "dinner-meat-mealdb-beef-asado",
@@ -10914,10 +11199,14 @@
         "dinner-meat-mealdb-venezuelan-coconut-chicken",
         "dinner-meat-mealdb-venezuelan-shredded-beef",
         "dinner-meat-mealdb-vietnamese-grilled-pork-bun-thit-nuong",
+        "dinner-meat-pork-chops",
+        "dinner-meat-round-steak-stroganoff",
         "dinner-meat-steak-kabobs-deconstructed",
+        "dinner-meat-stew",
         "dinner-meat-suggested-caprese-stuffed-chicken",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-rice-or-pasta-penne-lasagne",
         "dinner-rice-or-pasta-salmon-and-rice",
@@ -10945,6 +11234,7 @@
         "dinner-seafood-mealdb-seafood-rice",
         "dinner-seafood-mealdb-sledz-w-oleju-polish-herrings",
         "dinner-seafood-mealdb-squid-chickpea-chorizo-salad",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-seafood-suggested-mediterranean-baked-cod",
         "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
         "dinner-soup-or-stew-suggested-black-bean-soup",
@@ -10964,6 +11254,7 @@
         "dinner-vegetarian-mealdb-pomegranate-salad",
         "dinner-vegetarian-mealdb-ribollita",
         "dinner-vegetarian-mealdb-roasted-eggplant-with-tahini-pine-nuts-and-lentils",
+        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-mealdb-spanish-tortilla",
         "dinner-vegetarian-mealdb-spicy-arrabiata-penne",
         "dinner-vegetarian-mealdb-spicy-north-african-potato-salad",
@@ -10972,7 +11263,9 @@
         "dinner-vegetarian-mealdb-stuffed-bell-peppers-with-quinoa-and-black-beans",
         "dinner-vegetarian-mealdb-sweet-potato-salad",
         "dinner-vegetarian-mealdb-tortang-talong",
+        "dinner-vegetarian-suggested-shakshuka",
         "lunch-bowls-bang-bang-chicken-salad-with-crispy-rice",
+        "lunch-bowls-suggested-greek-salad-with-chicken",
         "lunch-handheld-suggested-black-bean-tacos",
         "lunch-soup-or-stew-suggested-lentil-soup"
       ]
@@ -11058,7 +11351,7 @@
         "dinner-meat-mealdb-venezuelan-shredded-beef",
         "dinner-meat-mealdb-vietnamese-lamb-shanks-with-sweet-potatoes",
         "dinner-meat-mealdb-zapiekanki",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
+        "dinner-rice-or-pasta-spaghetti",
         "dinner-seafood-mealdb-clam-chorizo-white-bean-stew",
         "dinner-seafood-mealdb-escovitch-fish",
         "dinner-seafood-mealdb-fish-soup-ukha",
@@ -11099,13 +11392,14 @@
     {
       "ingredient": "onion powder",
       "recipe_ids": [
-        "dinner-meat-bbq-in-crockpot"
+        "dinner-meat-bbq-in-crockpot",
+        "dinner-meat-chicken-wings",
+        "dinner-meat-fried-chicken"
       ]
     },
     {
       "ingredient": "onion salt",
       "recipe_ids": [
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-big-mac",
         "dinner-meat-mealdb-general-tsos-chicken",
         "dinner-meat-mealdb-kentucky-fried-chicken"
@@ -11126,9 +11420,6 @@
         "dinner-meat-mealdb-spaghetti-bolognese",
         "dinner-meat-mealdb-steak-and-kidney-pie",
         "dinner-meat-mealdb-traditional-croatian-goulash",
-        "dinner-meat-round-steak-stroganoff",
-        "dinner-rice-or-pasta-spaghetti",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
         "dinner-vegetarian-mealdb-kafteji",
         "dinner-vegetarian-mealdb-potato-salad-olivier-salad"
       ]
@@ -11165,7 +11456,6 @@
       "recipe_ids": [
         "breakfast-meat-white-chicken-chili",
         "dinner-meat-chili",
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-arepa-pelua",
         "dinner-meat-mealdb-kentucky-fried-chicken",
         "dinner-meat-mealdb-matambre-a-la-pizza",
@@ -11179,6 +11469,12 @@
       "ingredient": "oreo cream biscuits",
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-pistachio-kunafa-chocolate-cake-and-cupcakes"
+      ]
+    },
+    {
+      "ingredient": "oyster crackers",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-clam-chowder"
       ]
     },
     {
@@ -11238,14 +11534,19 @@
     {
       "ingredient": "packet fajita seasoning",
       "recipe_ids": [
-        "dinner-meat-mealdb-chicken-fajita-mac-and-cheese",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese"
+        "dinner-meat-mealdb-chicken-fajita-mac-and-cheese"
       ]
     },
     {
       "ingredient": "packet filo pastry",
       "recipe_ids": [
         "dinner-bowls-mealdb-burek"
+      ]
+    },
+    {
+      "ingredient": "packet instant yeast",
+      "recipe_ids": [
+        "dinner-baked-casserole-homemade-pizza"
       ]
     },
     {
@@ -11288,8 +11589,7 @@
       "ingredient": "palm sugar",
       "recipe_ids": [
         "dinner-meat-mealdb-beef-pho",
-        "dinner-seafood-mealdb-vietnamese-prawn-spiralized-rolls",
-        "dinner-soup-or-stew-suggested-vietnamese-pho"
+        "dinner-seafood-mealdb-vietnamese-prawn-spiralized-rolls"
       ]
     },
     {
@@ -11319,7 +11619,6 @@
         "dinner-bowls-mealdb-locro",
         "dinner-bowls-mealdb-mutabbaq",
         "dinner-bowls-suggested-chicken-tikka-masala",
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-arepa-pelua",
         "dinner-meat-mealdb-arroz-al-horno-baked-rice",
         "dinner-meat-mealdb-beef-empanadas",
@@ -11364,6 +11663,12 @@
       ]
     },
     {
+      "ingredient": "parmesan cheese",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-spaghetti"
+      ]
+    },
+    {
       "ingredient": "parmesan cheese grated",
       "recipe_ids": [
         "dinner-rice-or-pasta-suggested-mushroom-risotto"
@@ -11397,12 +11702,10 @@
         "dinner-rice-or-pasta-salmon-and-rice",
         "dinner-rice-or-pasta-suggested-garlic-butter-shrimp-with-pasta",
         "dinner-seafood-mealdb-gambas-al-ajillo",
-        "dinner-soup-or-stew-suggested-clam-chowder",
         "dinner-vegetarian-mealdb-ful-medames",
         "dinner-vegetarian-mealdb-patatas-bravas",
         "dinner-vegetarian-mealdb-roasted-eggplant-with-tahini-pine-nuts-and-lentils",
-        "dinner-vegetarian-mealdb-tamiya",
-        "lunch-handheld-suggested-egg-salad-sandwich"
+        "dinner-vegetarian-mealdb-tamiya"
       ]
     },
     {
@@ -11420,11 +11723,21 @@
     {
       "ingredient": "parsley for garnish",
       "recipe_ids": [
+        "dinner-meat-round-steak-stroganoff",
         "dinner-meat-steak-kabobs-deconstructed",
+        "dinner-meat-stew",
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-rice-or-pasta-suggested-mushroom-risotto",
         "dinner-rice-or-pasta-tortellini-with-sausage-spinach-mushrooms-lemon",
         "dinner-soup-or-stew-chicken-wild-rice-soup",
         "lunch-soup-or-stew-suggested-lentil-soup"
+      ]
+    },
+    {
+      "ingredient": "parsley or cilantro for garnish",
+      "recipe_ids": [
+        "dinner-vegetarian-mealdb-shakshuka",
+        "dinner-vegetarian-suggested-shakshuka"
       ]
     },
     {
@@ -11518,7 +11831,6 @@
       "ingredient": "peas",
       "recipe_ids": [
         "dinner-meat-mealdb-chicken-fried-rice",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-vegetarian-mealdb-egg-drop-soup",
         "dinner-vegetarian-mealdb-hodge-podge"
       ]
@@ -11642,7 +11954,6 @@
     {
       "ingredient": "pinch baking powder",
       "recipe_ids": [
-        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-banana-pancakes"
       ]
     },
@@ -11672,8 +11983,7 @@
       "ingredient": "pinch cayenne pepper",
       "recipe_ids": [
         "dinner-bowls-mealdb-baba-ghanoush",
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -11950,7 +12260,8 @@
         "dinner-meat-mealdb-shawarma",
         "dinner-meat-mealdb-turkish-style-lamb",
         "dinner-vegetarian-mealdb-falafel-pita-sandwich-with-tahini-sauce",
-        "dinner-vegetarian-mealdb-roast-aubergine-with-goat-s-cheese-toasted-flatbread"
+        "dinner-vegetarian-mealdb-roast-aubergine-with-goat-s-cheese-toasted-flatbread",
+        "lunch-bowls-suggested-greek-salad-with-chicken"
       ]
     },
     {
@@ -11973,6 +12284,12 @@
       ]
     },
     {
+      "ingredient": "pizza sauce or marinara",
+      "recipe_ids": [
+        "dinner-baked-casserole-homemade-pizza"
+      ]
+    },
+    {
       "ingredient": "plain flour",
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-polish-chocolate-walnut-cake",
@@ -11983,7 +12300,6 @@
         "dinner-meat-mealdb-katsu-chicken-curry",
         "dinner-meat-mealdb-pork-sauerkraut-goulash",
         "dinner-meat-mealdb-red-peas-soup",
-        "dinner-meat-round-steak-stroganoff",
         "dinner-rice-or-pasta-mealdb-grilled-mac-and-cheese-sandwich",
         "dinner-rice-or-pasta-mealdb-venetian-duck-ragu",
         "dinner-seafood-mealdb-fish-pie",
@@ -12059,8 +12375,7 @@
         "dinner-meat-mealdb-portuguese-barbecued-pork-febras-assadas",
         "dinner-meat-mealdb-skillet-apple-pork-chops-with-roasted-sweet-potatoes-zucchini",
         "dinner-meat-mealdb-vietnamese-grilled-pork-bun-thit-nuong",
-        "dinner-meat-mealdb-wontons",
-        "dinner-meat-pork-chops"
+        "dinner-meat-mealdb-wontons"
       ]
     },
     {
@@ -12104,7 +12419,6 @@
       "ingredient": "pot sour cream",
       "recipe_ids": [
         "dinner-bowls-mealdb-pierogi-polish-dumplings",
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos"
       ]
     },
@@ -12146,7 +12460,6 @@
         "dinner-meat-mealdb-spanish-chicken-pie",
         "dinner-meat-mealdb-stamppot",
         "dinner-meat-mealdb-vegetable-shepherds-pie",
-        "dinner-meat-pork-chops",
         "dinner-seafood-mealdb-three-fish-pie",
         "dinner-vegetarian-mealdb-beetroot-soup-borscht",
         "dinner-vegetarian-mealdb-potato-salad-olivier-salad"
@@ -12221,7 +12534,6 @@
     {
       "ingredient": "quarts neutral frying oil",
       "recipe_ids": [
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-kentucky-fried-chicken"
       ]
     },
@@ -12304,7 +12616,15 @@
       "recipe_ids": [
         "dinner-bowls-suggested-roasted-vegetable-grain-bowls",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables",
+        "dinner-vegetarian-mealdb-shakshuka",
+        "dinner-vegetarian-suggested-shakshuka",
         "dinner-vegetarian-suggested-veggie-stir-fry-with-tofu"
+      ]
+    },
+    {
+      "ingredient": "red bell pepper thinly",
+      "recipe_ids": [
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -12320,6 +12640,12 @@
         "dinner-meat-mealdb-rosemary-braised-red-cabbage-with-kabanos",
         "dinner-vegetarian-mealdb-tangy-cabbage-slaw",
         "dinner-vegetarian-mealdb-tangy-carrot-cabbage-onion-salad"
+      ]
+    },
+    {
+      "ingredient": "red chili powder",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-dal-tadka"
       ]
     },
     {
@@ -12342,7 +12668,6 @@
         "dinner-meat-mealdb-vietnamese-lamb-shanks-with-sweet-potatoes",
         "dinner-meat-mealdb-vietnamese-pork-salad",
         "dinner-meat-mealdb-vietnamese-style-caramel-pork",
-        "dinner-meat-stew",
         "dinner-rice-or-pasta-mealdb-pilchard-puttanesca",
         "dinner-seafood-mealdb-grilled-portuguese-sardines",
         "dinner-seafood-mealdb-prawn-noodle-salad-with-crispy-shallots",
@@ -12360,9 +12685,7 @@
         "dinner-vegetarian-mealdb-tangy-carrot-cabbage-onion-salad",
         "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
         "dinner-vegetarian-mealdb-tofu-greens-cashew-stir-fry",
-        "dinner-vegetarian-mealdb-vietnamese-veg-parcels",
-        "lunch-bowls-suggested-asian-noodle-salad",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-vegetarian-mealdb-vietnamese-veg-parcels"
       ]
     },
     {
@@ -12416,6 +12739,7 @@
       "recipe_ids": [
         "breakfast-meat-greek-pitas-with-chicken",
         "breakfast-meat-greek-pitas-with-turkey-meat",
+        "lunch-bowls-suggested-greek-salad-with-chicken",
         "lunch-handheld-suggested-turkey-and-avocado-wrap"
       ]
     },
@@ -12433,7 +12757,6 @@
         "dinner-meat-mealdb-turkish-lahmacun",
         "dinner-meat-mealdb-turkish-style-lamb",
         "dinner-meat-mealdb-vietnamese-chicken-salad",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-seafood-mealdb-mee-goreng-mamak",
         "dinner-seafood-mealdb-prawn-noodle-salad-with-crispy-shallots",
         "dinner-seafood-mealdb-salt-pepper-squid",
@@ -12441,14 +12764,16 @@
         "dinner-seafood-mealdb-tuna-nicoise",
         "dinner-vegetarian-mealdb-algerian-flafla-bell-pepper-salad",
         "dinner-vegetarian-mealdb-falafel-pita-sandwich-with-tahini-sauce",
-        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-mealdb-tahini-lentils",
         "dinner-vegetarian-mealdb-tangy-carrot-cabbage-onion-salad",
         "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "dinner-vegetarian-mealdb-vegetarian-shakshuka",
-        "dinner-vegetarian-suggested-shakshuka",
-        "lunch-bowls-suggested-asian-noodle-salad",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-vegetarian-mealdb-vegetarian-shakshuka"
+      ]
+    },
+    {
+      "ingredient": "red or yellow lentils rinsed",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-dal-tadka"
       ]
     },
     {
@@ -12489,7 +12814,6 @@
         "dinner-seafood-mealdb-squid-chickpea-chorizo-salad",
         "dinner-soup-or-stew-chicken-tortilla-soup",
         "dinner-soup-or-stew-chicken-tortilla-soup-in-crock-pot",
-        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-dal-fry",
         "dinner-vegetarian-mealdb-proven-al-omelette-cake",
         "dinner-vegetarian-mealdb-vegetarian-casserole",
@@ -12560,7 +12884,8 @@
         "dinner-meat-mealdb-warm-roast-asparagus-salad",
         "dinner-meat-steak-kabobs-deconstructed",
         "dinner-vegetarian-mealdb-chickpea-fajitas",
-        "dinner-vegetarian-mealdb-ratatouille"
+        "dinner-vegetarian-mealdb-ratatouille",
+        "lunch-bowls-suggested-greek-salad-with-chicken"
       ]
     },
     {
@@ -12604,6 +12929,12 @@
       ]
     },
     {
+      "ingredient": "rice noodles or soba noodles",
+      "recipe_ids": [
+        "lunch-bowls-suggested-asian-noodle-salad"
+      ]
+    },
+    {
       "ingredient": "rice or quinoa cooked",
       "recipe_ids": [
         "dinner-bowls-salmon-veggie-bowls"
@@ -12631,7 +12962,8 @@
         "dinner-rice-or-pasta-suggested-dan-dan-noodles",
         "dinner-seafood-mealdb-salt-pepper-squid",
         "dinner-seafood-mealdb-vietnamese-prawn-spiralized-rolls",
-        "dinner-vegetarian-mealdb-vietnamese-veg-parcels"
+        "dinner-vegetarian-mealdb-vietnamese-veg-parcels",
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -12656,6 +12988,8 @@
       "ingredient": "ricotta cheese",
       "recipe_ids": [
         "breakfast-vegetarian-spicy-pesto-and-cheese-stuffed-zucchini-involtin",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-penne-lasagne",
         "dinner-rice-or-pasta-zucchini-and-squash-lasagne"
       ]
@@ -12679,15 +13013,34 @@
       ]
     },
     {
+      "ingredient": "ripe bananas mashed",
+      "recipe_ids": [
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes"
+      ]
+    },
+    {
       "ingredient": "roasted peanut",
       "recipe_ids": [
         "dinner-seafood-mealdb-prawn-noodle-salad-with-crispy-shallots"
       ]
     },
     {
+      "ingredient": "roasted peanuts",
+      "recipe_ids": [
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
+        "lunch-bowls-suggested-asian-noodle-salad"
+      ]
+    },
+    {
       "ingredient": "roasted peanuts for garnish",
       "recipe_ids": [
         "dinner-rice-or-pasta-suggested-dan-dan-noodles"
+      ]
+    },
+    {
+      "ingredient": "rolled oats",
+      "recipe_ids": [
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes"
       ]
     },
     {
@@ -12704,6 +13057,12 @@
       ]
     },
     {
+      "ingredient": "round steak thinly",
+      "recipe_ids": [
+        "dinner-meat-round-steak-stroganoff"
+      ]
+    },
+    {
       "ingredient": "saffron",
       "recipe_ids": [
         "dinner-meat-mealdb-keleya-zaara"
@@ -12712,7 +13071,6 @@
     {
       "ingredient": "sage",
       "recipe_ids": [
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-kentucky-fried-chicken",
         "dinner-meat-mealdb-vegetable-shepherds-pie"
       ]
@@ -12737,7 +13095,8 @@
       "recipe_ids": [
         "dinner-bowls-salmon-veggie-bowls",
         "dinner-bowls-suggested-teriyaki-salmon-bowls",
-        "dinner-rice-or-pasta-salmon-and-rice"
+        "dinner-rice-or-pasta-salmon-and-rice",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus"
       ]
     },
     {
@@ -12749,8 +13108,11 @@
     {
       "ingredient": "salt",
       "recipe_ids": [
+        "breakfast-baked-casserole-big-daddy-biscuits",
         "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins",
         "breakfast-baked-casserole-pineapple-zucchini-muffin",
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
+        "dinner-baked-casserole-homemade-pizza",
         "dinner-baked-casserole-mealdb-apam-balik",
         "dinner-baked-casserole-mealdb-bleskiver",
         "dinner-baked-casserole-mealdb-bread-omelette",
@@ -12799,6 +13161,7 @@
         "dinner-bowls-suggested-chicken-tikka-masala",
         "dinner-bowls-suggested-vegetable-curry",
         "dinner-meat-bbq-in-crockpot",
+        "dinner-meat-chicken-wings",
         "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-algerian-kefta-meatballs",
         "dinner-meat-mealdb-asado",
@@ -12853,9 +13216,7 @@
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf",
         "dinner-meat-suggested-butter-chicken",
         "dinner-rice-or-pasta-hamburger-stroganoff",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-rice-or-pasta-mealdb-lasagna-sandwiches",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-seafood-mealdb-jamaican-curry-shrimp-recipe",
         "dinner-seafood-mealdb-jamaican-pepper-shrimp",
         "dinner-seafood-mealdb-mediterranean-pasta-salad",
@@ -12900,6 +13261,7 @@
         "dinner-bowls-salmon-veggie-bowls",
         "dinner-bowls-suggested-roasted-vegetable-grain-bowls",
         "dinner-handheld-lettuce-wraps",
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-sausage-and-peppers",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-braised-short-ribs",
@@ -12909,14 +13271,22 @@
         "dinner-meat-chili",
         "dinner-meat-deconstructed-steak-sandwiches-with-cheese",
         "dinner-meat-grilled-chicken-with-potato-salad",
+        "dinner-meat-pork-chops",
+        "dinner-meat-round-steak-stroganoff",
         "dinner-meat-steak-kabobs-deconstructed",
+        "dinner-meat-stew",
         "dinner-meat-suggested-caprese-stuffed-chicken",
         "dinner-meat-suggested-japanese-chicken-katsu",
         "dinner-meat-suggested-lamb-kofta-with-tzatziki",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables",
+        "dinner-rice-or-pasta-homemade-mac-n-cheese",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
+        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-rice-or-pasta-penne-lasagne",
         "dinner-rice-or-pasta-salmon-and-rice",
         "dinner-rice-or-pasta-suggested-caprese-pasta",
+        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-rice-or-pasta-suggested-garlic-butter-shrimp-with-pasta",
         "dinner-rice-or-pasta-suggested-mushroom-risotto",
         "dinner-rice-or-pasta-suggested-one-pot-chicken-and-rice",
@@ -12924,13 +13294,20 @@
         "dinner-rice-or-pasta-tortellini-with-pesto-and-shrimp-and-spinach",
         "dinner-rice-or-pasta-tortellini-with-sausage-spinach-mushrooms-lemon",
         "dinner-rice-or-pasta-zucchini-and-squash-lasagne",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-seafood-suggested-mediterranean-baked-cod",
         "dinner-soup-or-stew-cheddar-broccoli-soup",
         "dinner-soup-or-stew-chicken-wild-rice-soup",
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
         "dinner-soup-or-stew-suggested-black-bean-soup",
         "dinner-soup-or-stew-suggested-butternut-squash-soup",
+        "dinner-soup-or-stew-suggested-clam-chowder",
+        "dinner-vegetarian-mealdb-shakshuka",
+        "dinner-vegetarian-suggested-shakshuka",
+        "lunch-bowls-suggested-greek-salad-with-chicken",
         "lunch-handheld-suggested-black-bean-tacos",
         "lunch-handheld-suggested-blt-sandwich",
+        "lunch-handheld-suggested-egg-salad-sandwich",
         "lunch-handheld-suggested-quesadillas",
         "lunch-handheld-suggested-tuna-salad-sandwich",
         "lunch-handheld-suggested-turkey-and-avocado-wrap",
@@ -12997,6 +13374,7 @@
         "dinner-meat-mealdb-ma-po-tofu",
         "dinner-meat-mealdb-soy-glazed-meatloaves-with-wasabi-mashed-potatoes-roasted-car",
         "dinner-meat-mealdb-venezuelan-sancocho",
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-rice-or-pasta-suggested-dan-dan-noodles",
         "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-rice-or-pasta-suggested-shrimp-fried-rice",
@@ -13005,7 +13383,8 @@
         "dinner-seafood-mealdb-singapore-noodles-with-shrimp",
         "dinner-soup-or-stew-suggested-miso-soup-with-tofu-and-vegetables",
         "dinner-vegetarian-mealdb-sichuan-eggplant",
-        "dinner-vegetarian-mealdb-silken-tofu-with-sesame-soy-sauce"
+        "dinner-vegetarian-mealdb-silken-tofu-with-sesame-soy-sauce",
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -13108,10 +13487,12 @@
         "dinner-bowls-suggested-teriyaki-salmon-bowls",
         "dinner-handheld-lettuce-wraps",
         "dinner-meat-beef-and-broccoli",
+        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-rice-or-pasta-suggested-shrimp-fried-rice",
         "dinner-soup-or-stew-suggested-miso-soup-with-tofu-and-vegetables",
         "dinner-vegetarian-stir-fry",
-        "dinner-vegetarian-suggested-veggie-stir-fry-with-tofu"
+        "dinner-vegetarian-suggested-veggie-stir-fry-with-tofu",
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -13149,7 +13530,6 @@
         "dinner-meat-mealdb-szechuan-beef",
         "dinner-meat-mealdb-vietnamese-pork-salad",
         "dinner-meat-mealdb-wontons",
-        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-seafood-mealdb-noodle-bowl-salad",
         "dinner-seafood-mealdb-shrimp-chow-fun",
         "dinner-seafood-mealdb-shrimp-with-snow-peas",
@@ -13174,6 +13554,7 @@
         "dinner-bowls-suggested-korean-beef-bulgogi-bowls",
         "dinner-bowls-suggested-teriyaki-salmon-bowls",
         "dinner-meat-beef-and-broccoli",
+        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-rice-or-pasta-suggested-shrimp-fried-rice",
         "dinner-vegetarian-suggested-veggie-stir-fry-with-tofu"
       ]
@@ -13217,6 +13598,7 @@
     {
       "ingredient": "sharp cheddar cheese shredded",
       "recipe_ids": [
+        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-soup-or-stew-cheddar-broccoli-soup"
       ]
     },
@@ -13245,8 +13627,7 @@
         "dinner-meat-mealdb-chorizo-soft-boiled-egg-salad",
         "dinner-meat-mealdb-chorizo-tomato-salad",
         "dinner-seafood-mealdb-clam-chorizo-white-bean-stew",
-        "dinner-vegetarian-mealdb-sweet-potato-salad",
-        "lunch-handheld-suggested-egg-salad-sandwich"
+        "dinner-vegetarian-mealdb-sweet-potato-salad"
       ]
     },
     {
@@ -13277,6 +13658,7 @@
     {
       "ingredient": "shredded cabbage",
       "recipe_ids": [
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw"
       ]
     },
@@ -13284,6 +13666,12 @@
       "ingredient": "shredded cabbage and steamed rice",
       "recipe_ids": [
         "dinner-meat-suggested-japanese-chicken-katsu"
+      ]
+    },
+    {
+      "ingredient": "shredded carrots",
+      "recipe_ids": [
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -13320,14 +13708,12 @@
     {
       "ingredient": "shredded ginger",
       "recipe_ids": [
-        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-dal-fry"
       ]
     },
     {
       "ingredient": "shredded little gem lettuce",
       "recipe_ids": [
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos"
       ]
     },
@@ -13373,16 +13759,24 @@
       "ingredient": "shredded mozzarella cheese",
       "recipe_ids": [
         "breakfast-vegetarian-spicy-pesto-and-cheese-stuffed-zucchini-involtin",
+        "dinner-baked-casserole-homemade-pizza",
         "dinner-baked-casserole-suggested-eggplant-parmesan",
         "dinner-meat-chicken-parm",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-penne-lasagne",
         "dinner-rice-or-pasta-zucchini-and-squash-lasagne"
       ]
     },
     {
+      "ingredient": "shredded purple cabbage",
+      "recipe_ids": [
+        "lunch-bowls-suggested-asian-noodle-salad"
+      ]
+    },
+    {
       "ingredient": "shredded spring onions",
       "recipe_ids": [
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos"
       ]
     },
@@ -13454,8 +13848,7 @@
       "recipe_ids": [
         "dinner-meat-mealdb-beef-and-broccoli-stir-fry",
         "dinner-meat-mealdb-chivito-sandwich",
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -13517,7 +13910,8 @@
     {
       "ingredient": "slices bacon",
       "recipe_ids": [
-        "dinner-rice-or-pasta-mealdb-lasagna-sandwiches"
+        "dinner-rice-or-pasta-mealdb-lasagna-sandwiches",
+        "dinner-soup-or-stew-suggested-clam-chowder"
       ]
     },
     {
@@ -13542,9 +13936,21 @@
       ]
     },
     {
+      "ingredient": "slices bread or croissants",
+      "recipe_ids": [
+        "lunch-handheld-suggested-egg-salad-sandwich"
+      ]
+    },
+    {
       "ingredient": "slices cheddar or american cheese",
       "recipe_ids": [
         "dinner-meat-cheeseburgers"
+      ]
+    },
+    {
+      "ingredient": "slices cheddar or gruyere cheese",
+      "recipe_ids": [
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
       ]
     },
     {
@@ -13639,6 +14045,12 @@
       ]
     },
     {
+      "ingredient": "slices thick-cut bread",
+      "recipe_ids": [
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+      ]
+    },
+    {
       "ingredient": "slices thick-cut bread toasted",
       "recipe_ids": [
         "breakfast-vegetarian-suggested-avocado-toast-with-egg"
@@ -13677,8 +14089,7 @@
     {
       "ingredient": "small birds-eye chillies",
       "recipe_ids": [
-        "dinner-meat-mealdb-beef-pho",
-        "dinner-soup-or-stew-suggested-vietnamese-pho"
+        "dinner-meat-mealdb-beef-pho"
       ]
     },
     {
@@ -13734,6 +14145,7 @@
     {
       "ingredient": "small corn or flour tortillas",
       "recipe_ids": [
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "lunch-handheld-suggested-black-bean-tacos"
       ]
@@ -13785,7 +14197,6 @@
       "ingredient": "small finely onion",
       "recipe_ids": [
         "dinner-meat-mealdb-chicken-fajita-mac-and-cheese",
-        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-seafood-mealdb-fish-stew-with-rouille",
         "dinner-vegetarian-mealdb-patatas-bravas",
         "dinner-vegetarian-mealdb-stuffed-bell-peppers-with-quinoa-and-black-beans"
@@ -13824,8 +14235,7 @@
     {
       "ingredient": "small lettuce",
       "recipe_ids": [
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -13945,18 +14355,26 @@
         "breakfast-meat-greek-pitas-with-turkey-meat",
         "dinner-bowls-chipotle-bowls",
         "dinner-bowls-mealdb-spanish-meatballs-with-clams-chorizo-squid",
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-bbq-in-crockpot",
+        "dinner-meat-chicken-wings",
         "dinner-meat-chili",
+        "dinner-meat-fried-chicken",
         "dinner-meat-grilled-chicken-with-potato-salad",
         "dinner-meat-mealdb-chicken-shawarma-with-homemade-garlic-herb-yoghurt-sauce",
         "dinner-meat-mealdb-crock-pot-chicken-baked-tacos",
+        "dinner-meat-pork-chops",
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf",
         "dinner-meat-steak-kabobs-deconstructed",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables",
+        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-rice-or-pasta-suggested-one-pot-chicken-and-rice",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-soup-or-stew-suggested-black-bean-soup",
+        "dinner-vegetarian-mealdb-shakshuka",
         "dinner-vegetarian-mealdb-smoky-lentil-chili-with-squash",
+        "dinner-vegetarian-suggested-shakshuka",
         "lunch-handheld-suggested-black-bean-tacos",
         "lunch-soup-or-stew-suggested-lentil-soup"
       ]
@@ -13986,11 +14404,13 @@
         "dinner-baked-casserole-mealdb-new-york-cheesecake",
         "dinner-baked-casserole-mealdb-strawberries-romanoff",
         "dinner-bowls-mealdb-mushroom-soup-with-buckwheat",
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-meat-mealdb-15-minute-chicken-halloumi-burgers",
         "dinner-meat-mealdb-crock-pot-chicken-baked-tacos",
         "dinner-meat-mealdb-french-onion-chicken-with-roasted-carrots-mashed-potatoes",
         "dinner-meat-mealdb-mini-chilli-beef-pies",
         "dinner-meat-mealdb-pork-sauerkraut-goulash",
+        "dinner-meat-round-steak-stroganoff",
         "dinner-meat-tacos",
         "dinner-rice-or-pasta-mealdb-lasagna-sandwiches",
         "dinner-vegetarian-mealdb-cucumber-fennel-salad",
@@ -14070,6 +14490,7 @@
         "dinner-meat-steak-kabobs-deconstructed",
         "dinner-meat-suggested-japanese-chicken-katsu",
         "dinner-rice-or-pasta-salmon-and-rice",
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-rice-or-pasta-suggested-dan-dan-noodles",
         "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-rice-or-pasta-suggested-shrimp-fried-rice",
@@ -14084,6 +14505,7 @@
         "dinner-seafood-mealdb-singapore-noodles-with-shrimp",
         "dinner-seafood-mealdb-spicy-thai-prawn-noodles",
         "dinner-seafood-mealdb-thai-fried-rice-with-prawns-peas",
+        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-soup-or-stew-suggested-miso-soup-with-tofu-and-vegetables",
         "dinner-vegetarian-mealdb-sichuan-eggplant",
         "dinner-vegetarian-mealdb-silken-tofu-with-sesame-soy-sauce",
@@ -14091,7 +14513,8 @@
         "dinner-vegetarian-mealdb-vietnamese-style-veggie-hotpot",
         "dinner-vegetarian-stir-fry",
         "dinner-vegetarian-suggested-veggie-stir-fry-with-tofu",
-        "lunch-bowls-bang-bang-chicken-salad-with-crispy-rice"
+        "lunch-bowls-bang-bang-chicken-salad-with-crispy-rice",
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -14127,13 +14550,6 @@
       ]
     },
     {
-      "ingredient": "spinkling feta",
-      "recipe_ids": [
-        "dinner-vegetarian-mealdb-shakshuka",
-        "dinner-vegetarian-suggested-shakshuka"
-      ]
-    },
-    {
       "ingredient": "spinkling flour",
       "recipe_ids": [
         "dinner-vegetarian-mealdb-tamiya"
@@ -14155,7 +14571,6 @@
     {
       "ingredient": "spinkling vanilla extract",
       "recipe_ids": [
-        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-mealdb-banana-pancakes"
       ]
     },
@@ -14260,7 +14675,6 @@
         "dinner-meat-mealdb-beef-bourguignon",
         "dinner-meat-mealdb-chorizo-tomato-salad",
         "dinner-meat-mealdb-spanish-beans-with-chicken-chorizo",
-        "dinner-soup-or-stew-suggested-clam-chowder",
         "dinner-vegetarian-mealdb-pisto-con-huevos"
       ]
     },
@@ -14290,6 +14704,12 @@
       ]
     },
     {
+      "ingredient": "sprigs rosemary or thyme",
+      "recipe_ids": [
+        "dinner-meat-pork-chops"
+      ]
+    },
+    {
       "ingredient": "sprigs thyme",
       "recipe_ids": [
         "dinner-bowls-mealdb-callaloo-and-saltfish",
@@ -14303,6 +14723,8 @@
         "dinner-meat-mealdb-jamaican-curry-goat",
         "dinner-meat-mealdb-jerk-chicken-with-rice-peas",
         "dinner-meat-mealdb-red-peas-soup",
+        "dinner-meat-stew",
+        "dinner-rice-or-pasta-spaghetti",
         "dinner-seafood-mealdb-escovitch-fish",
         "dinner-seafood-mealdb-jamaican-curry-shrimp-recipe",
         "dinner-seafood-mealdb-jamaican-pepper-shrimp",
@@ -14340,7 +14762,6 @@
         "dinner-seafood-mealdb-shrimp-chow-fun",
         "dinner-seafood-mealdb-thai-curry-noodle-soup",
         "dinner-seafood-mealdb-tuna-and-egg-briks",
-        "dinner-soup-or-stew-suggested-vietnamese-pho",
         "dinner-vegetarian-mealdb-chinese-tomato-egg-stir-fry",
         "dinner-vegetarian-mealdb-egg-drop-soup",
         "dinner-vegetarian-mealdb-jamaican-instant-pot-rice-and-beans",
@@ -14464,7 +14885,10 @@
     {
       "ingredient": "sriracha",
       "recipe_ids": [
-        "dinner-handheld-lettuce-wraps"
+        "dinner-handheld-lettuce-wraps",
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
+        "dinner-soup-or-stew-suggested-vietnamese-pho",
+        "lunch-bowls-suggested-asian-noodle-salad"
       ]
     },
     {
@@ -14486,12 +14910,20 @@
         "dinner-meat-grilled-chicken-with-potato-salad",
         "dinner-soup-or-stew-chicken-wild-rice-soup",
         "dinner-soup-or-stew-suggested-black-bean-soup",
+        "dinner-soup-or-stew-suggested-clam-chowder",
         "lunch-soup-or-stew-suggested-lentil-soup"
+      ]
+    },
+    {
+      "ingredient": "stalks celery cut into -inch pieces",
+      "recipe_ids": [
+        "dinner-meat-stew"
       ]
     },
     {
       "ingredient": "stalks celery finely",
       "recipe_ids": [
+        "lunch-handheld-suggested-egg-salad-sandwich",
         "lunch-handheld-suggested-tuna-salad-sandwich"
       ]
     },
@@ -14526,13 +14958,6 @@
       ]
     },
     {
-      "ingredient": "stick celery",
-      "recipe_ids": [
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne"
-      ]
-    },
-    {
       "ingredient": "stick cinnamon",
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-portuguese-custard-tarts"
@@ -14543,8 +14968,7 @@
       "recipe_ids": [
         "dinner-bowls-mealdb-french-lentils-with-garlic-and-thyme",
         "dinner-handheld-mealdb-creamy-tomato-soup",
-        "dinner-meat-mealdb-chicken-parmentier",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+        "dinner-meat-mealdb-chicken-parmentier"
       ]
     },
     {
@@ -14606,6 +15030,7 @@
     {
       "ingredient": "sugar",
       "recipe_ids": [
+        "dinner-baked-casserole-homemade-pizza",
         "dinner-baked-casserole-mealdb-beavertails",
         "dinner-baked-casserole-mealdb-caribbean-tamarind-balls",
         "dinner-baked-casserole-mealdb-carrot-cake",
@@ -14636,7 +15061,6 @@
         "dinner-bowls-mealdb-purple-sprouting-broccoli-tempura-with-nuoc-cham",
         "dinner-bowls-mealdb-shawarma-bread",
         "dinner-bowls-mealdb-syrian-bread",
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-ayam-percik",
         "dinner-meat-mealdb-bbq-pork-sloppy-joes",
         "dinner-meat-mealdb-beef-lo-mein",
@@ -14654,12 +15078,11 @@
         "dinner-meat-mealdb-szechuan-beef",
         "dinner-meat-mealdb-thai-green-curry",
         "dinner-meat-mealdb-venezuelan-coconut-chicken",
-        "dinner-meat-pork-chops",
         "dinner-rice-or-pasta-mealdb-venetian-duck-ragu",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice",
         "dinner-seafood-mealdb-egg-foo-young",
         "dinner-seafood-mealdb-recheado-masala-fish",
-        "dinner-soup-or-stew-suggested-dal-tadka",
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
+        "dinner-soup-or-stew-suggested-vietnamese-pho",
         "dinner-soup-or-stew-wonton-soup",
         "dinner-vegetarian-mealdb-chinese-tomato-egg-stir-fry",
         "dinner-vegetarian-mealdb-cucumber-fennel-salad",
@@ -14694,7 +15117,6 @@
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-churros",
         "dinner-bowls-mealdb-challah",
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-adana-kebab",
         "dinner-meat-mealdb-barbecue-pork-buns",
         "dinner-meat-mealdb-borsch",
@@ -14711,8 +15133,7 @@
         "dinner-vegetarian-mealdb-sauerkraut-pierogii",
         "dinner-vegetarian-mealdb-spiced-tortilla",
         "dinner-vegetarian-mealdb-thai-pumpkin-soup",
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -14868,6 +15289,7 @@
       "ingredient": "tamarind paste",
       "recipe_ids": [
         "dinner-meat-mealdb-massaman-beef-curry",
+        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-nasi-lemak"
       ]
     },
@@ -14912,7 +15334,6 @@
       "ingredient": "tbls olive oil",
       "recipe_ids": [
         "dinner-meat-mealdb-beef-stroganoff",
-        "dinner-meat-round-steak-stroganoff",
         "dinner-rice-or-pasta-mealdb-pilchard-puttanesca",
         "dinner-rice-or-pasta-mealdb-venetian-duck-ragu",
         "dinner-vegetarian-mealdb-smoky-lentil-chili-with-squash"
@@ -14921,8 +15342,7 @@
     {
       "ingredient": "tbls plain flour",
       "recipe_ids": [
-        "dinner-handheld-mealdb-clam-chowder",
-        "dinner-soup-or-stew-suggested-clam-chowder"
+        "dinner-handheld-mealdb-clam-chowder"
       ]
     },
     {
@@ -14949,8 +15369,6 @@
       "recipe_ids": [
         "dinner-meat-mealdb-chicken-parmentier",
         "dinner-meat-mealdb-minced-beef-pie",
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-rice-or-pasta-mealdb-pilchard-puttanesca"
       ]
     },
@@ -15027,8 +15445,7 @@
     {
       "ingredient": "tblsp coriander leaves",
       "recipe_ids": [
-        "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles",
-        "dinner-meat-stew"
+        "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles"
       ]
     },
     {
@@ -15098,7 +15515,6 @@
     {
       "ingredient": "tblsp golden syrup",
       "recipe_ids": [
-        "breakfast-baked-casserole-big-daddy-biscuits",
         "dinner-baked-casserole-mealdb-anzac-biscuits"
       ]
     },
@@ -15142,9 +15558,7 @@
       "ingredient": "tblsp honey",
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-chocolate-avocado-mousse",
-        "dinner-meat-mealdb-lamb-tagine",
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne"
+        "dinner-meat-mealdb-lamb-tagine"
       ]
     },
     {
@@ -15214,9 +15628,7 @@
         "dinner-meat-mealdb-spanish-style-slow-cooked-lamb-shoulder-beans",
         "dinner-meat-mealdb-sticky-chicken",
         "dinner-meat-mealdb-thai-chicken-cakes-with-sweet-chilli-sauce",
-        "dinner-rice-or-pasta-lasagne",
         "dinner-rice-or-pasta-mealdb-chilli-prawn-linguine",
-        "dinner-rice-or-pasta-mealdb-lasagne",
         "dinner-seafood-mealdb-seafood-fideu",
         "dinner-seafood-mealdb-spanish-rice-prawn-one-pot",
         "dinner-seafood-mealdb-spanish-seafood-rice",
@@ -15289,8 +15701,7 @@
     {
       "ingredient": "tblsp sesame seed",
       "recipe_ids": [
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -15310,7 +15721,6 @@
       "recipe_ids": [
         "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles",
         "dinner-meat-mealdb-sticky-chicken",
-        "dinner-meat-stew",
         "dinner-seafood-mealdb-thai-style-steamed-fish",
         "dinner-vegetarian-mealdb-mushroom-chestnut-rotolo"
       ]
@@ -15319,8 +15729,7 @@
       "ingredient": "tblsp sugar",
       "recipe_ids": [
         "dinner-handheld-mealdb-creamy-tomato-soup",
-        "dinner-meat-mealdb-drunken-noodles-pad-kee-mao",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+        "dinner-meat-mealdb-drunken-noodles-pad-kee-mao"
       ]
     },
     {
@@ -15356,7 +15765,6 @@
         "dinner-meat-mealdb-chicken-chorizo-rice-pot",
         "dinner-meat-mealdb-cumberland-pie",
         "dinner-meat-mealdb-pork-cassoulet",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
         "dinner-vegetarian-mealdb-air-fryer-patatas-bravas"
       ]
     },
@@ -15366,15 +15774,13 @@
         "dinner-bowls-mealdb-syrian-bread",
         "dinner-meat-mealdb-cumberland-pie",
         "dinner-meat-mealdb-drunken-noodles-pad-kee-mao",
-        "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles",
-        "dinner-meat-stew"
+        "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles"
       ]
     },
     {
       "ingredient": "tblsp white vinegar",
       "recipe_ids": [
-        "dinner-handheld-mealdb-creamy-tomato-soup",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+        "dinner-handheld-mealdb-creamy-tomato-soup"
       ]
     },
     {
@@ -15485,9 +15891,7 @@
         "dinner-baked-casserole-mealdb-chelsea-buns",
         "dinner-baked-casserole-mealdb-peach-blueberry-grunt",
         "dinner-baked-casserole-mealdb-white-chocolate-creme-brulee",
-        "dinner-seafood-mealdb-sushi",
-        "dinner-vegetarian-mealdb-shakshuka",
-        "dinner-vegetarian-suggested-shakshuka"
+        "dinner-seafood-mealdb-sushi"
       ]
     },
     {
@@ -15519,7 +15923,6 @@
     {
       "ingredient": "tbs cilantro",
       "recipe_ids": [
-        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-dal-fry"
       ]
     },
@@ -15668,7 +16071,6 @@
     {
       "ingredient": "tbs ghee",
       "recipe_ids": [
-        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-dal-fry"
       ]
     },
@@ -15702,7 +16104,6 @@
     {
       "ingredient": "tbs green chilli",
       "recipe_ids": [
-        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-dal-fry"
       ]
     },
@@ -15837,7 +16238,6 @@
         "dinner-seafood-mealdb-grilled-portuguese-sardines",
         "dinner-seafood-mealdb-salmon-avocado-salad",
         "dinner-seafood-mealdb-tuna-and-egg-briks",
-        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-vegetarian-mealdb-beetroot-soup-borscht",
         "dinner-vegetarian-mealdb-eggplant-adobo",
         "dinner-vegetarian-mealdb-gigantes-plaki",
@@ -15846,10 +16246,7 @@
         "dinner-vegetarian-mealdb-moroccan-carrot-soup",
         "dinner-vegetarian-mealdb-proven-al-omelette-cake",
         "dinner-vegetarian-mealdb-ratatouille",
-        "dinner-vegetarian-mealdb-shakshuka",
-        "dinner-vegetarian-mealdb-squash-linguine",
-        "dinner-vegetarian-suggested-shakshuka",
-        "lunch-bowls-suggested-greek-salad-with-chicken"
+        "dinner-vegetarian-mealdb-squash-linguine"
       ]
     },
     {
@@ -15904,7 +16301,6 @@
         "dinner-seafood-mealdb-baked-salmon-with-fennel-tomatoes",
         "dinner-seafood-mealdb-salt-cod-tortilla",
         "dinner-seafood-mealdb-three-fish-pie",
-        "dinner-seafood-suggested-baked-salmon-with-asparagus",
         "dinner-vegetarian-mealdb-gigantes-plaki"
       ]
     },
@@ -16273,8 +16669,7 @@
       "ingredient": "tbsp soy sauce",
       "recipe_ids": [
         "dinner-meat-mealdb-beef-pho",
-        "dinner-meat-mealdb-vietnamese-chicken-salad",
-        "dinner-soup-or-stew-suggested-vietnamese-pho"
+        "dinner-meat-mealdb-vietnamese-chicken-salad"
       ]
     },
     {
@@ -16371,14 +16766,12 @@
     {
       "ingredient": "thai fish sauce",
       "recipe_ids": [
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-thai-green-curry"
       ]
     },
     {
       "ingredient": "thai green curry paste",
       "recipe_ids": [
-        "dinner-bowls-suggested-thai-green-curry",
         "dinner-meat-mealdb-thai-green-curry",
         "dinner-seafood-mealdb-thai-curry-noodle-soup"
       ]
@@ -16593,8 +16986,7 @@
     {
       "ingredient": "to serve black olives",
       "recipe_ids": [
-        "dinner-seafood-mealdb-baked-salmon-with-fennel-tomatoes",
-        "dinner-seafood-suggested-baked-salmon-with-asparagus"
+        "dinner-seafood-mealdb-baked-salmon-with-fennel-tomatoes"
       ]
     },
     {
@@ -16745,7 +17137,6 @@
         "dinner-meat-mealdb-lemongrass-beef-stew-with-noodles",
         "dinner-meat-mealdb-red-curry-chicken-kebabs",
         "dinner-meat-mealdb-thai-chicken-cakes-with-sweet-chilli-sauce",
-        "dinner-meat-stew",
         "dinner-seafood-mealdb-prawn-stir-fry"
       ]
     },
@@ -16807,8 +17198,7 @@
       "ingredient": "to serve pita bread",
       "recipe_ids": [
         "dinner-meat-mealdb-lamb-and-lemon-souvlaki",
-        "dinner-meat-mealdb-lamb-apricot-meatballs",
-        "dinner-rice-or-pasta-meatballs-with-zucchini-and-rice"
+        "dinner-meat-mealdb-lamb-apricot-meatballs"
       ]
     },
     {
@@ -16888,7 +17278,6 @@
       "ingredient": "to serve sweet chilli sauce",
       "recipe_ids": [
         "dinner-meat-mealdb-thai-chicken-cakes-with-sweet-chilli-sauce",
-        "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-seafood-mealdb-pad-thai"
       ]
     },
@@ -16955,8 +17344,13 @@
       "ingredient": "tomato paste",
       "recipe_ids": [
         "dinner-meat-braised-short-ribs",
+        "dinner-meat-round-steak-stroganoff",
+        "dinner-meat-stew",
         "dinner-meat-tacos",
-        "dinner-rice-or-pasta-hamburger-stroganoff"
+        "dinner-rice-or-pasta-hamburger-stroganoff",
+        "dinner-rice-or-pasta-lasagne",
+        "dinner-rice-or-pasta-mealdb-lasagne",
+        "dinner-rice-or-pasta-spaghetti"
       ]
     },
     {
@@ -16983,7 +17377,6 @@
         "dinner-meat-mealdb-vegetable-shepherds-pie",
         "dinner-meat-mealdb-venezuelan-shredded-beef",
         "dinner-rice-or-pasta-mealdb-syrian-spaghetti",
-        "dinner-rice-or-pasta-spaghetti",
         "dinner-seafood-mealdb-arroz-con-gambas-y-calamar",
         "dinner-seafood-mealdb-kung-po-prawns",
         "dinner-vegetarian-mealdb-chtitha-batata-algerian-potato-stew",
@@ -17030,7 +17423,6 @@
     {
       "ingredient": "toor dal",
       "recipe_ids": [
-        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-dal-fry"
       ]
     },
@@ -17077,13 +17469,6 @@
       ]
     },
     {
-      "ingredient": "topping basil leaves",
-      "recipe_ids": [
-        "dinner-rice-or-pasta-lasagne",
-        "dinner-rice-or-pasta-mealdb-lasagne"
-      ]
-    },
-    {
       "ingredient": "topping garlic sauce",
       "recipe_ids": [
         "dinner-meat-mealdb-kapsalon"
@@ -17105,15 +17490,13 @@
       "ingredient": "topping parmesan",
       "recipe_ids": [
         "dinner-meat-mealdb-potato-gratin-with-chicken",
-        "dinner-meat-mealdb-spaghetti-bolognese",
-        "dinner-rice-or-pasta-spaghetti"
+        "dinner-meat-mealdb-spaghetti-bolognese"
       ]
     },
     {
       "ingredient": "topping parsley",
       "recipe_ids": [
         "dinner-meat-mealdb-beef-stroganoff",
-        "dinner-meat-round-steak-stroganoff",
         "dinner-seafood-mealdb-seafood-fideu"
       ]
     },
@@ -17127,6 +17510,12 @@
       "ingredient": "topping spinach",
       "recipe_ids": [
         "dinner-meat-mealdb-potato-gratin-with-chicken"
+      ]
+    },
+    {
+      "ingredient": "toppings of choice pepperoni bell peppers onion mushrooms olives",
+      "recipe_ids": [
+        "dinner-baked-casserole-homemade-pizza"
       ]
     },
     {
@@ -17383,10 +17772,18 @@
         "dinner-bowls-mealdb-feteer-meshaltet",
         "dinner-bowls-mealdb-jamaican-steamed-cabbage",
         "dinner-meat-mealdb-corned-beef-hash",
+        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-rice-or-pasta-salmon-and-rice",
         "dinner-rice-or-pasta-suggested-garlic-butter-shrimp-with-pasta",
         "dinner-soup-or-stew-cheddar-broccoli-soup",
-        "dinner-soup-or-stew-chicken-wild-rice-soup"
+        "dinner-soup-or-stew-chicken-wild-rice-soup",
+        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+      ]
+    },
+    {
+      "ingredient": "unsalted butter melted",
+      "recipe_ids": [
+        "dinner-meat-chicken-wings"
       ]
     },
     {
@@ -17429,6 +17826,7 @@
       "recipe_ids": [
         "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins",
         "breakfast-baked-casserole-pineapple-zucchini-muffin",
+        "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "breakfast-bowls-suggested-greek-yogurt-parfait",
         "dinner-baked-casserole-mealdb-apple-cake",
         "dinner-baked-casserole-mealdb-beetroot-pancakes",
@@ -17498,9 +17896,9 @@
         "dinner-bowls-mealdb-venezuelan-arepas",
         "dinner-bowls-mealdb-venezuelan-turnovers",
         "dinner-bowls-suggested-korean-beef-bulgogi-bowls",
+        "dinner-bowls-suggested-thai-green-curry",
         "dinner-bowls-suggested-vegetable-curry",
         "dinner-handheld-lettuce-wraps",
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-meat-beef-and-broccoli",
         "dinner-meat-deconstructed-steak-sandwiches-with-cheese",
         "dinner-meat-mealdb-bbq-pork-sloppy-joes",
@@ -17519,10 +17917,10 @@
         "dinner-meat-mealdb-thai-pork-peanut-curry",
         "dinner-meat-mealdb-toad-in-the-hole",
         "dinner-meat-mealdb-zapiekanki",
-        "dinner-meat-pork-chops",
         "dinner-rice-or-pasta-mealdb-syrian-spaghetti",
         "dinner-rice-or-pasta-suggested-chicken-pad-thai",
         "dinner-rice-or-pasta-suggested-dan-dan-noodles",
+        "dinner-rice-or-pasta-suggested-fried-rice-with-egg-and-vegetables",
         "dinner-rice-or-pasta-suggested-shrimp-fried-rice",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos",
         "dinner-seafood-mealdb-egg-foo-young",
@@ -17530,6 +17928,7 @@
         "dinner-seafood-mealdb-pad-thai",
         "dinner-seafood-mealdb-thai-curry-noodle-soup",
         "dinner-seafood-mealdb-thai-fried-rice-with-prawns-peas",
+        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-aubergine-hummus-grills",
         "dinner-vegetarian-mealdb-chinese-tomato-egg-stir-fry",
         "dinner-vegetarian-mealdb-koshari",
@@ -17544,6 +17943,7 @@
     {
       "ingredient": "vegetable oil for frying",
       "recipe_ids": [
+        "dinner-meat-fried-chicken",
         "dinner-meat-suggested-japanese-chicken-katsu"
       ]
     },
@@ -17591,8 +17991,13 @@
         "dinner-meat-mealdb-cevapi-sausages",
         "dinner-meat-mealdb-lamb-tagine",
         "dinner-seafood-mealdb-laksa-king-prawn-noodles",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup",
         "dinner-vegetarian-mealdb-vegetarian-casserole"
+      ]
+    },
+    {
+      "ingredient": "vegetables",
+      "recipe_ids": [
+        "dinner-bowls-suggested-thai-green-curry"
       ]
     },
     {
@@ -17626,6 +18031,12 @@
         "dinner-baked-casserole-mealdb-saskatoon-pie",
         "dinner-seafood-mealdb-recheado-masala-fish",
         "dinner-vegetarian-mealdb-vegan-lasagna"
+      ]
+    },
+    {
+      "ingredient": "warm water",
+      "recipe_ids": [
+        "dinner-baked-casserole-homemade-pizza"
       ]
     },
     {
@@ -17696,7 +18107,6 @@
         "dinner-seafood-mealdb-mee-goreng-mamak",
         "dinner-seafood-mealdb-napa-cabbage-with-dried-shrimp",
         "dinner-seafood-mealdb-nasi-lemak",
-        "dinner-soup-or-stew-suggested-dal-tadka",
         "dinner-vegetarian-mealdb-beetroot-soup-borscht",
         "dinner-vegetarian-mealdb-dal-fry",
         "dinner-vegetarian-mealdb-falafel-pita-sandwich-with-tahini-sauce",
@@ -17713,6 +18123,12 @@
       "ingredient": "water chestnuts drained and",
       "recipe_ids": [
         "dinner-handheld-lettuce-wraps"
+      ]
+    },
+    {
+      "ingredient": "water or vegetable broth",
+      "recipe_ids": [
+        "dinner-soup-or-stew-suggested-dal-tadka"
       ]
     },
     {
@@ -17753,6 +18169,12 @@
       ]
     },
     {
+      "ingredient": "white fish fillets",
+      "recipe_ids": [
+        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw"
+      ]
+    },
+    {
       "ingredient": "white or red miso paste",
       "recipe_ids": [
         "dinner-soup-or-stew-suggested-miso-soup-with-tofu-and-vegetables"
@@ -17762,6 +18184,13 @@
       "ingredient": "white rice",
       "recipe_ids": [
         "dinner-meat-mealdb-beef-banh-mi-bowls-with-sriracha-mayo-carrot-pickled-cucumber"
+      ]
+    },
+    {
+      "ingredient": "white sugar",
+      "recipe_ids": [
+        "breakfast-baked-casserole-big-daddy-biscuits",
+        "dinner-rice-or-pasta-spaghetti"
       ]
     },
     {
@@ -17817,7 +18246,6 @@
     {
       "ingredient": "whole chicken",
       "recipe_ids": [
-        "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-brown-stew-chicken",
         "dinner-meat-mealdb-chicken-chorizo-rice-pot",
         "dinner-meat-mealdb-kentucky-fried-chicken"
@@ -17848,8 +18276,9 @@
         "dinner-baked-casserole-mealdb-portuguese-custard-tarts",
         "dinner-handheld-mealdb-creamy-tomato-soup",
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf",
+        "dinner-rice-or-pasta-homemade-mac-n-cheese",
         "dinner-rice-or-pasta-mealdb-grilled-mac-and-cheese-sandwich",
-        "dinner-soup-or-stew-grilled-cheese-and-tomato-soup"
+        "dinner-soup-or-stew-suggested-clam-chowder"
       ]
     },
     {
@@ -17892,8 +18321,10 @@
         "dinner-meat-mealdb-lancashire-hotpot",
         "dinner-meat-mealdb-spaghetti-bolognese",
         "dinner-meat-mealdb-venezuelan-shredded-beef",
+        "dinner-meat-round-steak-stroganoff",
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf",
         "dinner-meat-steak-kabobs-deconstructed",
+        "dinner-meat-stew",
         "dinner-rice-or-pasta-spaghetti",
         "dinner-seafood-mealdb-escovitch-fish"
       ]
@@ -17931,7 +18362,6 @@
     {
       "ingredient": "x salsa",
       "recipe_ids": [
-        "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos"
       ]
     },
@@ -18031,7 +18461,6 @@
     {
       "ingredient": "zest and juice of lemon",
       "recipe_ids": [
-        "dinner-meat-chicken-wings",
         "dinner-meat-mealdb-chicken-wings-with-cumin-lemon-garlic",
         "dinner-meat-mealdb-lamb-and-lemon-souvlaki",
         "dinner-meat-mealdb-slow-roast-lamb-with-cinnamon-fennel-citrus",
@@ -18047,8 +18476,7 @@
         "dinner-seafood-mealdb-salmon-avocado-salad",
         "dinner-seafood-mealdb-spicy-thai-prawn-noodles",
         "dinner-vegetarian-mealdb-avocado-dip-with-new-potatoes",
-        "dinner-vegetarian-mealdb-thai-rice-noodle-salad",
-        "lunch-bowls-suggested-asian-noodle-salad"
+        "dinner-vegetarian-mealdb-thai-rice-noodle-salad"
       ]
     },
     {
@@ -18100,7 +18528,6 @@
         "dinner-bowls-suggested-roasted-vegetable-grain-bowls",
         "dinner-meat-mealdb-chorba-hamra-bel-frik-algerian-lamb-tomato-and-freekeh-soup",
         "dinner-meat-mealdb-skillet-apple-pork-chops-with-roasted-sweet-potatoes-zucchini",
-        "dinner-meat-pork-chops",
         "dinner-meat-suggested-sheet-pan-chicken-thighs-and-vegetables"
       ]
     }
