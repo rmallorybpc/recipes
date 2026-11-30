@@ -1,0 +1,46 @@
+name: Generate Recipe Tags
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "recipes/**/*.md"
+      - "scripts/generate-recipe-tags.mjs"
+  workflow_dispatch:
+  schedule:
+    # Mondays 09:41 UTC, after the photo workflow, picks up newly imported recipes
+    - cron: "41 9 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  tags:
+    runs-on: ubuntu-latest
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Generate tags
+        run: node ./scripts/generate-recipe-tags.mjs
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/recipe-tags.json
+          if git diff --cached --quiet; then
+            echo "No tag changes."
+            exit 0
+          fi
+          git commit -m "chore: update recipe tags"
+          git pull --rebase
+          git push

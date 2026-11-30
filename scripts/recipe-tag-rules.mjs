@@ -6,7 +6,7 @@ const NOT_MAIN_METHOD = /\b(soup|curry|stew|chowder|bisque|paella|linguine|risot
 const SAVORY_PIE = /\b(pot pie|meat pie|shepherd'?s pie|cottage pie|fish pie|pork pie|steak pie|chicken pie)\b/i;
 
 export const TAG_RULES = {
-  "one-pot": (t, b) => !/\b(pies?|fried)\b/i.test(t) && /\bone                           \b|\bsingle (pot|pan)\b|\bsame (pot|pan|dutch oven)\b|dutch oven/i.test(t + " " + b),
+  "one-pot": (t, b) => !/\b(pies?|fried)\b/i.test(t) && /\bone(?:-| )(pot|pan)\b|\bsingle (pot|pan)\b|\bsame (pot|pan|dutch oven)\b|dutch oven/i.test(t + " " + b),
   "slow-cooker": (t, b) => /slow[- ]cook|crock[- ]?pot/i.test(t + " " + b),
   "instant-pot": (t, b) => /instant pot|pressure[- ]cook/i.test(t + " " + b),
   "air-fryer": (t, b) => /air[- ]?fr(y|ie)/i.test(t + " " + b),
