@@ -1702,3 +1702,29 @@ body.reels-open .pickerPanel {
   background: var(--accent);
   color: #fff;
 }
+
+/* ---------- Phone layout: use the full screen width ---------- */
+
+@media (max-width: 480px) {
+  .tmg-page {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .tmg-card-wide {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card {
+    min-width: 0;
+  }
+
+  .recipeName {
+    overflow-wrap: anywhere;
+  }
+}
