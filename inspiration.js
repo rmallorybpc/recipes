@@ -75,7 +75,7 @@ function showInspoSlide() {
     const title = String(recipe.name).replace(/^(mealdb|suggested)\s*-\s*/i, "");
     inspo.image.alt = `Finished dish: ${title}`;
     inspo.title.textContent = title;
-    inspo.tags.textContent = `${pretty(recipe.meal)} · ${pretty(recipe.style)}`;
+    inspo.tags.textContent = recipeTagLine(recipe);
     if (recipe.source) {
       inspo.link.href = recipe.source;
       inspo.link.hidden = false;

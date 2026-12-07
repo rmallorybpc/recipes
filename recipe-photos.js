@@ -23,8 +23,19 @@ function attachRecipeImages(imageMap) {
       recipe.image = url;
       recipe.mealIngredients = Array.isArray(entry.ingredients) ? entry.ingredients : [];
       recipe.video = typeof entry.video === "string" ? entry.video : null;
+      recipe.mealCategory = typeof entry.category === "string" ? entry.category : "";
     }
   });
+}
+
+// The tag under a carousel or Reels photo. TheMealDB dishes show their
+// course, such as "Dessert" or "Main · Chicken". Family recipes keep meal and style.
+const COURSE_TAGS = { Dessert: "Dessert", Starter: "Appetizer", Side: "Side", Breakfast: "Breakfast", Miscellaneous: "Main" };
+
+function recipeTagLine(recipe) {
+  const category = recipe.mealCategory;
+  if (!category) return `${pretty(recipe.meal)} · ${pretty(recipe.style)}`;
+  return COURSE_TAGS[category] || `Main · ${category}`;
 }
 
 // TheMealDB serves resized copies at <url>/small, /medium, /large.

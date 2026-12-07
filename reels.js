@@ -49,7 +49,7 @@ function buildReel(recipe, mode) {
       </div>
     </div>`;
   reel.querySelector(".reelName").textContent = reelTitle(recipe);
-  reel.querySelector(".reelTags").textContent = `${pretty(recipe.meal)} · ${pretty(recipe.style)}`;
+  reel.querySelector(".reelTags").textContent = recipeTagLine(recipe);
   reel.querySelector(".reelPhoto").alt = `Finished dish: ${reelTitle(recipe)}`;
   const link = reel.querySelector(".reelLink");
   if (recipe.source) link.href = recipe.source;
