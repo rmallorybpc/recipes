@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T19:11:38.354Z",
+  "generated_at": "2026-12-07T09:27:06.819Z",
   "stats": {
     "total_recipes": 697,
     "with_image": 596,
-    "looked_up": 596,
-    "found_new": 596,
-    "reused": 0,
+    "looked_up": 0,
+    "found_new": 0,
+    "reused": 596,
     "no_mealdb_id": 101
   },
   "images": {
