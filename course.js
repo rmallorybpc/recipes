@@ -1,7 +1,7 @@
 // Course filter: adds a Course menu next to the Diet filter. Courses come from
-// each dish's TheMealDB category in data/recipe-images.json. Family recipes
-// count as mains unless listed below. The carousel, Reels, and cards all
-// follow it. Loaded after diet.js.
+// each dish's TheMealDB category (recipe.mealCategory). Family recipes count
+// as mains unless listed below. Cards follow the menu. The carousel and Reels
+// show mains when the menu is on All courses. Loaded after diet.js.
 
 const COURSE_FROM_CATEGORY = {
   Dessert: "dessert",
@@ -11,23 +11,21 @@ const COURSE_FROM_CATEGORY = {
 const COURSE_OVERRIDES = {
   "breakfast-baked-casserole-crusty-bread": "side"
 };
-const course = { value: "all", ready: null };
+const course = { value: "all" };
 
-function ensureCourses() {
-  if (!course.ready) {
-    course.ready = loadRecipeImages().then((imageMap) => {
-      recipes.forEach((recipe) => {
-        const category = imageMap?.[recipe.id]?.category;
-        recipe.course = COURSE_OVERRIDES[recipe.id] || COURSE_FROM_CATEGORY[category] || "main";
-      });
-    });
-  }
-  return course.ready;
+function courseOf(recipe) {
+  return COURSE_OVERRIDES[recipe.id] || COURSE_FROM_CATEGORY[recipe.mealCategory] || "main";
 }
 
 function courseFilterItems(items) {
   if (course.value === "all") return items;
-  return items.filter((recipe) => recipe.course === course.value);
+  return items.filter((recipe) => courseOf(recipe) === course.value);
+}
+
+// The carousel and Reels show mains unless a course is picked.
+function courseInspirationItems(items) {
+  const pick = course.value === "all" ? "main" : course.value;
+  return items.filter((recipe) => courseOf(recipe) === pick);
 }
 
 (function setUpCourseFilter() {
@@ -56,9 +54,8 @@ function courseFilterItems(items) {
   label.appendChild(select);
   anchorLabel.after(label);
 
-  select.addEventListener("change", async () => {
+  select.addEventListener("change", () => {
     course.value = select.value;
-    if (course.value !== "all") await ensureCourses();
     applyFilters();
   });
 
@@ -68,6 +65,6 @@ function courseFilterItems(items) {
   };
   const originalUpdateInspiration = updateInspiration;
   updateInspiration = function updateCourseInspiration(items, ...rest) {
-    return originalUpdateInspiration.call(this, courseFilterItems(items), ...rest);
+    return originalUpdateInspiration.call(this, courseInspirationItems(items), ...rest);
   };
 })();
