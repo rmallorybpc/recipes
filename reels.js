@@ -2,7 +2,13 @@
 // Photos shows every dish with its ingredient build-up. Videos shows dishes
 // with a cooking video, which autoplays muted. Loaded after inspiration-video.js.
 
-const reels = { root: null, list: null, items: [], active: -1, observer: null, wasPaused: false };
+const reels = { root: null, list: null, items: [], active: -1, observer: null, wasPaused: false, buildToken: 0 };
+
+// Photos pacing, in milliseconds.
+const REEL_PHOTO_MS = 1500;
+const REEL_FADE_MS = 600;
+const REEL_CHIP_STEP_MS = 250;
+const REEL_HOLD_MS = 2000;
 
 function reelTitle(recipe) {
   return String(recipe.name).replace(/^(mealdb|suggested)\s*-\s*/i, "");
@@ -83,12 +89,21 @@ function activateReel(index, mode) {
 
   const names = typeof buildIngredients === "function" ? buildIngredients(item.recipe) : [];
   if (buildCalm || !names.length) return;
+  reels.buildToken += 1;
+  const token = reels.buildToken;
+  const live = () => reels.active === index && reels.buildToken === token;
   const grid = item.el.querySelector(".reelBuild");
+
+  // Chips show only once their picture loads.
   const chips = names.map((name) => {
     const chip = document.createElement("div");
     chip.className = "inspoChip";
     const img = document.createElement("img");
     img.alt = "";
+    img.addEventListener("load", () => {
+      chip.dataset.ready = "1";
+      if (chip.dataset.due && live()) chip.classList.add("on");
+    }, { once: true });
     img.addEventListener("error", () => chip.remove(), { once: true });
     img.src = ingredientImageUrl(name);
     const label = document.createElement("span");
@@ -97,11 +112,18 @@ function activateReel(index, mode) {
     grid.appendChild(chip);
     return chip;
   });
-  item.el.classList.add("is-building");
-  chips.forEach((chip, i) => setTimeout(() => {
-    if (reels.active === index) chip.classList.add("on");
-  }, 150 + i * 140));
+
+  // Photo, then ingredients, then photo.
   setTimeout(() => {
-    if (reels.active === index) item.el.classList.remove("is-building");
-  }, 150 + chips.length * 140 + 600);
+    if (!live()) return;
+    item.el.classList.add("is-building");
+    chips.forEach((chip, i) => setTimeout(() => {
+      if (!live()) return;
+      chip.dataset.due = "1";
+      if (chip.dataset.ready) chip.classList.add("on");
+    }, REEL_FADE_MS + i * REEL_CHIP_STEP_MS));
+    setTimeout(() => {
+      if (live()) item.el.classList.remove("is-building");
+    }, REEL_FADE_MS + chips.length * REEL_CHIP_STEP_MS + REEL_HOLD_MS);
+  }, REEL_PHOTO_MS);
 }
