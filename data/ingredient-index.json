@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T17:36:43.803Z",
-  "total_ingredients": 2209,
+  "generated_at": "2026-12-18T23:27:31.155Z",
+  "total_ingredients": 2224,
   "entries": [
     {
       "ingredient": "- chicken breasts",
@@ -990,6 +990,12 @@
       ]
     },
     {
+      "ingredient": "bok choy halved or",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
+      ]
+    },
+    {
       "ingredient": "bone-in beef short ribs",
       "recipe_ids": [
         "dinner-meat-braised-short-ribs"
@@ -1146,6 +1152,12 @@
         "dinner-meat-mealdb-chivito-uruguayo",
         "dinner-meat-mealdb-fa-rky",
         "dinner-seafood-mealdb-prawns-with-romesco-sauce"
+      ]
+    },
+    {
+      "ingredient": "bread flour - if using cups to measure see note c",
+      "recipe_ids": [
+        "breakfast-baked-casserole-crusty-bread"
       ]
     },
     {
@@ -2158,6 +2170,7 @@
     {
       "ingredient": "chicken stock",
       "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth",
         "dinner-bowls-mealdb-syrian-rice-with-meat",
         "dinner-bowls-mealdb-turkish-rice-vermicelli-rice",
         "dinner-meat-mealdb-arroz-al-horno-baked-rice",
@@ -2289,6 +2302,12 @@
       "recipe_ids": [
         "dinner-meat-mealdb-arroz-al-horno-baked-rice",
         "dinner-meat-mealdb-turkish-lahmacun"
+      ]
+    },
+    {
+      "ingredient": "chilli oil kimchi and a lime wedge to serve",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
       ]
     },
     {
@@ -3464,6 +3483,7 @@
     {
       "ingredient": "dark soy sauce",
       "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth",
         "dinner-meat-mealdb-pad-see-ew"
       ]
     },
@@ -4142,6 +4162,7 @@
         "dinner-baked-casserole-mealdb-smoked-haddock-kedgeree",
         "dinner-baked-casserole-mealdb-sticky-toffee-pudding-ultimate",
         "dinner-baked-casserole-mealdb-sugar-pie",
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth",
         "dinner-bowls-mealdb-chakchouka",
         "dinner-bowls-mealdb-french-omelette",
         "dinner-bowls-mealdb-pierogi-polish-dumplings",
@@ -6312,6 +6333,12 @@
       ]
     },
     {
+      "ingredient": "g lean mince of choice",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
+      ]
+    },
+    {
       "ingredient": "g lean pork mince",
       "recipe_ids": [
         "dinner-soup-or-stew-wonton-soup"
@@ -7904,6 +7931,7 @@
       "ingredient": "garlic clove",
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-breakfast-potatoes",
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth",
         "dinner-bowls-mealdb-french-onion-soup",
         "dinner-bowls-mealdb-polish-patties-kotlety",
         "dinner-bowls-mealdb-shakshouka",
@@ -8978,6 +9006,12 @@
       "ingredient": "heads pak choi",
       "recipe_ids": [
         "dinner-vegetarian-mealdb-tofu-greens-cashew-stir-fry"
+      ]
+    },
+    {
+      "ingredient": "heaped teaspoon peanut butter",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
       ]
     },
     {
@@ -10923,6 +10957,12 @@
       ]
     },
     {
+      "ingredient": "miso paste",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
+      ]
+    },
+    {
       "ingredient": "mixed beef cuts",
       "recipe_ids": [
         "dinner-meat-mealdb-asado"
@@ -11072,6 +11112,12 @@
       "ingredient": "natural peanut butter",
       "recipe_ids": [
         "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins"
+      ]
+    },
+    {
+      "ingredient": "neutral oil such as peanut oil",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
       ]
     },
     {
@@ -11481,6 +11527,7 @@
       "ingredient": "oyster sauce",
       "recipe_ids": [
         "breakfast-meat-peanut-chicken-lettuce-wraps-with-ginger-garlic-sauce",
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth",
         "dinner-meat-beef-and-broccoli",
         "dinner-meat-mealdb-beef-and-broccoli-stir-fry",
         "dinner-meat-mealdb-drunken-noodles-pad-kee-mao",
@@ -11571,6 +11618,12 @@
       "ingredient": "packet wonton skin",
       "recipe_ids": [
         "dinner-meat-mealdb-wontons"
+      ]
+    },
+    {
+      "ingredient": "packs instant ramen noodles",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
       ]
     },
     {
@@ -12702,6 +12755,12 @@
       ]
     },
     {
+      "ingredient": "red curry paste",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
+      ]
+    },
+    {
       "ingredient": "red deseeded and finely to serve chilli",
       "recipe_ids": [
         "dinner-meat-mealdb-massaman-beef-curry"
@@ -13560,6 +13619,12 @@
       ]
     },
     {
+      "ingredient": "sesame seeds to serve",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
+      ]
+    },
+    {
       "ingredient": "shallots",
       "recipe_ids": [
         "dinner-bowls-mealdb-shakshuka-feta-cheese",
@@ -13633,6 +13698,7 @@
     {
       "ingredient": "shiitake mushrooms",
       "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth",
         "dinner-meat-mealdb-crispy-sausages-and-greens",
         "dinner-vegetarian-mealdb-yaki-udon"
       ]
@@ -14456,6 +14522,12 @@
       ]
     },
     {
+      "ingredient": "soy milk",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
+      ]
+    },
+    {
       "ingredient": "soy sauce",
       "recipe_ids": [
         "breakfast-meat-peanut-chicken-lettuce-wraps-with-ginger-garlic-sauce",
@@ -14515,6 +14587,18 @@
         "dinner-vegetarian-suggested-veggie-stir-fry-with-tofu",
         "lunch-bowls-bang-bang-chicken-salad-with-crispy-rice",
         "lunch-bowls-suggested-asian-noodle-salad"
+      ]
+    },
+    {
+      "ingredient": "soy sauce for the mince",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
+      ]
+    },
+    {
+      "ingredient": "soy sauce plus more",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
       ]
     },
     {
@@ -14732,6 +14816,12 @@
         "dinner-vegetarian-mealdb-jamaican-rice-and-peas",
         "dinner-vegetarian-mealdb-pomegranate-salad",
         "dinner-vegetarian-mealdb-vegetarian-casserole"
+      ]
+    },
+    {
+      "ingredient": "spring onion to serve",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
       ]
     },
     {
@@ -15159,6 +15249,7 @@
     {
       "ingredient": "sweet chilli sauce",
       "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth",
         "dinner-meat-mealdb-thai-drumsticks",
         "dinner-seafood-mealdb-bang-bang-prawn-salad"
       ]
@@ -16899,6 +16990,12 @@
       "ingredient": "thumb sized peeled and very finely grated ginger",
       "recipe_ids": [
         "dinner-meat-mealdb-lamb-rogan-josh"
+      ]
+    },
+    {
+      "ingredient": "thumb-sized piece ginger grated",
+      "recipe_ids": [
+        "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth"
       ]
     },
     {

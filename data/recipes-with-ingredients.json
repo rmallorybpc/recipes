@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T17:36:43.788Z",
+  "generated_at": "2026-12-18T23:27:31.131Z",
   "stats": {
-    "total_recipes": 697,
+    "total_recipes": 698,
     "with_existing_source": 692,
     "resolved_from_search": 0,
     "scraped_ingredients": 10,
-    "markdown_fallback": 663,
+    "markdown_fallback": 664,
     "heuristic_only": 0
   },
   "recipes": [
@@ -45,17 +45,18 @@
       "resolved_source_url": "https://www.recipetineats.com/easy-yeast-bread-recipe-no-knead/",
       "source_origin": "existing_source",
       "ingredients": [
-        "3 cups (450g)  flour (, bread or plain/all purpose (Note 1))",
-        "2 tsp instant or rapid rise yeast ((Note 2 for normal / active dry yeast))",
-        "1 1/2 tsp cooking salt / kosher salt (, HALVE if using table salt  (Note 3))",
-        "1 1/2 cups (375 ml)   very warm tap water (, NOT boiling or super hot (ie up to 55°C/130°F) (Note 4))",
+        "3 cups bread flour (or plain/all purpose flour (Note 1) - if using cups to measure, see Note 1c.)",
+        "2 tsp instant or rapid rise yeast (- see Note 2 for normal / active dry yeast, and Note 11 to check your yeast is still alive)",
+        "1 1/2 tsp cooking salt / kosher salt (, HALVE if using table salt, +50% for salt flakes  (Note 3))",
+        "1 1/2 cups  very warm tap water (, NOT boiling or super hot (ie up to 55°C/130°F) (Note 4))",
         "1 1/2 tbsp flour (, for dusting)"
       ],
       "ingredients_normalized": [
-        "flour",
+        "bread flour - if using cups to measure see note c",
         "instant or rapid rise yeast",
         "cooking salt kosher salt",
-        "very warm tap water"
+        "very warm tap water",
+        "flour"
       ],
       "ingredient_source": "source_scrape",
       "confidence": 0.95
@@ -5240,6 +5241,63 @@
         "juice of limes",
         "salt and pepper",
         "sour cream salsa guacamole shredded cheese and cilantro"
+      ],
+      "ingredient_source": "markdown_recipe",
+      "confidence": 0.75
+    },
+    {
+      "title": "Lazy ramen with peanut miso curry broth",
+      "meal": "dinner",
+      "style": "bowls",
+      "source_url": null,
+      "id": "dinner-bowls-lazy-ramen-with-peanut-miso-curry-broth",
+      "resolved_source_url": null,
+      "source_origin": "none",
+      "ingredients": [
+        "1/2 tablespoon neutral oil, such as peanut oil",
+        "1 garlic clove, minced",
+        "1/2 thumb-sized piece ginger, grated",
+        "1 tablespoon red curry paste",
+        "1 heaped teaspoon peanut butter (or sesame paste)",
+        "1 teaspoon miso paste",
+        "1 tablespoon soy sauce, plus more to taste",
+        "2 cups chicken stock",
+        "1/2 cup soy milk (or coconut milk)",
+        "shiitake mushrooms, sliced",
+        "bok choy, halved or sliced",
+        "2 packs instant ramen noodles",
+        "2 eggs",
+        "250g lean mince of choice (or shredded tofu for a vegetarian version)",
+        "1 tablespoon oyster sauce",
+        "1 tablespoon soy sauce, for the mince",
+        "1 tablespoon dark soy sauce",
+        "1 tablespoon sweet chilli sauce (or honey)",
+        "spring onion, sliced, to serve",
+        "sesame seeds, to serve",
+        "chilli oil, kimchi, and a lime wedge, to serve (optional)"
+      ],
+      "ingredients_normalized": [
+        "neutral oil such as peanut oil",
+        "garlic clove",
+        "thumb-sized piece ginger grated",
+        "red curry paste",
+        "heaped teaspoon peanut butter",
+        "miso paste",
+        "soy sauce plus more",
+        "chicken stock",
+        "soy milk",
+        "shiitake mushrooms",
+        "bok choy halved or",
+        "packs instant ramen noodles",
+        "eggs",
+        "g lean mince of choice",
+        "oyster sauce",
+        "soy sauce for the mince",
+        "dark soy sauce",
+        "sweet chilli sauce",
+        "spring onion to serve",
+        "sesame seeds to serve",
+        "chilli oil kimchi and a lime wedge to serve"
       ],
       "ingredient_source": "markdown_recipe",
       "confidence": 0.75
