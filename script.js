@@ -749,6 +749,7 @@ const RECIPES = [
   { name: "MealDB - Yemeni Lahsa (Elite Shakshuka)", meal: "dinner", style: "baked-casserole" },
   { name: "MealDB - Jamaican Curry Goat", meal: "dinner", style: "meat" },
   { name: "MealDB - Mbuzi Choma (Roasted Goat)", meal: "dinner", style: "meat" },
+  { name: "Lazy ramen with peanut miso curry broth", meal: "dinner", style: "bowls" },
 ];
 
 const RENO_BATCH_STYLES_STRONG = ["soup-or-stew", "baked-casserole"];

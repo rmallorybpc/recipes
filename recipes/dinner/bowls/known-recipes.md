@@ -76,3 +76,5 @@
 - MealDB - Venezuelan turnovers
 - MealDB - Yorkshire Puddings
 - MealDB - Zemiakové Placky
+
+- Lazy ramen with peanut miso curry broth
