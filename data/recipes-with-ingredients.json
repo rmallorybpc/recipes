@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T23:27:31.131Z",
+  "generated_at": "2026-12-21T15:31:52.773Z",
   "stats": {
-    "total_recipes": 698,
-    "with_existing_source": 692,
+    "total_recipes": 700,
+    "with_existing_source": 694,
     "resolved_from_search": 0,
-    "scraped_ingredients": 10,
-    "markdown_fallback": 664,
+    "scraped_ingredients": 11,
+    "markdown_fallback": 665,
     "heuristic_only": 0
   },
   "recipes": [
@@ -8080,6 +8080,31 @@
       "confidence": 0.75
     },
     {
+      "title": "Baked chicken nuggets",
+      "meal": "dinner",
+      "style": "meat",
+      "source_url": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/",
+      "id": "dinner-meat-baked-chicken-nuggets",
+      "resolved_source_url": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/",
+      "source_origin": "existing_source",
+      "ingredients": [
+        "1 pound chicken breast ((or tenders))",
+        "1 egg ((lightly beaten))",
+        "1/3 cup all-purpose flour ((or gluten-free flour))",
+        "1 1/4 cups panko bread crumbs",
+        "1/4 teaspoon salt"
+      ],
+      "ingredients_normalized": [
+        "chicken breast",
+        "egg",
+        "all-purpose flour",
+        "panko bread crumbs",
+        "salt"
+      ],
+      "ingredient_source": "source_scrape",
+      "confidence": 0.95
+    },
+    {
       "title": "BBQ in crockpot",
       "meal": "dinner",
       "style": "meat",
@@ -8237,6 +8262,53 @@
         "olive oil",
         "salt and pepper",
         "sour cream and cilantro"
+      ],
+      "ingredient_source": "markdown_recipe",
+      "confidence": 0.75
+    },
+    {
+      "title": "Carnitas over sweet potatoes",
+      "meal": "dinner",
+      "style": "meat",
+      "source_url": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/",
+      "id": "dinner-meat-carnitas-over-sweet-potatoes",
+      "resolved_source_url": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/",
+      "source_origin": "existing_source",
+      "ingredients": [
+        "2 to 3 lb pork shoulder",
+        "1 onion, chopped",
+        "4 to 5 cloves garlic, minced",
+        "1 1/2 cups orange juice",
+        "1 cup chicken broth",
+        "2 tablespoons lime juice",
+        "2 teaspoons dried oregano",
+        "2 teaspoons salt",
+        "2 to 3 bay leaves",
+        "1 tablespoon olive oil",
+        "4 sweet potatoes",
+        "2 avocados",
+        "1 tablespoon lime juice, for the guacamole",
+        "1 teaspoon garlic powder",
+        "1/2 cup red onion, minced",
+        "1/2 cup cilantro, chopped"
+      ],
+      "ingredients_normalized": [
+        "to pork shoulder",
+        "onion",
+        "to cloves garlic",
+        "orange juice",
+        "chicken broth",
+        "lime juice",
+        "dried oregano",
+        "salt",
+        "to bay leaves",
+        "olive oil",
+        "sweet potatoes",
+        "avocados",
+        "lime juice for the guacamole",
+        "garlic powder",
+        "red onion",
+        "cilantro"
       ],
       "ingredient_source": "markdown_recipe",
       "confidence": 0.75

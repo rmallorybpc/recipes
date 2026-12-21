@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T23:27:31.198Z",
+  "generatedAt": "2026-12-21T15:31:52.809Z",
   "region": "colorado",
   "regionLabel": "Colorado",
-  "totalRecipes": 698,
-  "matchedRecipes": 557,
+  "totalRecipes": 700,
+  "matchedRecipes": 558,
   "recipes": [
     {
       "title": "MealDB - Chorba Hamra bel Frik (Algerian Lamb, Tomato, and Freekeh Soup)",
@@ -10877,6 +10877,78 @@
         7,
         8,
         9
+      ],
+      "availableMonths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "seasonalScore": 3
+    },
+    {
+      "title": "Carnitas over sweet potatoes",
+      "meal": "dinner",
+      "style": "meat",
+      "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/",
+      "seasonalIngredients": [
+        {
+          "ingredient": "garlic",
+          "peak": [
+            7,
+            8
+          ],
+          "available": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "matchedTerm": "4 to 5 cloves garlic, minced"
+        },
+        {
+          "ingredient": "potatoes",
+          "peak": [
+            9,
+            10
+          ],
+          "available": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "matchedTerm": "4 sweet potatoes"
+        },
+        {
+          "ingredient": "cilantro",
+          "peak": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "available": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "matchedTerm": "1/2 cup cilantro, chopped"
+        }
+      ],
+      "bestMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
       ],
       "availableMonths": [
         5,
@@ -32463,6 +32535,16 @@
         10
       ],
       "seasonalScore": 1
+    },
+    {
+      "title": "Baked chicken nuggets",
+      "meal": "dinner",
+      "style": "meat",
+      "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/",
+      "seasonalIngredients": [],
+      "bestMonths": [],
+      "availableMonths": [],
+      "seasonalScore": 0
     },
     {
       "title": "Big daddy biscuits",

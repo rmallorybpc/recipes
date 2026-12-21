@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T23:27:31.267Z",
+  "generatedAt": "2026-12-21T15:31:52.862Z",
   "weekOf": "2026-12-16",
   "locationId": "62000100",
   "chain": "King Soopers",
   "totalDeals": 140,
   "dealsWithRecipes": 139,
-  "totalRecipes": 698,
-  "recipesWithDeals": 680,
+  "totalRecipes": 700,
+  "recipesWithDeals": 682,
   "dealRecipes": [
     {
       "dealTerm": "ham",
@@ -4085,6 +4085,12 @@
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "Chili",
           "meal": "dinner",
           "style": "meat",
@@ -4259,6 +4265,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "Cheeseburgers",
@@ -4605,6 +4617,12 @@
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "Cheeseburgers",
           "meal": "dinner",
           "style": "meat",
@@ -4943,6 +4961,12 @@
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "Chili",
           "meal": "dinner",
           "style": "meat",
@@ -5221,6 +5245,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "Chili",
@@ -5687,6 +5717,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.tasteofhome.com/recipes/chicken-enchiladas/"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "Chicken parm",
@@ -7841,6 +7877,12 @@
           "meal": "dinner",
           "style": "bowls",
           "source": "https://www.themealdb.com/meal/53089"
+        },
+        {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
         },
         {
           "title": "Chicken parm",
@@ -10107,6 +10149,12 @@
           "meal": "dinner",
           "style": "handheld",
           "source": "https://www.themealdb.com/meal/52779"
+        },
+        {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
         },
         {
           "title": "Chicken parm",
@@ -13379,6 +13427,12 @@
           "source": "https://www.tasteofhome.com/recipes/chicken-enchiladas/"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "Chicken parm",
           "meal": "dinner",
           "style": "meat",
@@ -15315,6 +15369,12 @@
           "source": "https://www.damndelicious.net/2014/06/13/chicken-lettuce-wraps/"
         },
         {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
+        },
+        {
           "title": "BBQ in crockpot",
           "meal": "dinner",
           "style": "meat",
@@ -15325,6 +15385,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.tasteofhome.com/recipes/chicken-enchiladas/"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "Chicken parm",
@@ -17341,6 +17407,12 @@
           "source": "https://www.damndelicious.net/2014/06/13/chicken-lettuce-wraps/"
         },
         {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
+        },
+        {
           "title": "BBQ in crockpot",
           "meal": "dinner",
           "style": "meat",
@@ -17351,6 +17423,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.tasteofhome.com/recipes/chicken-enchiladas/"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "Chicken parm",
@@ -18381,6 +18459,12 @@
           "meal": "dinner",
           "style": "bowls",
           "source": "https://www.allrecipes.com/recipe/34423/chickpea-coconut-curry/"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "MealDB - Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine)",
@@ -20797,6 +20881,12 @@
           "source": "https://www.cookingclassy.com/slow-cooker-pulled-pork/"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "MealDB - BBQ Pork Sloppy Joes",
           "meal": "dinner",
           "style": "meat",
@@ -21281,6 +21371,12 @@
           "meal": "dinner",
           "style": "handheld",
           "source": "https://www.themealdb.com/meal/52779"
+        },
+        {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
         },
         {
           "title": "Braised short ribs",
@@ -26005,6 +26101,12 @@
           "source": "https://www.themealdb.com/meal/52779"
         },
         {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
+        },
+        {
           "title": "Braised short ribs",
           "meal": "dinner",
           "style": "meat",
@@ -27149,6 +27251,12 @@
           "source": "https://www.themealdb.com/meal/53089"
         },
         {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
+        },
+        {
           "title": "Chicken parm",
           "meal": "dinner",
           "style": "meat",
@@ -27593,6 +27701,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.tasteofhome.com/recipes/chicken-enchiladas/"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "Cheeseburgers",
@@ -31063,6 +31177,12 @@
           "source": "https://www.tasteofhome.com/recipes/chicken-enchiladas/"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "Chicken parm",
           "meal": "dinner",
           "style": "meat",
@@ -32303,6 +32423,12 @@
           "source": "https://www.allrecipes.com/recipe/34423/chickpea-coconut-curry/"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "MealDB - Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine)",
           "meal": "dinner",
           "style": "meat",
@@ -33385,6 +33511,12 @@
           "source": "https://www.cookingclassy.com/slow-cooker-pulled-pork/"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "MealDB - BBQ Pork Sloppy Joes",
           "meal": "dinner",
           "style": "meat",
@@ -33721,6 +33853,12 @@
           "source": "https://www.damndelicious.net/2014/06/13/chicken-lettuce-wraps/"
         },
         {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
+        },
+        {
           "title": "BBQ in crockpot",
           "meal": "dinner",
           "style": "meat",
@@ -33731,6 +33869,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.tasteofhome.com/recipes/chicken-enchiladas/"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "Chicken parm",
@@ -36115,6 +36259,12 @@
           "source": "https://www.allrecipes.com/recipe/34423/chickpea-coconut-curry/"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "MealDB - Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine)",
           "meal": "dinner",
           "style": "meat",
@@ -37153,6 +37303,12 @@
           "source": "https://www.themealdb.com/meal/52779"
         },
         {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
+        },
+        {
           "title": "Chicken parm",
           "meal": "dinner",
           "style": "meat",
@@ -38115,6 +38271,12 @@
           "source": "https://www.allrecipes.com/recipe/34423/chickpea-coconut-curry/"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "MealDB - Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine)",
           "meal": "dinner",
           "style": "meat",
@@ -38395,6 +38557,12 @@
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "Chili",
           "meal": "dinner",
           "style": "meat",
@@ -38653,6 +38821,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "Cheeseburgers",
@@ -38999,6 +39173,12 @@
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "Cheeseburgers",
           "meal": "dinner",
           "style": "meat",
@@ -39337,6 +39517,12 @@
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
         },
         {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
+        },
+        {
           "title": "Chili",
           "meal": "dinner",
           "style": "meat",
@@ -39505,6 +39691,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.seriouseats.com/braised-short-ribs-recipe"
+        },
+        {
+          "title": "Carnitas over sweet potatoes",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://discover.grasslandbeef.com/blog/baked-sweet-potatoes-with-slow-cooker-carnitas/"
         },
         {
           "title": "Chili",
@@ -41030,6 +41222,12 @@
       "size": "7 oz",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0085593000196",
       "matchedRecipes": [
+        {
+          "title": "Baked chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
+        },
         {
           "title": "Suggested - Japanese chicken katsu",
           "meal": "dinner",
@@ -53150,6 +53348,87 @@
       "dealCount": 9
     },
     {
+      "title": "Carnitas over sweet potatoes",
+      "meal": "dinner",
+      "style": "meat",
+      "onSaleIngredients": [
+        {
+          "ingredient": "chicken broth",
+          "dealName": "Swanson Vegetable Broth",
+          "promoPrice": 2,
+          "savings": 0.99,
+          "savingsPct": 33,
+          "size": "32 oz"
+        },
+        {
+          "ingredient": "chicken broth",
+          "dealName": "Swanson® Beef Broth, 14.5 Oz Can",
+          "promoPrice": 1,
+          "savings": 0.49,
+          "savingsPct": 33,
+          "size": "14.5 oz"
+        },
+        {
+          "ingredient": "chicken broth",
+          "dealName": "Swanson® Chicken Broth",
+          "promoPrice": 2,
+          "savings": 0.99,
+          "savingsPct": 33,
+          "size": "32 oz"
+        },
+        {
+          "ingredient": "olive oil",
+          "dealName": "Bertolli Extra Virgin Olive Oil, Rich Taste",
+          "promoPrice": 7.99,
+          "savings": 3.5,
+          "savingsPct": 30,
+          "size": "16.9 fl oz"
+        },
+        {
+          "ingredient": "chicken broth",
+          "dealName": "Kroger® Chicken Breast Deli Thin Sliced",
+          "promoPrice": 2.99,
+          "savings": 0.8,
+          "savingsPct": 21,
+          "size": "9 oz"
+        },
+        {
+          "ingredient": "sweet potatoes",
+          "dealName": "Kroger® Sweet Potato",
+          "promoPrice": 3.99,
+          "savings": 1,
+          "savingsPct": 20,
+          "size": "3 lb"
+        },
+        {
+          "ingredient": "to pork shoulder",
+          "dealName": "Kroger® Pork Steak Ready Shoulder Butt",
+          "promoPrice": 2.49,
+          "savings": 0.5,
+          "savingsPct": 17,
+          "size": "1 lb"
+        },
+        {
+          "ingredient": "to cloves garlic",
+          "dealName": "Spice World® Fresh Diced Garlic",
+          "promoPrice": 3,
+          "savings": 0.49,
+          "savingsPct": 14,
+          "size": "5 oz"
+        },
+        {
+          "ingredient": "chicken broth",
+          "dealName": "Simple Truth® Natural Boneless and Skinless Fresh Chicken Thighs Griller Pack BIG DEAL!",
+          "promoPrice": 4.49,
+          "savings": 0.5,
+          "savingsPct": 10,
+          "size": "1 lb"
+        }
+      ],
+      "totalSavings": 9.26,
+      "dealCount": 9
+    },
+    {
       "title": "MealDB - Lamb tomato and sweet spices",
       "meal": "dinner",
       "style": "meat",
@@ -65119,6 +65398,63 @@
         }
       ],
       "totalSavings": 4.66,
+      "dealCount": 6
+    },
+    {
+      "title": "Baked chicken nuggets",
+      "meal": "dinner",
+      "style": "meat",
+      "onSaleIngredients": [
+        {
+          "ingredient": "all-purpose flour",
+          "dealName": "King Arthur All Purpose Unbleached Flour, Non-GMO Project, Certified Kosher, No Preservatives",
+          "promoPrice": 5,
+          "savings": 1.99,
+          "savingsPct": 28,
+          "size": "5 lbs"
+        },
+        {
+          "ingredient": "egg",
+          "dealName": "Kroger® Cage Free Grade AA Large White Eggs",
+          "promoPrice": 1.5,
+          "savings": 0.49,
+          "savingsPct": 25,
+          "size": "12 ct"
+        },
+        {
+          "ingredient": "chicken breast",
+          "dealName": "Kroger® Chicken Breast Deli Thin Sliced",
+          "promoPrice": 2.99,
+          "savings": 0.8,
+          "savingsPct": 21,
+          "size": "9 oz"
+        },
+        {
+          "ingredient": "egg",
+          "dealName": "No Yolks® Extra Broad Egg Noodles",
+          "promoPrice": 2.49,
+          "savings": 0.5,
+          "savingsPct": 17,
+          "size": "12 oz"
+        },
+        {
+          "ingredient": "chicken breast",
+          "dealName": "Simple Truth® Natural Boneless and Skinless Fresh Chicken Thighs Griller Pack BIG DEAL!",
+          "promoPrice": 4.49,
+          "savings": 0.5,
+          "savingsPct": 10,
+          "size": "1 lb"
+        },
+        {
+          "ingredient": "panko bread crumbs",
+          "dealName": "Aleia's® Panko Bread Crumbs",
+          "promoPrice": 5.79,
+          "savings": 0.2,
+          "savingsPct": 3,
+          "size": "7 oz"
+        }
+      ],
+      "totalSavings": 4.48,
       "dealCount": 6
     },
     {

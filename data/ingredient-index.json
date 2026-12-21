@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T23:27:31.155Z",
-  "total_ingredients": 2224,
+  "generated_at": "2026-12-21T15:31:52.783Z",
+  "total_ingredients": 2230,
   "entries": [
     {
       "ingredient": "- chicken breasts",
@@ -94,6 +94,7 @@
         "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "dinner-baked-casserole-homemade-pizza",
         "dinner-baked-casserole-suggested-eggplant-parmesan",
+        "dinner-meat-baked-chicken-nuggets",
         "dinner-meat-chicken-parm",
         "dinner-meat-fried-chicken",
         "dinner-meat-round-steak-stroganoff",
@@ -300,6 +301,12 @@
       "recipe_ids": [
         "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw"
+      ]
+    },
+    {
+      "ingredient": "avocados",
+      "recipe_ids": [
+        "dinner-meat-carnitas-over-sweet-potatoes"
       ]
     },
     {
@@ -2100,6 +2107,7 @@
     {
       "ingredient": "chicken breast",
       "recipe_ids": [
+        "dinner-meat-baked-chicken-nuggets",
         "dinner-meat-mealdb-chick-fil-a-sandwich",
         "dinner-meat-mealdb-chicken-fajita-mac-and-cheese",
         "dinner-meat-mealdb-chicken-ham-and-leek-pie",
@@ -2129,6 +2137,7 @@
       "ingredient": "chicken broth",
       "recipe_ids": [
         "dinner-meat-bbq-in-crockpot",
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-pork-chops",
         "dinner-rice-or-pasta-suggested-one-pot-chicken-and-rice",
         "dinner-rice-or-pasta-tortellini-with-sausage-spinach-mushrooms-lemon",
@@ -2457,6 +2466,7 @@
       "recipe_ids": [
         "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-mealdb-venezuelan-sancocho",
         "dinner-soup-or-stew-chicken-tortilla-soup",
         "dinner-soup-or-stew-chicken-tortilla-soup-in-crock-pot",
@@ -3773,6 +3783,7 @@
         "breakfast-meat-greek-pitas-with-turkey-meat",
         "dinner-baked-casserole-suggested-eggplant-parmesan",
         "dinner-handheld-suggested-sausage-and-peppers",
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-chicken-parm",
         "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-beef-empanadas",
@@ -4038,6 +4049,7 @@
         "dinner-bowls-mealdb-shakshouka",
         "dinner-bowls-mealdb-yorkshire-puddings",
         "dinner-handheld-mealdb-cream-cheese-tart",
+        "dinner-meat-baked-chicken-nuggets",
         "dinner-meat-mealdb-beef-empanadas",
         "dinner-meat-mealdb-beef-lo-mein",
         "dinner-meat-mealdb-boxty-breakfast",
@@ -8002,6 +8014,7 @@
         "breakfast-meat-white-chicken-chili",
         "dinner-bowls-mealdb-venezuelan-turnovers",
         "dinner-meat-bbq-in-crockpot",
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-cheeseburgers",
         "dinner-meat-chicken-parm",
         "dinner-meat-chicken-wings",
@@ -10374,10 +10387,17 @@
       "recipe_ids": [
         "dinner-handheld-suggested-fish-tacos-with-cabbage-slaw",
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-tacos",
         "dinner-seafood-mealdb-tom-yum-hot-sour-soup-with-prawns",
         "dinner-seafood-mealdb-tom-yum-soup-with-prawns",
         "dinner-vegetarian-mealdb-thai-pumpkin-soup"
+      ]
+    },
+    {
+      "ingredient": "lime juice for the guacamole",
+      "recipe_ids": [
+        "dinner-meat-carnitas-over-sweet-potatoes"
       ]
     },
     {
@@ -11204,6 +11224,7 @@
         "dinner-handheld-suggested-shrimp-tacos-with-mango-slaw",
         "dinner-meat-braised-short-ribs",
         "dinner-meat-camper-chicken-enchiladas",
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-chicken-parm",
         "dinner-meat-chili",
         "dinner-meat-grilled-chicken-with-potato-salad",
@@ -11331,6 +11352,7 @@
         "dinner-bowls-mealdb-pierogi-polish-dumplings",
         "dinner-bowls-mealdb-polish-patties-kotlety",
         "dinner-bowls-mealdb-venezuelan-turnovers",
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-mealdb-algerian-kefta-meatballs",
         "dinner-meat-mealdb-arepa-pelua",
         "dinner-meat-mealdb-arroz-al-horno-baked-rice",
@@ -11488,6 +11510,7 @@
     {
       "ingredient": "orange juice",
       "recipe_ids": [
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-mealdb-chinese-orange-chicken"
       ]
     },
@@ -11655,6 +11678,12 @@
       "ingredient": "paneer cheese cubed",
       "recipe_ids": [
         "dinner-vegetarian-suggested-saag-paneer"
+      ]
+    },
+    {
+      "ingredient": "panko bread crumbs",
+      "recipe_ids": [
+        "dinner-meat-baked-chicken-nuggets"
       ]
     },
     {
@@ -12776,6 +12805,7 @@
     {
       "ingredient": "red onion",
       "recipe_ids": [
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "lunch-handheld-suggested-quesadillas"
       ]
     },
@@ -13219,7 +13249,9 @@
         "dinner-bowls-mealdb-zemiakov-placky",
         "dinner-bowls-suggested-chicken-tikka-masala",
         "dinner-bowls-suggested-vegetable-curry",
+        "dinner-meat-baked-chicken-nuggets",
         "dinner-meat-bbq-in-crockpot",
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-chicken-wings",
         "dinner-meat-fried-chicken",
         "dinner-meat-mealdb-algerian-kefta-meatballs",
@@ -15264,6 +15296,7 @@
       "ingredient": "sweet potatoes",
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-jamaican-sweet-potato-pudding",
+        "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-mealdb-vietnamese-lamb-shanks-with-sweet-potatoes"
       ]
     },
@@ -17030,6 +17063,18 @@
       ]
     },
     {
+      "ingredient": "to bay leaves",
+      "recipe_ids": [
+        "dinner-meat-carnitas-over-sweet-potatoes"
+      ]
+    },
+    {
+      "ingredient": "to cloves garlic",
+      "recipe_ids": [
+        "dinner-meat-carnitas-over-sweet-potatoes"
+      ]
+    },
+    {
       "ingredient": "to glaze egg",
       "recipe_ids": [
         "dinner-meat-mealdb-tourtiere"
@@ -17066,6 +17111,12 @@
       "ingredient": "to glaze mixed peel",
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-madeira-cake"
+      ]
+    },
+    {
+      "ingredient": "to pork shoulder",
+      "recipe_ids": [
+        "dinner-meat-carnitas-over-sweet-potatoes"
       ]
     },
     {
