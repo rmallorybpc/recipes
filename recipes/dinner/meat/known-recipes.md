@@ -18,6 +18,8 @@
 - Deconstructed steak sandwiches with cheese
 
 - Beef and broccoli
+- Carnitas over sweet potatoes
+- Baked chicken nuggets
 
 - Suggested - Japanese chicken katsu
 - Suggested - Butter chicken
