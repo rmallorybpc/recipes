@@ -101,7 +101,7 @@ const RECIPES = [
   },
   { name: "Beef and broccoli", meal: "dinner", style: "meat" },
   { name: "Carnitas over sweet potatoes", meal: "dinner", style: "meat" },
-  { name: "Baked chicken nuggets", meal: "dinner", style: "meat" },
+  { name: "Just Bare chicken nuggets", meal: "dinner", style: "meat" },
   { name: "Suggested - Turkey and avocado wrap", meal: "lunch", style: "handheld" },
   { name: "Suggested - Greek salad with chicken", meal: "lunch", style: "bowls" },
   { name: "Suggested - BLT sandwich", meal: "lunch", style: "handheld" },

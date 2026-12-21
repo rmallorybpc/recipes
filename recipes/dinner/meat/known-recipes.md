@@ -19,7 +19,7 @@
 
 - Beef and broccoli
 - Carnitas over sweet potatoes
-- Baked chicken nuggets
+- Just Bare chicken nuggets
 
 - Suggested - Japanese chicken katsu
 - Suggested - Butter chicken
