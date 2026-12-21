@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T15:31:52.773Z",
+  "generated_at": "2026-12-21T18:27:55.719Z",
   "stats": {
     "total_recipes": 700,
     "with_existing_source": 694,
     "resolved_from_search": 0,
-    "scraped_ingredients": 11,
-    "markdown_fallback": 665,
-    "heuristic_only": 0
+    "scraped_ingredients": 9,
+    "markdown_fallback": 666,
+    "heuristic_only": 1
   },
   "recipes": [
     {
@@ -103,35 +103,19 @@
       "resolved_source_url": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/",
       "source_origin": "existing_source",
       "ingredients": [
-        "2 cups granulated sugar",
-        "1/2 cup applesauce",
-        "1/2 cup oil",
-        "3 eggs",
-        "2 teaspoons vanilla extract",
-        "3 cups all-purpose flour",
-        "2 teaspoons baking soda",
-        "1 1/2 teaspoons ground cinnamon",
-        "1 teaspoon salt",
-        "1/4 teaspoon baking powder",
-        "2 cups shredded zucchini (water squeezed out)",
-        "1 can crushed pineapple ((8-ounce), well drained)"
+        "zucchini",
+        "flour",
+        "butter",
+        "baking powder"
       ],
       "ingredients_normalized": [
-        "granulated sugar",
-        "applesauce",
-        "oil",
-        "eggs",
-        "vanilla extract",
-        "all-purpose flour",
-        "baking soda",
-        "ground cinnamon",
-        "salt",
-        "baking powder",
-        "shredded zucchini",
-        "can crushed pineapple well drained"
+        "zucchini",
+        "flour",
+        "butter",
+        "baking powder"
       ],
-      "ingredient_source": "source_scrape",
-      "confidence": 0.95
+      "ingredient_source": "title_heuristic",
+      "confidence": 0.45
     },
     {
       "title": "Suggested - Banana oat pancakes",
@@ -8080,31 +8064,6 @@
       "confidence": 0.75
     },
     {
-      "title": "Baked chicken nuggets",
-      "meal": "dinner",
-      "style": "meat",
-      "source_url": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/",
-      "id": "dinner-meat-baked-chicken-nuggets",
-      "resolved_source_url": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/",
-      "source_origin": "existing_source",
-      "ingredients": [
-        "1 pound chicken breast ((or tenders))",
-        "1 egg ((lightly beaten))",
-        "1/3 cup all-purpose flour ((or gluten-free flour))",
-        "1 1/4 cups panko bread crumbs",
-        "1/4 teaspoon salt"
-      ],
-      "ingredients_normalized": [
-        "chicken breast",
-        "egg",
-        "all-purpose flour",
-        "panko bread crumbs",
-        "salt"
-      ],
-      "ingredient_source": "source_scrape",
-      "confidence": 0.95
-    },
-    {
       "title": "BBQ in crockpot",
       "meal": "dinner",
       "style": "meat",
@@ -8590,6 +8549,25 @@
         "smoked paprika",
         "salt and pepper",
         "lemon wedges"
+      ],
+      "ingredient_source": "markdown_recipe",
+      "confidence": 0.75
+    },
+    {
+      "title": "Just Bare chicken nuggets",
+      "meal": "dinner",
+      "style": "meat",
+      "source_url": "https://justbare.com/product/lightly-breaded-chicken-breast-chunks-family-pack/",
+      "id": "dinner-meat-just-bare-chicken-nuggets",
+      "resolved_source_url": "https://justbare.com/product/lightly-breaded-chicken-breast-chunks-family-pack/",
+      "source_origin": "existing_source",
+      "ingredients": [
+        "12 oz Just Bare Lightly Breaded Chicken Breast Chunks, frozen (about 4 servings)",
+        "ketchup, ranch, or marinara for dipping"
+      ],
+      "ingredients_normalized": [
+        "just bare lightly breaded chicken breast chunks frozen",
+        "ketchup ranch or marinara for dipping"
       ],
       "ingredient_source": "markdown_recipe",
       "confidence": 0.75

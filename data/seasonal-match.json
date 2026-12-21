@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:31:52.809Z",
+  "generatedAt": "2026-12-21T18:27:55.759Z",
   "region": "colorado",
   "regionLabel": "Colorado",
   "totalRecipes": 700,
@@ -26651,53 +26651,6 @@
       "seasonalScore": 2
     },
     {
-      "title": "Pineapple zucchini muffin",
-      "meal": "breakfast",
-      "style": "baked-casserole",
-      "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/",
-      "seasonalIngredients": [
-        {
-          "ingredient": "apples",
-          "peak": [
-            9,
-            10
-          ],
-          "available": [
-            8,
-            9,
-            10,
-            11
-          ],
-          "matchedTerm": "1/2 cup applesauce"
-        },
-        {
-          "ingredient": "zucchini",
-          "peak": [
-            8
-          ],
-          "available": [
-            7,
-            8,
-            9
-          ],
-          "matchedTerm": "2 cups shredded zucchini (water squeezed out)"
-        }
-      ],
-      "bestMonths": [
-        8,
-        9,
-        10
-      ],
-      "availableMonths": [
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "seasonalScore": 2
-    },
-    {
       "title": "Pork chops",
       "meal": "dinner",
       "style": "meat",
@@ -32364,6 +32317,35 @@
       "seasonalScore": 1
     },
     {
+      "title": "Pineapple zucchini muffin",
+      "meal": "breakfast",
+      "style": "baked-casserole",
+      "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/",
+      "seasonalIngredients": [
+        {
+          "ingredient": "zucchini",
+          "peak": [
+            8
+          ],
+          "available": [
+            7,
+            8,
+            9
+          ],
+          "matchedTerm": "zucchini"
+        }
+      ],
+      "bestMonths": [
+        8
+      ],
+      "availableMonths": [
+        7,
+        8,
+        9
+      ],
+      "seasonalScore": 1
+    },
+    {
       "title": "Skillet meatloaf / cheeseburger meatloaf",
       "meal": "dinner",
       "style": "meat",
@@ -32537,16 +32519,6 @@
       "seasonalScore": 1
     },
     {
-      "title": "Baked chicken nuggets",
-      "meal": "dinner",
-      "style": "meat",
-      "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/",
-      "seasonalIngredients": [],
-      "bestMonths": [],
-      "availableMonths": [],
-      "seasonalScore": 0
-    },
-    {
       "title": "Big daddy biscuits",
       "meal": "breakfast",
       "style": "baked-casserole",
@@ -32561,6 +32533,16 @@
       "meal": "breakfast",
       "style": "baked-casserole",
       "source": "https://www.recipetineats.com/easy-yeast-bread-recipe-no-knead/",
+      "seasonalIngredients": [],
+      "bestMonths": [],
+      "availableMonths": [],
+      "seasonalScore": 0
+    },
+    {
+      "title": "Just Bare chicken nuggets",
+      "meal": "dinner",
+      "style": "meat",
+      "source": "https://justbare.com/product/lightly-breaded-chicken-breast-chunks-family-pack/",
       "seasonalIngredients": [],
       "bestMonths": [],
       "availableMonths": [],

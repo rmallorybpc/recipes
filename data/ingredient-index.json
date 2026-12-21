@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T15:31:52.783Z",
-  "total_ingredients": 2230,
+  "generated_at": "2026-12-21T18:27:55.732Z",
+  "total_ingredients": 2228,
   "entries": [
     {
       "ingredient": "- chicken breasts",
@@ -91,10 +91,8 @@
       "ingredient": "all-purpose flour",
       "recipe_ids": [
         "breakfast-baked-casserole-big-daddy-biscuits",
-        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "dinner-baked-casserole-homemade-pizza",
         "dinner-baked-casserole-suggested-eggplant-parmesan",
-        "dinner-meat-baked-chicken-nuggets",
         "dinner-meat-chicken-parm",
         "dinner-meat-fried-chicken",
         "dinner-meat-round-steak-stroganoff",
@@ -222,12 +220,6 @@
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-apple-cake",
         "dinner-meat-mealdb-skillet-apple-pork-chops-with-roasted-sweet-potatoes-zucchini"
-      ]
-    },
-    {
-      "ingredient": "applesauce",
-      "recipe_ids": [
-        "breakfast-baked-casserole-pineapple-zucchini-muffin"
       ]
     },
     {
@@ -457,8 +449,7 @@
     {
       "ingredient": "baking soda",
       "recipe_ids": [
-        "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins",
-        "breakfast-baked-casserole-pineapple-zucchini-muffin"
+        "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins"
       ]
     },
     {
@@ -1419,6 +1410,7 @@
     {
       "ingredient": "butter",
       "recipe_ids": [
+        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "breakfast-handheld-suggested-breakfast-burritos",
         "dinner-baked-casserole-mealdb-fyrstekake-norwegian-prince-cake",
         "dinner-baked-casserole-mealdb-jam-jam-cookies",
@@ -1594,12 +1586,6 @@
       "recipe_ids": [
         "dinner-baked-casserole-mealdb-hot-chocolate-fudge",
         "dinner-baked-casserole-mealdb-passion-fruit-mousse"
-      ]
-    },
-    {
-      "ingredient": "can crushed pineapple well drained",
-      "recipe_ids": [
-        "breakfast-baked-casserole-pineapple-zucchini-muffin"
       ]
     },
     {
@@ -2107,7 +2093,6 @@
     {
       "ingredient": "chicken breast",
       "recipe_ids": [
-        "dinner-meat-baked-chicken-nuggets",
         "dinner-meat-mealdb-chick-fil-a-sandwich",
         "dinner-meat-mealdb-chicken-fajita-mac-and-cheese",
         "dinner-meat-mealdb-chicken-ham-and-leek-pie",
@@ -4049,7 +4034,6 @@
         "dinner-bowls-mealdb-shakshouka",
         "dinner-bowls-mealdb-yorkshire-puddings",
         "dinner-handheld-mealdb-cream-cheese-tart",
-        "dinner-meat-baked-chicken-nuggets",
         "dinner-meat-mealdb-beef-empanadas",
         "dinner-meat-mealdb-beef-lo-mein",
         "dinner-meat-mealdb-boxty-breakfast",
@@ -4148,7 +4132,6 @@
       "ingredient": "eggs",
       "recipe_ids": [
         "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins",
-        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "breakfast-vegetarian-suggested-avocado-toast-with-egg",
         "dinner-baked-casserole-mealdb-apam-balik",
@@ -4594,6 +4577,7 @@
       "ingredient": "flour",
       "recipe_ids": [
         "breakfast-baked-casserole-crusty-bread",
+        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "dinner-baked-casserole-mealdb-beavertails",
         "dinner-baked-casserole-mealdb-bleskiver",
         "dinner-baked-casserole-mealdb-fruit-and-cream-cheese-breakfast-pastries",
@@ -8281,7 +8265,6 @@
     {
       "ingredient": "granulated sugar",
       "recipe_ids": [
-        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "dinner-baked-casserole-mealdb-fyrstekake-norwegian-prince-cake",
         "dinner-baked-casserole-mealdb-kv-fjord-cake-verdens-beste-world-s-best-cake",
         "dinner-baked-casserole-mealdb-suksessterte-norwegian-almond-success-cake",
@@ -8570,7 +8553,6 @@
     {
       "ingredient": "ground cinnamon",
       "recipe_ids": [
-        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "dinner-baked-casserole-mealdb-apple-cake",
         "dinner-baked-casserole-mealdb-baklava-with-spiced-nuts-ricotta-chocolate",
         "dinner-baked-casserole-mealdb-cornes-de-gazelle-gazelle-horns",
@@ -9461,6 +9443,12 @@
       ]
     },
     {
+      "ingredient": "just bare lightly breaded chicken breast chunks frozen",
+      "recipe_ids": [
+        "dinner-meat-just-bare-chicken-nuggets"
+      ]
+    },
+    {
       "ingredient": "kabanos sausages",
       "recipe_ids": [
         "dinner-meat-mealdb-rosemary-braised-red-cabbage-with-kabanos"
@@ -9504,6 +9492,12 @@
       "ingredient": "ketchup mixed with brown sugar for glaze",
       "recipe_ids": [
         "dinner-meat-skillet-meatloaf-cheeseburger-meatloaf"
+      ]
+    },
+    {
+      "ingredient": "ketchup ranch or marinara for dipping",
+      "recipe_ids": [
+        "dinner-meat-just-bare-chicken-nuggets"
       ]
     },
     {
@@ -11175,7 +11169,6 @@
     {
       "ingredient": "oil",
       "recipe_ids": [
-        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "dinner-baked-casserole-mealdb-apam-balik",
         "dinner-baked-casserole-mealdb-banana-pancakes",
         "dinner-bowls-mealdb-jamaican-fried-dumplings",
@@ -11678,12 +11671,6 @@
       "ingredient": "paneer cheese cubed",
       "recipe_ids": [
         "dinner-vegetarian-suggested-saag-paneer"
-      ]
-    },
-    {
-      "ingredient": "panko bread crumbs",
-      "recipe_ids": [
-        "dinner-meat-baked-chicken-nuggets"
       ]
     },
     {
@@ -13199,7 +13186,6 @@
       "recipe_ids": [
         "breakfast-baked-casserole-big-daddy-biscuits",
         "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins",
-        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "dinner-baked-casserole-homemade-pizza",
         "dinner-baked-casserole-mealdb-apam-balik",
@@ -13249,7 +13235,6 @@
         "dinner-bowls-mealdb-zemiakov-placky",
         "dinner-bowls-suggested-chicken-tikka-masala",
         "dinner-bowls-suggested-vegetable-curry",
-        "dinner-meat-baked-chicken-nuggets",
         "dinner-meat-bbq-in-crockpot",
         "dinner-meat-carnitas-over-sweet-potatoes",
         "dinner-meat-chicken-wings",
@@ -13876,12 +13861,6 @@
       "ingredient": "shredded spring onions",
       "recipe_ids": [
         "dinner-seafood-mealdb-cajun-spiced-fish-tacos"
-      ]
-    },
-    {
-      "ingredient": "shredded zucchini",
-      "recipe_ids": [
-        "breakfast-baked-casserole-pineapple-zucchini-muffin"
       ]
     },
     {
@@ -17973,7 +17952,6 @@
       "ingredient": "vanilla extract",
       "recipe_ids": [
         "breakfast-baked-casserole-flourless-chickpea-peanut-butter-muffins",
-        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "breakfast-baked-casserole-suggested-banana-oat-pancakes",
         "breakfast-bowls-suggested-greek-yogurt-parfait",
         "dinner-baked-casserole-mealdb-apple-cake",
@@ -18673,6 +18651,7 @@
     {
       "ingredient": "zucchini",
       "recipe_ids": [
+        "breakfast-baked-casserole-pineapple-zucchini-muffin",
         "dinner-bowls-suggested-roasted-vegetable-grain-bowls",
         "dinner-meat-mealdb-chorba-hamra-bel-frik-algerian-lamb-tomato-and-freekeh-soup",
         "dinner-meat-mealdb-skillet-apple-pork-chops-with-roasted-sweet-potatoes-zucchini",

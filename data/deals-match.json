@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:31:52.862Z",
+  "generatedAt": "2026-12-21T18:27:55.817Z",
   "weekOf": "2026-12-16",
   "locationId": "62000100",
   "chain": "King Soopers",
@@ -2845,6 +2845,12 @@
           "source": "https://www.ambitiouskitchen.com/flourless-peanut-butter-chickpea-muffins/"
         },
         {
+          "title": "Pineapple zucchini muffin",
+          "meal": "breakfast",
+          "style": "baked-casserole",
+          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
+        },
+        {
           "title": "Suggested - Breakfast burritos",
           "meal": "breakfast",
           "style": "handheld",
@@ -5437,12 +5443,6 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0004179000160",
       "matchedRecipes": [
         {
-          "title": "Pineapple zucchini muffin",
-          "meal": "breakfast",
-          "style": "baked-casserole",
-          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
-        },
-        {
           "title": "Greek pitas with chicken",
           "meal": "breakfast",
           "style": "meat",
@@ -7879,12 +7879,6 @@
           "source": "https://www.themealdb.com/meal/53089"
         },
         {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
-        },
-        {
           "title": "Chicken parm",
           "meal": "dinner",
           "style": "meat",
@@ -8023,12 +8017,6 @@
           "meal": "breakfast",
           "style": "baked-casserole",
           "source": "https://www.ambitiouskitchen.com/flourless-peanut-butter-chickpea-muffins/"
-        },
-        {
-          "title": "Pineapple zucchini muffin",
-          "meal": "breakfast",
-          "style": "baked-casserole",
-          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
         }
       ]
     },
@@ -8257,6 +8245,12 @@
           "meal": "breakfast",
           "style": "baked-casserole",
           "source": "https://www.ambitiouskitchen.com/flourless-peanut-butter-chickpea-muffins/"
+        },
+        {
+          "title": "Pineapple zucchini muffin",
+          "meal": "breakfast",
+          "style": "baked-casserole",
+          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
         },
         {
           "title": "Suggested - Banana oat pancakes",
@@ -9545,12 +9539,6 @@
           "source": "https://www.ambitiouskitchen.com/flourless-peanut-butter-chickpea-muffins/"
         },
         {
-          "title": "Pineapple zucchini muffin",
-          "meal": "breakfast",
-          "style": "baked-casserole",
-          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
-        },
-        {
           "title": "Suggested - Banana oat pancakes",
           "meal": "breakfast",
           "style": "baked-casserole",
@@ -10149,12 +10137,6 @@
           "meal": "dinner",
           "style": "handheld",
           "source": "https://www.themealdb.com/meal/52779"
-        },
-        {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
         },
         {
           "title": "Chicken parm",
@@ -13145,12 +13127,6 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001952155005",
       "matchedRecipes": [
         {
-          "title": "Pineapple zucchini muffin",
-          "meal": "breakfast",
-          "style": "baked-casserole",
-          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
-        },
-        {
           "title": "Greek pitas with chicken",
           "meal": "breakfast",
           "style": "meat",
@@ -14611,12 +14587,6 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111085605",
       "matchedRecipes": [
         {
-          "title": "Pineapple zucchini muffin",
-          "meal": "breakfast",
-          "style": "baked-casserole",
-          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
-        },
-        {
           "title": "MealDB - Apam balik",
           "meal": "dinner",
           "style": "baked-casserole",
@@ -15369,12 +15339,6 @@
           "source": "https://www.damndelicious.net/2014/06/13/chicken-lettuce-wraps/"
         },
         {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
-        },
-        {
           "title": "BBQ in crockpot",
           "meal": "dinner",
           "style": "meat",
@@ -15415,6 +15379,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.bonappetit.com/recipe/grilled-chicken-and-potato-salad"
+        },
+        {
+          "title": "Just Bare chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://justbare.com/product/lightly-breaded-chicken-breast-chunks-family-pack/"
         },
         {
           "title": "MealDB - 15-minute chicken & halloumi burgers",
@@ -17141,12 +17111,6 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001282200907",
       "matchedRecipes": [
         {
-          "title": "Pineapple zucchini muffin",
-          "meal": "breakfast",
-          "style": "baked-casserole",
-          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
-        },
-        {
           "title": "Peanut chicken lettuce wraps with ginger garlic sauce",
           "meal": "breakfast",
           "style": "meat",
@@ -17407,12 +17371,6 @@
           "source": "https://www.damndelicious.net/2014/06/13/chicken-lettuce-wraps/"
         },
         {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
-        },
-        {
           "title": "BBQ in crockpot",
           "meal": "dinner",
           "style": "meat",
@@ -17453,6 +17411,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.bonappetit.com/recipe/grilled-chicken-and-potato-salad"
+        },
+        {
+          "title": "Just Bare chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://justbare.com/product/lightly-breaded-chicken-breast-chunks-family-pack/"
         },
         {
           "title": "MealDB - 15-minute chicken & halloumi burgers",
@@ -21371,12 +21335,6 @@
           "meal": "dinner",
           "style": "handheld",
           "source": "https://www.themealdb.com/meal/52779"
-        },
-        {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
         },
         {
           "title": "Braised short ribs",
@@ -26101,12 +26059,6 @@
           "source": "https://www.themealdb.com/meal/52779"
         },
         {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
-        },
-        {
           "title": "Braised short ribs",
           "meal": "dinner",
           "style": "meat",
@@ -27249,12 +27201,6 @@
           "meal": "dinner",
           "style": "bowls",
           "source": "https://www.themealdb.com/meal/53089"
-        },
-        {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
         },
         {
           "title": "Chicken parm",
@@ -30895,12 +30841,6 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111087856",
       "matchedRecipes": [
         {
-          "title": "Pineapple zucchini muffin",
-          "meal": "breakfast",
-          "style": "baked-casserole",
-          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
-        },
-        {
           "title": "Greek pitas with chicken",
           "meal": "breakfast",
           "style": "meat",
@@ -33853,12 +33793,6 @@
           "source": "https://www.damndelicious.net/2014/06/13/chicken-lettuce-wraps/"
         },
         {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
-        },
-        {
           "title": "BBQ in crockpot",
           "meal": "dinner",
           "style": "meat",
@@ -33899,6 +33833,12 @@
           "meal": "dinner",
           "style": "meat",
           "source": "https://www.bonappetit.com/recipe/grilled-chicken-and-potato-salad"
+        },
+        {
+          "title": "Just Bare chicken nuggets",
+          "meal": "dinner",
+          "style": "meat",
+          "source": "https://justbare.com/product/lightly-breaded-chicken-breast-chunks-family-pack/"
         },
         {
           "title": "MealDB - 15-minute chicken & halloumi burgers",
@@ -36697,12 +36637,6 @@
           "source": "https://www.ambitiouskitchen.com/flourless-peanut-butter-chickpea-muffins/"
         },
         {
-          "title": "Pineapple zucchini muffin",
-          "meal": "breakfast",
-          "style": "baked-casserole",
-          "source": "https://www.blessthismessplease.com/zucchini-pineapple-muffins/"
-        },
-        {
           "title": "Suggested - Banana oat pancakes",
           "meal": "breakfast",
           "style": "baked-casserole",
@@ -37301,12 +37235,6 @@
           "meal": "dinner",
           "style": "handheld",
           "source": "https://www.themealdb.com/meal/52779"
-        },
-        {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
         },
         {
           "title": "Chicken parm",
@@ -41222,12 +41150,6 @@
       "size": "7 oz",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0085593000196",
       "matchedRecipes": [
-        {
-          "title": "Baked chicken nuggets",
-          "meal": "dinner",
-          "style": "meat",
-          "source": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/"
-        },
         {
           "title": "Suggested - Japanese chicken katsu",
           "meal": "dinner",
@@ -58415,71 +58337,6 @@
       "dealCount": 8
     },
     {
-      "title": "Pineapple zucchini muffin",
-      "meal": "breakfast",
-      "style": "baked-casserole",
-      "onSaleIngredients": [
-        {
-          "ingredient": "oil",
-          "dealName": "Bertolli Extra Virgin Olive Oil, Rich Taste",
-          "promoPrice": 7.99,
-          "savings": 3.5,
-          "savingsPct": 30,
-          "size": "16.9 fl oz"
-        },
-        {
-          "ingredient": "all-purpose flour",
-          "dealName": "King Arthur All Purpose Unbleached Flour, Non-GMO Project, Certified Kosher, No Preservatives",
-          "promoPrice": 5,
-          "savings": 1.99,
-          "savingsPct": 28,
-          "size": "5 lbs"
-        },
-        {
-          "ingredient": "baking soda",
-          "dealName": "ARM & HAMMER Pure Baking Soda",
-          "promoPrice": 1.33,
-          "savings": 0.46,
-          "savingsPct": 26,
-          "size": "1 lb"
-        },
-        {
-          "ingredient": "eggs",
-          "dealName": "Kroger® Cage Free Grade AA Large White Eggs",
-          "promoPrice": 1.5,
-          "savings": 0.49,
-          "savingsPct": 25,
-          "size": "12 ct"
-        },
-        {
-          "ingredient": "baking powder",
-          "dealName": "Beyond Good Organic Pure Ground Vanilla Powder",
-          "promoPrice": 15.74,
-          "savings": 4.25,
-          "savingsPct": 21,
-          "size": "1 oz"
-        },
-        {
-          "ingredient": "oil",
-          "dealName": "Kroger® 100% Pure Vegetable Oil",
-          "promoPrice": 3.49,
-          "savings": 0.9,
-          "savingsPct": 21,
-          "size": "48 fl oz"
-        },
-        {
-          "ingredient": "oil",
-          "dealName": "Kadoya Pure Sesame Oil",
-          "promoPrice": 4.79,
-          "savings": 1.2,
-          "savingsPct": 20,
-          "size": "5.5 fl oz"
-        }
-      ],
-      "totalSavings": 12.79,
-      "dealCount": 7
-    },
-    {
       "title": "MealDB - Banana Pancakes",
       "meal": "dinner",
       "style": "baked-casserole",
@@ -65401,63 +65258,6 @@
       "dealCount": 6
     },
     {
-      "title": "Baked chicken nuggets",
-      "meal": "dinner",
-      "style": "meat",
-      "onSaleIngredients": [
-        {
-          "ingredient": "all-purpose flour",
-          "dealName": "King Arthur All Purpose Unbleached Flour, Non-GMO Project, Certified Kosher, No Preservatives",
-          "promoPrice": 5,
-          "savings": 1.99,
-          "savingsPct": 28,
-          "size": "5 lbs"
-        },
-        {
-          "ingredient": "egg",
-          "dealName": "Kroger® Cage Free Grade AA Large White Eggs",
-          "promoPrice": 1.5,
-          "savings": 0.49,
-          "savingsPct": 25,
-          "size": "12 ct"
-        },
-        {
-          "ingredient": "chicken breast",
-          "dealName": "Kroger® Chicken Breast Deli Thin Sliced",
-          "promoPrice": 2.99,
-          "savings": 0.8,
-          "savingsPct": 21,
-          "size": "9 oz"
-        },
-        {
-          "ingredient": "egg",
-          "dealName": "No Yolks® Extra Broad Egg Noodles",
-          "promoPrice": 2.49,
-          "savings": 0.5,
-          "savingsPct": 17,
-          "size": "12 oz"
-        },
-        {
-          "ingredient": "chicken breast",
-          "dealName": "Simple Truth® Natural Boneless and Skinless Fresh Chicken Thighs Griller Pack BIG DEAL!",
-          "promoPrice": 4.49,
-          "savings": 0.5,
-          "savingsPct": 10,
-          "size": "1 lb"
-        },
-        {
-          "ingredient": "panko bread crumbs",
-          "dealName": "Aleia's® Panko Bread Crumbs",
-          "promoPrice": 5.79,
-          "savings": 0.2,
-          "savingsPct": 3,
-          "size": "7 oz"
-        }
-      ],
-      "totalSavings": 4.48,
-      "dealCount": 6
-    },
-    {
       "title": "MealDB - Spiced tortilla",
       "meal": "dinner",
       "style": "vegetarian",
@@ -70370,6 +70170,47 @@
         }
       ],
       "totalSavings": 8.8,
+      "dealCount": 4
+    },
+    {
+      "title": "Pineapple zucchini muffin",
+      "meal": "breakfast",
+      "style": "baked-casserole",
+      "onSaleIngredients": [
+        {
+          "ingredient": "butter",
+          "dealName": "Kroger® Creamy Peanut Butter",
+          "promoPrice": 1.67,
+          "savings": 0.92,
+          "savingsPct": 36,
+          "size": "16 oz"
+        },
+        {
+          "ingredient": "flour",
+          "dealName": "King Arthur All Purpose Unbleached Flour, Non-GMO Project, Certified Kosher, No Preservatives",
+          "promoPrice": 5,
+          "savings": 1.99,
+          "savingsPct": 28,
+          "size": "5 lbs"
+        },
+        {
+          "ingredient": "butter",
+          "dealName": "Kerrygold Irish Grass-Fed Salted Butter Sticks, 8oz",
+          "promoPrice": 3.99,
+          "savings": 1.3,
+          "savingsPct": 25,
+          "size": "8 oz"
+        },
+        {
+          "ingredient": "baking powder",
+          "dealName": "Beyond Good Organic Pure Ground Vanilla Powder",
+          "promoPrice": 15.74,
+          "savings": 4.25,
+          "savingsPct": 21,
+          "size": "1 oz"
+        }
+      ],
+      "totalSavings": 8.46,
       "dealCount": 4
     },
     {
@@ -78260,6 +78101,31 @@
         }
       ],
       "totalSavings": 1.39,
+      "dealCount": 2
+    },
+    {
+      "title": "Just Bare chicken nuggets",
+      "meal": "dinner",
+      "style": "meat",
+      "onSaleIngredients": [
+        {
+          "ingredient": "just bare lightly breaded chicken breast chunks frozen",
+          "dealName": "Kroger® Chicken Breast Deli Thin Sliced",
+          "promoPrice": 2.99,
+          "savings": 0.8,
+          "savingsPct": 21,
+          "size": "9 oz"
+        },
+        {
+          "ingredient": "just bare lightly breaded chicken breast chunks frozen",
+          "dealName": "Simple Truth® Natural Boneless and Skinless Fresh Chicken Thighs Griller Pack BIG DEAL!",
+          "promoPrice": 4.49,
+          "savings": 0.5,
+          "savingsPct": 10,
+          "size": "1 lb"
+        }
+      ],
+      "totalSavings": 1.3,
       "dealCount": 2
     },
     {
