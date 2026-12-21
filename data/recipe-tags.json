@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T15:31:35.060Z",
+  "generated_at": "2026-12-21T18:27:17.416Z",
   "counts": {
     "sandwich": 33,
-    "slow-cooker": 7,
+    "slow-cooker": 8,
     "make-ahead": 43,
     "air-fryer": 5,
     "grilling": 26,
@@ -10,7 +10,7 @@
     "sheet-pan": 25,
     "instant-pot": 7
   },
-  "unmatched_files": 2,
+  "unmatched_files": 1,
   "tags": {
     "breakfast-handheld-suggested-breakfast-burritos": [
       "sandwich"
@@ -178,6 +178,9 @@
     ],
     "dinner-meat-mealdb-carbonada-criolla": [
       "one-pot"
+    ],
+    "dinner-meat-carnitas-over-sweet-potatoes": [
+      "slow-cooker"
     ],
     "dinner-meat-mealdb-cevapi-sausages": [
       "grilling"
