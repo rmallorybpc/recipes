@@ -1,10 +1,10 @@
 {
-  "weekOf": "2026-12-16",
+  "weekOf": "2026-12-23",
   "locationId": "70100255",
   "chain": "Ralphs - Los Angeles CA",
-  "generatedAt": "2026-12-16T10:12:10.670Z",
+  "generatedAt": "2026-12-23T10:10:57.854Z",
   "totalSearched": 150,
-  "totalDeals": 132,
+  "totalDeals": 159,
   "deals": [
     {
       "term": "ham",
@@ -18,19 +18,6 @@
       "size": "1 lb",
       "category": "Meat & Seafood",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0021381000000"
-    },
-    {
-      "term": "ham",
-      "name": "Sugardale® Ham Butt Portion Limit 1 at Sale Price",
-      "brand": "Sugardale",
-      "upc": "0021892950000",
-      "regularPrice": 2.79,
-      "promoPrice": 0.99,
-      "savings": 1.8,
-      "savingsPct": 65,
-      "size": "1 lb",
-      "category": "Meat & Seafood",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0021892950000"
     },
     {
       "term": "pork tenderloin",
@@ -97,6 +84,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0085001463443"
     },
     {
+      "term": "crushed tomatoes",
+      "name": "DeLallo® San Marzano Style Crushed Italian Tomatoes",
+      "brand": "DeLallo",
+      "upc": "0007236856617",
+      "regularPrice": 5.99,
+      "promoPrice": 3.5,
+      "savings": 2.49,
+      "savingsPct": 42,
+      "size": "28 oz",
+      "category": "Canned & Packaged",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007236856617"
+    },
+    {
       "term": "peanut butter",
       "name": "Kroger® Creamy Peanut Butter",
       "brand": "Kroger",
@@ -108,6 +108,19 @@
       "size": "16 oz",
       "category": "Condiment & Sauces",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111008132"
+    },
+    {
+      "term": "eggs",
+      "name": "Kroger® Cage Free Grade AA Large White Eggs",
+      "brand": "Kroger",
+      "upc": "0001111090406",
+      "regularPrice": 2.49,
+      "promoPrice": 1.5,
+      "savings": 0.99,
+      "savingsPct": 40,
+      "size": "12 ct",
+      "category": "Breakfast",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111090406"
     },
     {
       "term": "ham",
@@ -161,6 +174,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0269261400000"
     },
     {
+      "term": "bacon",
+      "name": "Farmland® Hickory Smoked Thick Cut Bacon",
+      "brand": "Farmland",
+      "upc": "0007024712311",
+      "regularPrice": 7.79,
+      "promoPrice": 4.99,
+      "savings": 2.8,
+      "savingsPct": 36,
+      "size": "16 oz",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007024712311"
+    },
+    {
       "term": "pasta",
       "name": "Private Selection® Italian Cavatappi",
       "brand": "Private Selection",
@@ -200,6 +226,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111008985"
     },
     {
+      "term": "spaghetti",
+      "name": "Private Selection® Italian Spaghetti",
+      "brand": "Private Selection",
+      "upc": "0001111009004",
+      "regularPrice": 2.59,
+      "promoPrice": 1.67,
+      "savings": 0.92,
+      "savingsPct": 36,
+      "size": "16 oz",
+      "category": "Pasta, Sauces, Grain",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111009004"
+    },
+    {
       "term": "linguine",
       "name": "De Cecco No. 7 Linguine",
       "brand": "De Cecco",
@@ -226,6 +265,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0002409407041"
     },
     {
+      "term": "crab",
+      "name": "Private Selection® Wild Caught Jumbo Lump Crabmeat",
+      "brand": "Private Selection",
+      "upc": "0001111098066",
+      "regularPrice": 37.99,
+      "promoPrice": 24.99,
+      "savings": 13,
+      "savingsPct": 34,
+      "size": "8 ounces",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111098066"
+    },
+    {
       "term": "tuna",
       "name": "Chicken of the Sea Chunk Light Tuna in Water 5 ounces",
       "brand": "Chicken of the Sea",
@@ -239,30 +291,17 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0004800000245"
     },
     {
-      "term": "shrimp",
-      "name": "Kroger® Crunchy Coconut Shrimp with Sweet Chili Sauce Frozen",
-      "brand": "Kroger",
-      "upc": "0001111096366",
+      "term": "linguine",
+      "name": "De Cecco Gluten-Free Pasta Linguine",
+      "brand": "De Cecco",
+      "upc": "0002409400242",
       "regularPrice": 5.99,
       "promoPrice": 3.99,
       "savings": 2,
       "savingsPct": 33,
-      "size": "10 ounces",
-      "category": "Frozen",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111096366"
-    },
-    {
-      "term": "crab",
-      "name": "Private Selection® Maryland Style Crab Cakes",
-      "brand": "Private Selection",
-      "upc": "0001111062592",
-      "regularPrice": 11.99,
-      "promoPrice": 7.99,
-      "savings": 4,
-      "savingsPct": 33,
-      "size": "2 ct / 3 oz",
-      "category": "Meat & Seafood",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111062592"
+      "size": "12 oz",
+      "category": "Pasta, Sauces, Grain",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0002409400242"
     },
     {
       "term": "beef broth",
@@ -317,6 +356,44 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0004179000160"
     },
     {
+      "term": "beef steak",
+      "name": "Choice Boneless Beef Strip Steak Family Pack",
+      "upc": "0020222700000",
+      "regularPrice": 18.99,
+      "promoPrice": 13.29,
+      "savings": 5.7,
+      "savingsPct": 30,
+      "size": "1 lb",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0020222700000"
+    },
+    {
+      "term": "beef steak",
+      "name": "Private Selection™ Angus Beef Ribeye Roast",
+      "brand": "Private Selection",
+      "upc": "0212008000000",
+      "regularPrice": 21.99,
+      "promoPrice": 15.39,
+      "savings": 6.6,
+      "savingsPct": 30,
+      "size": "1 lb",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0212008000000"
+    },
+    {
+      "term": "cheddar",
+      "name": "Tillamook® Medium Cheddar Block Cheese",
+      "brand": "Tillamook",
+      "upc": "0007283000201",
+      "regularPrice": 13.99,
+      "promoPrice": 9.99,
+      "savings": 4,
+      "savingsPct": 29,
+      "size": "32 oz",
+      "category": "Dairy",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007283000201"
+    },
+    {
       "term": "all-purpose flour",
       "name": "King Arthur All Purpose Unbleached Flour, Non-GMO Project, Certified Kosher, No Preservatives",
       "brand": "King Arthur Baking Company",
@@ -330,6 +407,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007101201050"
     },
     {
+      "term": "all-purpose flour",
+      "name": "Bob's Red Mill All-Purpose White Unbleached Flour",
+      "brand": "Bob's Red Mill",
+      "upc": "0003997853301",
+      "regularPrice": 5.49,
+      "promoPrice": 3.99,
+      "savings": 1.5,
+      "savingsPct": 27,
+      "size": "5 lb",
+      "category": "Natural & Organic",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0003997853301"
+    },
+    {
       "term": "vegetable oil",
       "name": "Crisco® Pure Vegetable Oil",
       "brand": "Crisco",
@@ -341,6 +431,32 @@
       "size": "40 fl oz",
       "category": "Baking Goods",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0019600570833"
+    },
+    {
+      "term": "breakfast sausage",
+      "name": "Jimmy Dean® Premium Pork Regular Breakfast Sausage Roll",
+      "brand": "Jimmy Dean",
+      "upc": "0007790011553",
+      "regularPrice": 5.49,
+      "promoPrice": 3.99,
+      "savings": 1.5,
+      "savingsPct": 27,
+      "size": "16 oz",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007790011553"
+    },
+    {
+      "term": "black beans",
+      "name": "Bush's Black Beans 15 oz",
+      "brand": "Bush's Best",
+      "upc": "0003940001880",
+      "regularPrice": 1.69,
+      "promoPrice": 1.25,
+      "savings": 0.44,
+      "savingsPct": 26,
+      "size": "15 oz",
+      "category": "Canned & Packaged",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0003940001880"
     },
     {
       "term": "chickpeas",
@@ -406,6 +522,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0074759940610"
     },
     {
+      "term": "butter",
+      "name": "Kerrygold Irish Grass-Fed Salted Butter Sticks, 8oz",
+      "brand": "Kerrygold",
+      "upc": "0076770700214",
+      "regularPrice": 5.29,
+      "promoPrice": 3.99,
+      "savings": 1.3,
+      "savingsPct": 25,
+      "size": "8 oz",
+      "category": "Dairy",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0076770700214"
+    },
+    {
       "term": "peaches",
       "name": "KRO SLICED PEACHES 15 OZ",
       "brand": "Kroger",
@@ -419,30 +548,43 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111082878"
     },
     {
-      "term": "penne",
-      "name": "Kroger® 100% Whole Grain Penne Rigate",
-      "brand": "Kroger",
-      "upc": "0001111087268",
-      "regularPrice": 1.33,
-      "promoPrice": 1,
-      "savings": 0.33,
-      "savingsPct": 25,
-      "size": "16 oz",
-      "category": "Pasta, Sauces, Grain",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111087268"
-    },
-    {
       "term": "peaches",
-      "name": "Kroger® Canned Yellow Cling Sliced Peaches in Heavy Syrup",
+      "name": "Kroger® Canned Yellow Cling Sliced Peaches No Sugar Added",
       "brand": "Kroger",
-      "upc": "0001111082877",
+      "upc": "0001111082306",
       "regularPrice": 1.99,
       "promoPrice": 1.5,
       "savings": 0.49,
       "savingsPct": 25,
-      "size": "15.25 oz",
+      "size": "14.5 oz",
       "category": "Canned & Packaged",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111082877"
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111082306"
+    },
+    {
+      "term": "shrimp",
+      "name": "Kroger® Cooked Medium Tail On Peeled and Deveined Shrimp with Cocktail Sauce",
+      "brand": "Kroger",
+      "upc": "0001111069742",
+      "regularPrice": 12.99,
+      "promoPrice": 9.74,
+      "savings": 3.25,
+      "savingsPct": 25,
+      "size": "13 oz",
+      "category": "Deli",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111069742"
+    },
+    {
+      "term": "potatoes",
+      "name": "Kroger® Gold Potatoes",
+      "brand": "Fresh Potatoes",
+      "upc": "0001111091871",
+      "regularPrice": 5.29,
+      "promoPrice": 3.99,
+      "savings": 1.3,
+      "savingsPct": 25,
+      "size": "5 lb",
+      "category": "Produce",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111091871"
     },
     {
       "term": "shrimp",
@@ -471,7 +613,7 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111085033"
     },
     {
-      "term": "spaghetti",
+      "term": "pasta",
       "name": "Kroger® Spaghetti",
       "brand": "Kroger",
       "upc": "0001111085004",
@@ -614,6 +756,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0005160000001"
     },
     {
+      "term": "crab",
+      "name": "Dockside Classics Premium Crab Cakes with Cocktail Sauce 4 Count",
+      "brand": "Dockside Classics",
+      "upc": "0004542516544",
+      "regularPrice": 8.99,
+      "promoPrice": 6.99,
+      "savings": 2,
+      "savingsPct": 22,
+      "size": "12 oz",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0004542516544"
+    },
+    {
       "term": "pita bread",
       "name": "Papa Pita 100% Whole Wheat Bread",
       "brand": "Papa Pita",
@@ -692,6 +847,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111098065"
     },
     {
+      "term": "all-purpose flour",
+      "name": "Bob's Red Mill Organic Unbleached White All-Purpose Flour, 5 lb",
+      "brand": "Bob's Red Mill",
+      "upc": "0003997802991",
+      "regularPrice": 9.99,
+      "promoPrice": 7.99,
+      "savings": 2,
+      "savingsPct": 20,
+      "size": "5 lbs",
+      "category": "Natural & Organic",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0003997802991"
+    },
+    {
       "term": "turkey breast",
       "name": "Butterball All Natural Frozen Turkey Breast Roast, 48 oz",
       "brand": "Butterball",
@@ -718,6 +886,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0002265500061"
     },
     {
+      "term": "paneer",
+      "name": "Good Cook Non Stick Bake n Roast Pan",
+      "brand": "GoodCook®",
+      "upc": "0007675304010",
+      "regularPrice": 9.99,
+      "promoPrice": 7.99,
+      "savings": 2,
+      "savingsPct": 20,
+      "size": "1 ea / 13in x 9 in",
+      "category": "Valentine's Day",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007675304010"
+    },
+    {
       "term": "pork tenderloin",
       "name": "Hormel® Lemon Garlic Pork Loin Filet",
       "brand": "Hormel",
@@ -729,6 +910,19 @@
       "size": "net wt 24 oz (1.5 lb)",
       "category": "Meat & Seafood",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0003760037858"
+    },
+    {
+      "term": "all-purpose flour",
+      "name": "King Arthur, 100% Organic All-Purpose Flour Unbleached, Non-GMO Project Verified, No Preservatives",
+      "brand": "King Arthur Baking Company",
+      "upc": "0007101208006",
+      "regularPrice": 9.99,
+      "promoPrice": 7.99,
+      "savings": 2,
+      "savingsPct": 20,
+      "size": "5 lb",
+      "category": "Natural & Organic",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007101208006"
     },
     {
       "term": "chicken breast",
@@ -807,6 +1001,19 @@
       "size": "0.35 oz",
       "category": "Produce",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007766133630"
+    },
+    {
+      "term": "thyme",
+      "name": "Litehouse™ Freeze Dried Thyme",
+      "brand": "Litehouse",
+      "upc": "0007766113978",
+      "regularPrice": 6.79,
+      "promoPrice": 5.47,
+      "savings": 1.32,
+      "savingsPct": 19,
+      "size": "0.52 oz",
+      "category": "Produce",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007766113978"
     },
     {
       "term": "beef broth",
@@ -900,16 +1107,17 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0004280800046"
     },
     {
-      "term": "pears",
-      "name": "Fresh Large Bartlett Pear",
-      "upc": "0000000004409",
-      "regularPrice": 2.39,
-      "promoPrice": 1.99,
-      "savings": 0.4,
+      "term": "breakfast sausage",
+      "name": "Johnsonville Original Breakfast Sausage Links",
+      "brand": "Johnsonville",
+      "upc": "0007778200276",
+      "regularPrice": 4.79,
+      "promoPrice": 3.99,
+      "savings": 0.8,
       "savingsPct": 17,
-      "size": "1 lb",
-      "category": "Produce",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0000000004409"
+      "size": "12 oz",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007778200276"
     },
     {
       "term": "pork tenderloin",
@@ -938,6 +1146,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007152401215"
     },
     {
+      "term": "lentils",
+      "name": "La Preferida® Lentils (Dry)",
+      "brand": "La Preferida",
+      "upc": "0007152401253",
+      "regularPrice": 1.79,
+      "promoPrice": 1.49,
+      "savings": 0.3,
+      "savingsPct": 17,
+      "size": "16 oz",
+      "category": "International",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007152401253"
+    },
+    {
       "term": "pinto beans",
       "name": "La Preferida® Pinto Beans",
       "brand": "La Preferida",
@@ -964,6 +1185,32 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007173000715"
     },
     {
+      "term": "ham",
+      "name": "Private Selection® Bone In Spiral Sliced Ham with Brown Sugar Glaze",
+      "brand": "Private Selection",
+      "upc": "0029291900000",
+      "regularPrice": 2.99,
+      "promoPrice": 2.49,
+      "savings": 0.5,
+      "savingsPct": 17,
+      "size": "1 lb",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0029291900000"
+    },
+    {
+      "term": "ham",
+      "name": "Private Selection® Bone-In Spiral Sliced Ham with Honey Maple Flavored Glaze",
+      "brand": "Private Selection",
+      "upc": "0029333200000",
+      "regularPrice": 2.99,
+      "promoPrice": 2.49,
+      "savings": 0.5,
+      "savingsPct": 17,
+      "size": "1 lb",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0029333200000"
+    },
+    {
       "term": "white beans",
       "name": "S&W Reduced Sodium Premium White Beans",
       "brand": "S&W",
@@ -988,6 +1235,19 @@
       "size": "15.5 oz",
       "category": "Canned & Packaged",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007227339024"
+    },
+    {
+      "term": "pinto beans",
+      "name": "S&W® Pinto Beans",
+      "brand": "S&W",
+      "upc": "0007227338698",
+      "regularPrice": 1.79,
+      "promoPrice": 1.49,
+      "savings": 0.3,
+      "savingsPct": 17,
+      "size": "15 oz",
+      "category": "Canned & Packaged",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007227338698"
     },
     {
       "term": "chickpeas",
@@ -1029,6 +1289,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0003320001110"
     },
     {
+      "term": "spaghetti",
+      "name": "Barilla Protein+ (Plus) Spaghetti Pasta Non-GMO and Kosher Certified Plant Based Protein Pasta",
+      "brand": "Barilla",
+      "upc": "0007680853357",
+      "regularPrice": 3.19,
+      "promoPrice": 2.69,
+      "savings": 0.5,
+      "savingsPct": 16,
+      "size": "14.5 oz",
+      "category": "Pasta, Sauces, Grain",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007680853357"
+    },
+    {
       "term": "canned tomatoes",
       "name": "Hunt’s Fire Roasted Diced Tomatoes, Canned Tomatoes Perfect for Chili & Soups",
       "brand": "Hunt's",
@@ -1068,6 +1341,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0002700039014"
     },
     {
+      "term": "sweet potato",
+      "name": "Kroger® Cut Sweet Potato Yams in Syrup",
+      "brand": "Kroger",
+      "upc": "0001111084604",
+      "regularPrice": 3.59,
+      "promoPrice": 3,
+      "savings": 0.59,
+      "savingsPct": 16,
+      "size": "29 oz",
+      "category": "Canned & Packaged",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111084604"
+    },
+    {
       "term": "brown sugar",
       "name": "Kroger® Dark Brown Sugar",
       "brand": "Kroger",
@@ -1079,6 +1365,19 @@
       "size": "32 oz",
       "category": "Baking Goods",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111083563"
+    },
+    {
+      "term": "shrimp",
+      "name": "Kroger® Jumbo Raw Shrimp Easy Peel Tail On BIG DEAL!",
+      "brand": "Kroger",
+      "upc": "0001111065385",
+      "regularPrice": 18.98,
+      "promoPrice": 15.98,
+      "savings": 3,
+      "savingsPct": 16,
+      "size": "2 lb",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111065385"
     },
     {
       "term": "brown sugar",
@@ -1094,30 +1393,30 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111085585"
     },
     {
-      "term": "zucchini",
-      "name": "Serenity Kids Free Range Turkey + Rosemary with Purple Carrots, Zucchini, & Celery",
-      "brand": "Serenity Kids",
-      "upc": "0085000041136",
-      "regularPrice": 4.19,
-      "promoPrice": 3.5,
-      "savings": 0.69,
+      "term": "white beans",
+      "name": "Minute Instant White Rice, Gluten-Free",
+      "brand": "Minute",
+      "upc": "0001740011805",
+      "regularPrice": 3.19,
+      "promoPrice": 2.69,
+      "savings": 0.5,
       "savingsPct": 16,
-      "size": "3.5 oz",
-      "category": "Baby",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0085000041136"
+      "size": "14 onz",
+      "category": "Pasta, Sauces, Grain",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001740011805"
     },
     {
-      "term": "scallions",
-      "name": "Treeline Treenut Scallion Nut Cheese French-Style",
-      "brand": "Treeline Treenut Cheese",
-      "upc": "0085531200401",
-      "regularPrice": 8.49,
-      "promoPrice": 7.24,
-      "savings": 1.25,
-      "savingsPct": 15,
-      "size": "6 oz",
-      "category": "Natural & Organic",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0085531200401"
+      "term": "heavy cream",
+      "name": "Darigold Classic Heavy Whipping Cream",
+      "brand": "Darigold",
+      "upc": "0002640023420",
+      "regularPrice": 5.79,
+      "promoPrice": 4.99,
+      "savings": 0.8,
+      "savingsPct": 14,
+      "size": "16 fl oz",
+      "category": "Dairy",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0002640023420"
     },
     {
       "term": "scallions",
@@ -1131,32 +1430,6 @@
       "size": "5.68 oz",
       "category": "Frozen",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0081013008081"
-    },
-    {
-      "term": "garlic",
-      "name": "Spice World® Fresh Diced Garlic",
-      "brand": "Spice World",
-      "upc": "0007096900439",
-      "regularPrice": 3.49,
-      "promoPrice": 3,
-      "savings": 0.49,
-      "savingsPct": 14,
-      "size": "5 oz",
-      "category": "Produce",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007096900439"
-    },
-    {
-      "term": "cilantro",
-      "name": "Triscuit Avocado Cilantro & Lime Whole Grain Wheat Crackers",
-      "brand": "Triscuit",
-      "upc": "0004400005550",
-      "regularPrice": 4.39,
-      "promoPrice": 3.79,
-      "savings": 0.6,
-      "savingsPct": 14,
-      "size": "8.5 oz",
-      "category": "Snacks",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0004400005550"
     },
     {
       "term": "clams",
@@ -1195,6 +1468,19 @@
       "size": "1 lb",
       "category": "Produce",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0000000004066"
+    },
+    {
+      "term": "chicken breast",
+      "name": "Heritage Farm® Boneless Skinless Chicken Breasts",
+      "brand": "Heritage Farm",
+      "upc": "0028334900000",
+      "regularPrice": 2.59,
+      "promoPrice": 2.29,
+      "savings": 0.3,
+      "savingsPct": 12,
+      "size": "1 lb",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0028334900000"
     },
     {
       "term": "olive oil",
@@ -1261,19 +1547,6 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111081211"
     },
     {
-      "term": "shrimp",
-      "name": "Kroger® Peeled & Deveined Tail Off White Raw Shrimp",
-      "brand": "Kroger",
-      "upc": "0001111065386",
-      "regularPrice": 17.98,
-      "promoPrice": 15.98,
-      "savings": 2,
-      "savingsPct": 11,
-      "size": "2 lb",
-      "category": "Frozen",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111065386"
-    },
-    {
       "term": "sea bass",
       "name": "Morton & Bassett® All Natural Sumac",
       "brand": "Morton & Bassett",
@@ -1285,6 +1558,19 @@
       "size": "2 oz",
       "category": "Baking Goods",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001629144192"
+    },
+    {
+      "term": "tuna",
+      "name": "Private Selection® Ahi Tuna",
+      "brand": "Private Selection",
+      "upc": "0001111098018",
+      "regularPrice": 8.99,
+      "promoPrice": 7.99,
+      "savings": 1,
+      "savingsPct": 11,
+      "size": ".75 lb",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111098018"
     },
     {
       "term": "asparagus",
@@ -1325,19 +1611,6 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111080745"
     },
     {
-      "term": "honey",
-      "name": "Nate's® 100% Pure Organic Raw & Unfiltered Honey",
-      "brand": "Nate's Honey",
-      "upc": "0003877861016",
-      "regularPrice": 12.49,
-      "promoPrice": 11.29,
-      "savings": 1.2,
-      "savingsPct": 10,
-      "size": "16 oz",
-      "category": "Natural & Organic",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0003877861016"
-    },
-    {
       "term": "sweet potato",
       "name": "Red Sweet Potato",
       "brand": "Fresh Potatoes",
@@ -1364,7 +1637,7 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0002263540011"
     },
     {
-      "term": "sirloin",
+      "term": "beef steak",
       "name": "Choice Petite Sirloin Beef Steak Family Pack (About 3-4 Steaks per Pack)",
       "upc": "0020212500000",
       "regularPrice": 10.99,
@@ -1455,19 +1728,6 @@
     },
     {
       "term": "sea bass",
-      "name": "Morton & Bassett® Garam Masala",
-      "brand": "Morton & Bassett",
-      "upc": "0001629144124",
-      "regularPrice": 10.99,
-      "promoPrice": 9.99,
-      "savings": 1,
-      "savingsPct": 9,
-      "size": "1.9 oz",
-      "category": "Baking Goods",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001629144124"
-    },
-    {
-      "term": "sea bass",
       "name": "Morton & Bassett® Star Anise",
       "brand": "Morton & Bassett",
       "upc": "0001629144102",
@@ -1478,6 +1738,32 @@
       "size": "0.6 oz",
       "category": "Baking Goods",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001629144102"
+    },
+    {
+      "term": "whole milk",
+      "name": "Simple Truth Organic® Vitamin D Whole Milk Half Gallon",
+      "brand": "Simple Truth Organic",
+      "upc": "0001111042850",
+      "regularPrice": 4.39,
+      "promoPrice": 3.99,
+      "savings": 0.4,
+      "savingsPct": 9,
+      "size": "1/2 gal",
+      "category": "Natural & Organic",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111042850"
+    },
+    {
+      "term": "Greek yogurt",
+      "name": "Zoi® Greek Plain Yogurt",
+      "brand": "Zoi",
+      "upc": "0001138423202",
+      "regularPrice": 5.49,
+      "promoPrice": 5,
+      "savings": 0.49,
+      "savingsPct": 9,
+      "size": "32 oz",
+      "category": "Dairy",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001138423202"
     },
     {
       "term": "rice noodles",
@@ -1491,6 +1777,58 @@
       "size": "8.8 oz",
       "category": "Pasta, Sauces, Grain",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007065080084"
+    },
+    {
+      "term": "clams",
+      "name": "Kroger® Wild Caught Sea Scallops Frozen",
+      "brand": "Kroger",
+      "upc": "0001111062789",
+      "regularPrice": 23.99,
+      "promoPrice": 21.99,
+      "savings": 2,
+      "savingsPct": 8,
+      "size": "16 ounces",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111062789"
+    },
+    {
+      "term": "sea bass",
+      "name": "Morton & Bassett® Smoked Paprika",
+      "brand": "Morton & Bassett",
+      "upc": "0001629144184",
+      "regularPrice": 12.99,
+      "promoPrice": 11.99,
+      "savings": 1,
+      "savingsPct": 8,
+      "size": "2 oz",
+      "category": "Baking Goods",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001629144184"
+    },
+    {
+      "term": "turkey breast",
+      "name": "Private Selection® Bone-In Traditional Cold Rotisserie Turkey Breast",
+      "brand": "Private Selection",
+      "upc": "0001111068823",
+      "regularPrice": 12.99,
+      "promoPrice": 11.99,
+      "savings": 1,
+      "savingsPct": 8,
+      "size": "1 ct",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111068823"
+    },
+    {
+      "term": "prosciutto",
+      "name": "Private Selection® Old World Prosciutto Deli Sliced",
+      "brand": "Private Selection",
+      "upc": "0001111099231",
+      "regularPrice": 6.49,
+      "promoPrice": 5.99,
+      "savings": 0.5,
+      "savingsPct": 8,
+      "size": "3 oz",
+      "category": "Deli",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111099231"
     },
     {
       "term": "basmati rice",
@@ -1544,17 +1882,17 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0020240600000"
     },
     {
-      "term": "turkey breast",
-      "name": "JENNIE-O OVEN READY Boneless Turkey Breast - 2.75 lb.",
-      "brand": "Jennie-O",
-      "upc": "0004222233641",
-      "regularPrice": 14.99,
-      "promoPrice": 13.99,
-      "savings": 1,
+      "term": "Greek yogurt",
+      "name": "Fage® Total Plain Nonfat Greek Yogurt Tub",
+      "brand": "Fage",
+      "upc": "0068954408301",
+      "regularPrice": 6.99,
+      "promoPrice": 6.49,
+      "savings": 0.5,
       "savingsPct": 7,
-      "size": "varied wt. 2.75lb (44 oz)",
-      "category": "Meat & Seafood",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0004222233641"
+      "size": "32 oz",
+      "category": "Dairy",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0068954408301"
     },
     {
       "term": "sea bass",
@@ -1581,19 +1919,6 @@
       "size": "15 oz",
       "category": "Canned & Packaged",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0072534228071"
-    },
-    {
-      "term": "sirloin",
-      "name": "Simple Truth® Natural Grass Fed Angus Beef Top Sirloin Steak",
-      "brand": "Simple Truth",
-      "upc": "0001111067482",
-      "regularPrice": 14.99,
-      "promoPrice": 13.99,
-      "savings": 1,
-      "savingsPct": 7,
-      "size": "8 oz",
-      "category": "Meat & Seafood",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111067482"
     },
     {
       "term": "chicken broth",
@@ -1673,6 +1998,32 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0020202000000"
     },
     {
+      "term": "ground beef",
+      "name": "Simple Truth® 93/7 Natural Grass Fed Angus Ground Beef 1 LB Pack",
+      "brand": "Simple Truth",
+      "upc": "0001111067479",
+      "regularPrice": 10.49,
+      "promoPrice": 9.99,
+      "savings": 0.5,
+      "savingsPct": 5,
+      "size": "1 lb",
+      "category": "Meat & Seafood",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111067479"
+    },
+    {
+      "term": "rice noodles",
+      "name": "A Taste of Thai Extra Thin Noodles",
+      "brand": "A Taste of Thai",
+      "upc": "0007065080081",
+      "regularPrice": 6.99,
+      "promoPrice": 6.79,
+      "savings": 0.2,
+      "savingsPct": 3,
+      "size": "16 oz",
+      "category": "Pasta, Sauces, Grain",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007065080081"
+    },
+    {
       "term": "rice noodles",
       "name": "A Taste of Thai® Rice Noodles",
       "brand": "A Taste of Thai",
@@ -1686,6 +2037,19 @@
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0007065080082"
     },
     {
+      "term": "half and half",
+      "name": "Darigold Ultra-Pasteurized Half & Half",
+      "brand": "Darigold",
+      "upc": "0002640022760",
+      "regularPrice": 3.59,
+      "promoPrice": 3.49,
+      "savings": 0.1,
+      "savingsPct": 3,
+      "size": "32 fl oz",
+      "category": "Dairy",
+      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0002640022760"
+    },
+    {
       "term": "vegetable oil",
       "name": "Kroger® 100% Pure Vegetable Oil",
       "brand": "Kroger",
@@ -1697,19 +2061,6 @@
       "size": "1 gal",
       "category": "Baking Goods",
       "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111085606"
-    },
-    {
-      "term": "jasmine rice",
-      "name": "Kroger® Jasmine Rice",
-      "brand": "Kroger",
-      "upc": "0001111015341",
-      "regularPrice": 3.99,
-      "promoPrice": 3.89,
-      "savings": 0.1,
-      "savingsPct": 3,
-      "size": "2 lb",
-      "category": "Pasta, Sauces, Grain",
-      "imageUrl": "https://www.kroger.com/product/images/xlarge/front/0001111015341"
     }
   ]
 }
