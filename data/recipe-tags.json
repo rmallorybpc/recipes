@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T18:27:17.416Z",
+  "generated_at": "2026-12-28T09:44:16.732Z",
   "counts": {
     "sandwich": 33,
     "slow-cooker": 8,
     "make-ahead": 43,
-    "air-fryer": 5,
+    "air-fryer": 6,
     "grilling": 26,
     "one-pot": 30,
     "sheet-pan": 25,
     "instant-pot": 7
   },
-  "unmatched_files": 1,
+  "unmatched_files": 0,
   "tags": {
     "breakfast-handheld-suggested-breakfast-burritos": [
       "sandwich"
@@ -258,6 +258,9 @@
       "sheet-pan",
       "grilling",
       "make-ahead"
+    ],
+    "dinner-meat-just-bare-chicken-nuggets": [
+      "air-fryer"
     ],
     "dinner-meat-mealdb-kenyan-beef-curry": [
       "one-pot"
