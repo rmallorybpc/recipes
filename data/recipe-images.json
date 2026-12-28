@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T09:25:03.994Z",
+  "generated_at": "2026-12-28T09:25:10.866Z",
   "stats": {
-    "total_recipes": 698,
+    "total_recipes": 700,
     "with_image": 596,
     "looked_up": 0,
     "found_new": 0,
     "reused": 596,
-    "no_mealdb_id": 102
+    "no_mealdb_id": 104
   },
   "images": {
     "dinner-baked-casserole-mealdb-bleskiver": {
