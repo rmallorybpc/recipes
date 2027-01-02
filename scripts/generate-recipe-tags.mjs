@@ -6,6 +6,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { tagsFor } from "./recipe-tag-rules.mjs";
+import { weatherTagsFor } from "./weather-tag-rules.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const RECIPES_DIR = path.join(ROOT, "recipes");
@@ -45,7 +46,7 @@ async function main() {
       unmatched += 1;
       continue;
     }
-    const found = tagsFor(title, match[2]);
+    const found = [...tagsFor(title, match[2]), ...weatherTagsFor(title, match[2])];
     if (!found.length) continue;
     tags[id] = found;
     found.forEach((tag) => { counts[tag] = (counts[tag] || 0) + 1; });
